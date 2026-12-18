@@ -1,0 +1,1551 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>谁的末班车 · 潮汐镇夜行记</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173937;--paper:#fbf8ed;--mut:#4a655f;--red:#a4412d;--line:#d2d7c9;--gold:#ffce83;--serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif}
+body{margin:0;color:var(--ink);background:#e6e8de;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#0f433203 3px 4px);font:16px/1.8 "Microsoft YaHei UI","PingFang SC",sans-serif;overflow-wrap:anywhere}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #de8d3b;outline-offset:4px}button{border:0;background:none;text-align:left;line-height:1.55}button:disabled{cursor:default;opacity:.45}button,textarea,summary{-webkit-tap-highlight-color:transparent}
+header,footer,.sheet{width:min(988px,94%);margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{font-size:14px;padding:18px 4px}header strong{letter-spacing:2px}header nav{display:flex;gap:12px}.mini{font-size:14px;letter-spacing:.03em;padding:4px 0;color:var(--mut);border-bottom:1px solid transparent}.mini:enabled:hover{border-color:var(--red);color:var(--red)}
+footer{font-size:12px;letter-spacing:.07em;padding:16px 3px 26px;color:var(--mut)}.sheet{box-shadow:0 15px 45px #24352c12,0 1px 2px #183a3521;background:var(--paper);overflow:hidden;border-radius:3px}
+.logo{display:flex;align-items:center;gap:12px}.seal{border-radius:50%;width:30px;height:30px;display:inline-grid;place-items:center;background:var(--ink);color:var(--paper);font:700 17px var(--serif);letter-spacing:0}
+h1,h2,h3,blockquote,.story{font-family:var(--serif)}h1,h2,h3,p,blockquote{margin:0}h1{font-size:clamp(37px,5.5vw,66px);line-height:1.3;letter-spacing:.06em}h2{font-size:clamp(25px,3.2vw,34px);letter-spacing:.03em;line-height:1.45;margin:6px 0 14px}h3{font-size:21px;line-height:1.5;margin:23px 0 8px}p+p{margin-top:.7em}
+.hero{position:relative;isolation:isolate;background:#123d40;color:var(--paper);overflow:hidden}.hero svg{display:block;width:100%;height:auto}.front{position:absolute;top:14%;left:7%}.front .over{color:var(--gold);letter-spacing:.2em;margin-bottom:12px}.front p{margin-top:16px;font:18px/1.8 var(--serif);letter-spacing:1px}
+.lobby{padding:32px 7% 36px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}.lobby p{font:18px/1.95 var(--serif)}.lobby .hint{margin-top:10px;font:13px/1.7 "Microsoft YaHei",sans-serif}
+.over{font-size:12px;letter-spacing:.13em;font-weight:bold;color:var(--red)}.hint,small{font-size:14px;color:var(--mut);line-height:1.75}.strong{color:var(--red);font-weight:bold}.action,.outline{padding:13px 23px;border:1px solid var(--ink);border-radius:3px;display:inline-flex;gap:20px;align-items:center;justify-content:center;font-weight:bold}.action{background:var(--ink);color:white}.action:enabled:hover{background:#245752}.outline:enabled:hover{background:#e7ece1}.action.red{background:var(--red);border-color:var(--red)}.action.red:hover{background:#903a29}
+.stops{padding:20px 6% 16px;background:var(--ink);color:#f9f2df;display:flex;justify-content:space-between}.stops>div{position:relative;flex:1;text-align:center;font-size:13px;color:#b6cdc3;letter-spacing:.08em}.stops>div::before{content:"";position:absolute;top:7px;left:0;right:0;height:1px;background:#5e837a}.stops>div:first-child::before{left:50%}.stops>div:last-child::before{right:50%}.stops i{margin:3px auto 6px;display:block;width:9px;height:9px;border:1px solid #92b1a5;border-radius:50%;background:var(--ink);position:relative}.stops .past i{background:#aac5b8}.stops .here{color:var(--gold);font-weight:700}.stops .here i{border-color:var(--gold);background:var(--gold);box-shadow:0 0 0 4px #ffce8325}
+.page{max-width:858px;margin:auto;padding:33px 5% 41px}.story{font-size:18px;line-height:1.9}.slip,blockquote,.box,details{margin:18px 0}.slip{border-top:1px dashed #abb6a8;border-bottom:1px dashed #abb6a8;padding:14px 0;display:flex;flex-wrap:wrap;gap:13px;align-items:center;justify-content:space-between}.slip strong{font:700 22px var(--serif)}.box{background:#eaf0e6;padding:17px 20px;border-radius:2px}.box h3:first-child{margin-top:0}blockquote{padding:12px 20px;border-left:3px solid var(--red);background:#f4eddf;line-height:1.85;font-size:18px}blockquote small{display:block;font-family:"Microsoft YaHei",sans-serif;margin-top:5px}
+.pick{background:#fffdf7;border:1px solid #cdd4c7;border-radius:3px;display:flex;gap:14px;align-items:flex-start;padding:15px 18px;width:100%;transition:background .14s, border-color .14s}.pick b{display:block}.pick small{display:block;margin-top:4px}.pick .mark{display:grid;place-items:center;flex-shrink:0;font-size:13px;width:25px;height:25px;border:1px solid #aabbb0;border-radius:50%;font-family:Georgia,serif;line-height:1;margin-top:1px}.pick:hover{border-color:#51786d;background:#f5f8ee}.pick[aria-pressed=true]{border-color:#245752;box-shadow:inset 0 0 0 1px #245752;background:#e8efe4}.pick[aria-pressed=true] .mark{background:var(--ink);color:#fff}.choices{display:grid;gap:10px;margin:12px 0 8px}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.next{margin-top:26px;border-top:1px solid var(--line);padding-top:18px;display:flex;gap:15px;align-items:center;justify-content:space-between;flex-wrap:wrap}.next .hint{flex:1;min-width:135px;font-size:13px}textarea{width:100%;border:1px solid #b9c4b9;background:#fffdf8;border-radius:2px;padding:12px;resize:vertical;display:block;margin-top:10px;min-height:80px}
+details{border:1px solid var(--line);padding:10px 16px;font-size:15px}summary{color:#245752;cursor:pointer;font-weight:bold}details[open] summary{padding-bottom:10px}.entry{border-top:1px solid var(--line);padding:11px 0;display:grid;grid-template-columns:118px 1fr;gap:15px;align-items:baseline}.entry span{line-height:1.75}.entry b{font-weight:600;font-size:14px}.entry:last-child{padding-bottom:3px}
+.days{display:flex;gap:6px;margin:12px 0 9px}.day{flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:7px 0 9px;background:#265a55;color:#fdfaec;font-weight:600;border-radius:2px;letter-spacing:.03em}.day.w{background:#a34934}.day.x{background:#d8dcce;color:#465852}.day small{font:12px/1.55 Georgia,serif;color:inherit;opacity:.85}
+dialog{border:0;padding:25px 27px;color:var(--ink);max-width:min(90vw,590px);background:var(--paper);box-shadow:0 15px 60px #17393750;max-height:86dvh}dialog::backdrop{background:#142f32a6}dialog h2{font-size:24px;margin:0}.tag{color:var(--red);font-size:13px;font-weight:700;border:1px solid;padding:3px 9px;display:inline-block;transform:rotate(-3deg)}
+@media(max-width:740px){.lobby{grid-template-columns:1fr;gap:18px;padding:24px 6%}.front p{font-size:15px;margin-top:8px}.front .over{margin-bottom:6px;font-size:11px}.hero svg{width:116%;margin-left:-16%}.front{top:10%;left:6%}.cols{grid-template-columns:1fr}.page{padding:24px 5.5% 30px}header nav{gap:10px}header{padding:12px 1px}.logo{gap:6px}.stops{padding:13px 1% 11px}.stops>div{font-size:12px;letter-spacing:0}.story,.lobby p,blockquote{font-size:17px}.entry{gap:5px;grid-template-columns:1fr}.pick{padding:12px;gap:11px}.box{padding:14px}footer{gap:5px}.action,.outline{padding:12px 17px}.lobby .action{width:100%}.next{gap:9px}h3{font-size:19px}}
+@media(max-width:525px){.front{left:6%;top:18px}.hero svg{margin-top:87px;width:140%;margin-left:-40%}.front p{font-size:14px;line-height:1.6}.front .over{font-size:10px}header strong{letter-spacing:.04em}.logo .seal{width:25px;height:25px;font-size:14px}header nav .mini{font-size:13px}.stops>div{font-size:11px}footer{font-size:11px}.next .action{width:100%}.day{font-size:14px}}
+@media(prefers-reduced-motion:no-preference){.page,.lobby{animation:appear .32s ease-out}@keyframes appear{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
+@media print{body{background:white}header nav,.next,footer,.stops,dialog,button{display:none!important}.page{padding:5px}.sheet{width:100%;box-shadow:none}.box,blockquote,.entry{break-inside:avoid}*{print-color-adjust:exact}}
+
+.start{padding:26px 6% 29px}.start h2{font-size:23px;margin:0}.start>.hint{font-size:13px;margin-top:13px}.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}.modes button{padding:15px 18px;border:1px solid #9bad9f;border-radius:3px;transition:.18s}.modes button:hover{background:#e2ecdd;border-color:#27645b}.modes button:first-child{background:#a4412d;border-color:#a4412d;color:#fff}.modes button:first-child:hover{background:#892d20}.modes button:first-child small{color:#fff4df}.modes button b{font:700 22px var(--serif);display:flex;justify-content:space-between}.modes button b span{font:18px Arial,sans-serif}.modes small{display:block;margin-top:6px;font-size:13px}
+.mods{margin:10px 0;font-size:14px}.mods .row{border-top:1px solid #cbd8c7;padding:4px 0;flex-wrap:nowrap}.mods strong{font-family:Consolas,monospace;color:#993d28}.odds{display:flex;width:100%;height:8px;margin:12px 0 7px;background:#b45c41}.odds i:first-child{background:#227167}.odds i:nth-child(2){background:#e6b861}.roll{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 12px}.roll b{color:var(--red);font-size:18px}.die{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:9px;background:#fffbec;border:1px solid #b6bbaa;border-radius:10px;box-shadow:0 4px 0 #c2bca8,0 5px 9px #b9ac8e66}.die i{width:9px;height:9px;border-radius:50%}.pip{background:var(--ink)}.die:nth-child(2) .pip{background:var(--red)}@media(prefers-reduced-motion:no-preference){.die{animation:toss .56s ease-out}.die:nth-child(2){animation-duration:.68s}@keyframes toss{0%{transform:translate(16px,-15px) rotate(-170deg)}70%{transform:rotate(19deg)}100%{transform:rotate(0)}}}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:#edf0e6;padding:16px 10px;margin:16px 0;border-radius:3px;text-align:center}.numbers strong{display:block;font:700 29px Georgia,serif}.numbers small{font-size:13px}.award{background:var(--ink);padding:28px 5%;color:#fdf5dc;border-radius:3px}.award h2{font-size:36px;margin:15px 0}.award .over{color:var(--gold)}.replay{padding:12px;background:#fcdfad;color:#6a3421;text-align:center}.language{font-weight:bold;color:#97422f}
+html:lang(en){--serif:Georgia,serif}html:lang(en) .front h1{font-size:clamp(26px,4.8vw,51px);letter-spacing:-.04em;line-height:1.1}html:lang(en) .front p{font-size:clamp(14px,1.9vw,19px);line-height:1.45;letter-spacing:.01em}html:lang(en) .front .over{letter-spacing:.1em}html:lang(en) .story{line-height:1.6}html:lang(en) .page h2{letter-spacing:0;line-height:1.2}html:lang(en) .modes small{line-height:1.4}html:lang(en) .stops>div{letter-spacing:0}.page p{overflow-wrap:anywhere}button:disabled.pick{opacity:.8}button:disabled.pick[aria-pressed=true]{opacity:1}
+@media(max-width:720px){.modes button{padding:11px}.modes button b{font-size:18px}.modes{gap:8px}.modes small{font-size:12px}.start{padding:18px 5%}.start h2{font-size:19px}.numbers strong{font-size:24px}.numbers small{font-size:12px}.numbers{gap:6px}.award h2{font-size:28px}.stops{gap:1px}.page .entry{font-size:15px}}
+@media(max-width:565px){.modes{grid-template-columns:1fr}.modes button{display:flex;align-items:center;justify-content:space-between;padding:14px 15px;gap:12px}.modes button b{flex-shrink:0;gap:8px}.modes small{margin-top:0;text-align:right}.start>.hint{font-size:12px}.numbers{grid-template-columns:1fr 1fr;row-gap:14px}html:lang(en) .stops>div{font-size:10px}.front p{max-width:75%}.front .over{letter-spacing:.04em}.front h1{font-size:34px}.hero svg{margin-top:95px}header{gap:5px}header nav{gap:9px}.page .next .action{width:100%}.choices .pick b{font-size:15px}.modes button b span{font-size:15px}html:lang(en) .front h1{font-size:clamp(25px,7vw,35px)}.roll b{font-size:16px}.logo{gap:4px}}
+@media(max-width:390px){.logo strong{font-size:12px}.logo .seal{display:none}header nav{gap:7px}header nav .mini{font-size:12px}html:lang(en) .stops>div{font-size:9px}.hero svg{margin-top:110px}.front{top:15px}.modes button{padding:13px 10px}.modes small{font-size:11px}}
+
+.mods strong{white-space:nowrap}.front p{margin-top:10px;line-height:1.6;text-shadow:0 1px 3px #103a39}.front{top:11%}.hero svg{background:#123d40}.chat{margin:20px 0;background:#f0eddf;padding:18px 20px;border-radius:3px}.bubble{display:flex;align-items:baseline;gap:10px;margin-top:12px;font-size:15px;line-height:1.65}.bubble span{color:#31534c;font-weight:700;min-width:58px;flex-shrink:0}.bubble div{padding:8px 14px;background:#fffdf6;border-radius:0 11px 11px 11px}.bubble:nth-of-type(3) div{background:#dbe7d9}
+@media(max-width:830px) and (min-width:566px){.front{top:7%;left:5%}.front .over{margin-bottom:6px}.front h1{font-size:39px}.front p{margin-top:7px;font-size:15px;line-height:1.5}}
+@media(max-width:565px){.front{top:17px}.front p{max-width:94%;font-size:14px;line-height:1.45;letter-spacing:0}.chat{padding:14px}.bubble{display:block}.bubble span{font-size:13px}.bubble div{margin-top:4px}.start .row{gap:4px}html:lang(en) .start h2{font-size:17px}html:lang(en) .start .mini{font-size:12px}}
+@media(max-width:370px){.front p{max-width:100%}.front .over{margin-bottom:4px}.front{left:5%}html:lang(en) .front p{font-size:13px}}
+
+</style>
+</head>
+<body>
+<header><div class="logo"><span class="seal">潮</span><strong>潮汐镇 · 夜班车</strong></div><nav id="nav"></nav></header>
+<main id="stage" class="sheet" aria-live="polite"></main>
+<footer><span>潮汐镇交通处　／　冬季临时班次</span><span>单人文字游戏　·　仅在本页运行</span></footer>
+<dialog id="drawer" aria-labelledby="drawerTitle"></dialog>
+<template id="poster">
+<svg viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="月色照着海湾和堤岸的小屋，亮着暖黄灯光的末班车停在站牌下。">
+<defs>
+<linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#123d40" offset=".35"/><stop stop-color="#256163" offset=".63"/><stop stop-color="#8ca99a" offset="1"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#548c84"/><stop offset="1" stop-color="#1d5960"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#fee3a3" stop-opacity=".32"/><stop offset="1" stop-color="#fee3a3" stop-opacity="0"/></radialGradient>
+<linearGradient id="beam"><stop stop-color="#ffda88" stop-opacity="0"/><stop offset="1" stop-color="#ffda88" stop-opacity=".56"/></linearGradient>
+<pattern id="print" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#192b30" fill-opacity=".15"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0h1000v400H0Z"/>
+<circle cx="421" cy="27" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="761" cy="38" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="550" cy="137" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="826" cy="85" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="777" cy="118" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="812" cy="118" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="519" cy="92" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="648" cy="172" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="540" cy="46" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="791" cy="8" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="949" cy="140" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="866" cy="156" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="730" cy="144" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="724" cy="181" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="593" cy="147" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="662" cy="70" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="973" cy="162" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="658" cy="100" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="462" cy="171" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="559" cy="20" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="710" cy="127" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="874" cy="122" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="983" cy="87" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="794" cy="128" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="571" cy="157" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="511" cy="37" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="778" cy="40" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="723" cy="141" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="906" cy="28" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="967" cy="73" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="447" cy="76" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="606" cy="125" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="650" cy="178" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="713" cy="10" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="484" cy="165" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="874" cy="174" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="475" cy="163" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="970" cy="112" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="574" cy="179" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="462" cy="132" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="908" cy="99" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="790" cy="88" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="874" cy="143" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="692" cy="173" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="861" cy="62" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="824" cy="68" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="462" cy="18" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="806" cy="89" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="798" cy="111" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="902" cy="16" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="494" cy="17" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="615" cy="133" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="653" cy="99" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="538" cy="156" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="954" cy="158" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="588" cy="101" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="631" cy="45" r="1.6" fill="#e4e3b8" opacity=".7"/><circle cx="883" cy="150" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="958" cy="32" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="684" cy="121" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="490" cy="16" r="0.8" fill="#e4e3b8" opacity=".7"/><circle cx="566" cy="110" r="0.8" fill="#e4e3b8" opacity=".7"/>
+<circle cx="767" cy="96" r="133" fill="url(#halo)"/><circle cx="767" cy="96" r="45" fill="#f9dda2"/>
+<path fill="#e3dcb6" opacity=".26" d="M510 132h204l-31-4-23-8-32 4-34-1ZM793 85h150l-60-5-28-9-30 8z"/>
+<path fill="#447576" d="M251 260 455 190 509 204 597 166 707 207 783 186 839 197 1000 134V270H0Z"/>
+<path fill="#275659" d="M0 216 57 203 103 220 152 215 257 245 409 210 468 233 555 194 627 215 659 207 705 220 786 204 899 180 1000 151V270H0Z"/>
+<path fill="#123f43" d="M0 257v-19l12.5 -8 12.5 8v19Z"/><rect x="10" y="242" width="3" height="5" fill="#ffe096"/><rect x="16" y="242" width="3" height="5" fill="#ffe096"/><path fill="#123f43" d="M23 257v-34l12 -8 12 8v34Z"/><rect x="27" y="227" width="3" height="5" fill="#ffe096"/><rect x="33" y="227" width="3" height="5" fill="#9cc2b0"/><path fill="#123f43" d="M45 257v-16l10 -8 10 8v16Z"/><rect x="49" y="245" width="3" height="5" fill="#9cc2b0"/><rect x="55" y="245" width="3" height="5" fill="#9cc2b0"/><rect x="61" y="245" width="3" height="5" fill="#9cc2b0"/><path fill="#123f43" d="M63 257v-27l14 -8 14 8v27Z"/><rect x="67" y="234" width="3" height="5" fill="#ffe096"/><rect x="73" y="234" width="3" height="5" fill="#ffe096"/><path fill="#123f43" d="M89 257v-28l17 -8 17 8v28Z"/><rect x="93" y="233" width="3" height="5" fill="#9cc2b0"/><rect x="105" y="233" width="3" height="5" fill="#ffe096"/><path fill="#123f43" d="M121 257v-25l18.5 -8 18.5 8v25Z"/><rect x="125" y="236" width="3" height="5" fill="#9cc2b0"/><path fill="#123f43" d="M156 257v-22l17 -8 17 8v22Z"/><path fill="#123f43" d="M188 257v-25l10.5 -8 10.5 8v25Z"/><rect x="204" y="236" width="3" height="5" fill="#9cc2b0"/><path fill="#123f43" d="M207 257v-12l16 -8 16 8v12Z"/><rect x="217" y="249" width="3" height="5" fill="#ffe096"/><path fill="#123f43" d="M237 257v-10l13.5 -8 13.5 8v10Z"/><rect x="241" y="251" width="3" height="5" fill="#ffe096"/><path fill="#123f43" d="M262 257v-20l17 -8 17 8v20Z"/><rect x="272" y="241" width="3" height="5" fill="#ffe096"/><rect x="278" y="241" width="3" height="5" fill="#ffe096"/><path fill="#123f43" d="M294 257v-12l16.5 -8 16.5 8v12Z"/><rect x="298" y="249" width="3" height="5" fill="#ffe096"/><rect x="304" y="249" width="3" height="5" fill="#9cc2b0"/><rect x="310" y="249" width="3" height="5" fill="#ffe096"/><path fill="#19494c" d="M350 247v-14l17 -8 17 8v14Z"/><rect x="354" y="237" width="3" height="5" fill="#ffe096"/><rect x="360" y="237" width="3" height="5" fill="#ffe096"/><rect x="366" y="237" width="3" height="5" fill="#9cc2b0"/><path fill="#19494c" d="M382 247v-28l13.5 -8 13.5 8v28Z"/><rect x="386" y="223" width="3" height="5" fill="#ffe096"/><rect x="392" y="223" width="3" height="5" fill="#9cc2b0"/><path fill="#19494c" d="M407 247v-15l20 -8 20 8v15Z"/><rect x="417" y="236" width="3" height="5" fill="#9cc2b0"/><path fill="#19494c" d="M445 247v-28l19 -8 19 8v28Z"/><rect x="455" y="223" width="3" height="5" fill="#9cc2b0"/><path fill="#19494c" d="M481 247v-32l19.5 -8 19.5 8v32Z"/><rect x="485" y="219" width="3" height="5" fill="#ffe096"/><rect x="491" y="219" width="3" height="5" fill="#9cc2b0"/><path fill="#19494c" d="M518 247v-25l13 -8 13 8v25Z"/><rect x="522" y="226" width="3" height="5" fill="#9cc2b0"/><path fill="#19494c" d="M542 247v-25l10 -8 10 8v25Z"/><rect x="546" y="226" width="3" height="5" fill="#9cc2b0"/><rect x="552" y="226" width="3" height="5" fill="#9cc2b0"/><rect x="558" y="226" width="3" height="5" fill="#9cc2b0"/><path fill="#19494c" d="M560 247v-28l10 -8 10 8v28Z"/><rect x="570" y="223" width="3" height="5" fill="#ffe096"/><rect x="576" y="223" width="3" height="5" fill="#9cc2b0"/><path fill="#1c4847" d="M809 213v-9l14.5 -8 14.5 8v9Z"/><rect x="813" y="208" width="3" height="5" fill="#ffe096"/><rect x="819" y="208" width="3" height="5" fill="#9cc2b0"/><path fill="#1c4847" d="M836 213v-21l16 -8 16 8v21Z"/><path fill="#1c4847" d="M866 213v-18l10 -8 10 8v18Z"/><rect x="876" y="199" width="3" height="5" fill="#9cc2b0"/><rect x="882" y="199" width="3" height="5" fill="#9cc2b0"/><path fill="#1c4847" d="M884 213v-14l10 -8 10 8v14Z"/><rect x="888" y="203" width="3" height="5" fill="#ffe096"/><rect x="894" y="203" width="3" height="5" fill="#ffe096"/><rect x="900" y="203" width="3" height="5" fill="#ffe096"/><path fill="#1c4847" d="M902 213v-30l11.5 -8 11.5 8v30Z"/><rect x="912" y="187" width="3" height="5" fill="#9cc2b0"/><rect x="918" y="187" width="3" height="5" fill="#ffe096"/><path fill="#1c4847" d="M923 213v-31l17.5 -8 17.5 8v31Z"/><rect x="927" y="186" width="3" height="5" fill="#ffe096"/><rect x="939" y="186" width="3" height="5" fill="#9cc2b0"/><path fill="#1c4847" d="M956 213v-21l17.5 -8 17.5 8v21Z"/><rect x="960" y="196" width="3" height="5" fill="#9cc2b0"/><rect x="966" y="196" width="3" height="5" fill="#ffe096"/><rect x="972" y="196" width="3" height="5" fill="#ffe096"/><path fill="#1c4847" d="M989 213v-14l12 -8 12 8v14Z"/><rect x="993" y="203" width="3" height="5" fill="#9cc2b0"/><rect x="999" y="203" width="3" height="5" fill="#9cc2b0"/><rect x="1005" y="203" width="3" height="5" fill="#ffe096"/><path fill="#1c4847" d="M1011 213v-28l19.5 -8 19.5 8v28Z"/><rect x="1015" y="189" width="3" height="5" fill="#9cc2b0"/><rect x="1027" y="189" width="3" height="5" fill="#ffe096"/>
+<path d="M0 249L456 238 617 228 798 223 1000 211V390H0Z" fill="url(#water)"/>
+<path d="M405 315h25" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M198 289h9" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M523 292h11" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M672 273h22" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M499 254h39" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M919 287h26" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M342 282h18" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M1 328h7" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M925 318h44" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M681 261h21" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M760 283h6" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M768 257h47" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M56 292h17" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M891 288h40" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M576 315h25" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M380 308h39" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M957 284h16" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M352 271h30" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M948 255h46" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M450 296h10" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M865 317h38" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M692 295h19" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M481 258h42" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M859 311h7" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M241 252h45" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M296 290h32" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M652 264h14" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M696 291h42" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M827 294h46" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M913 296h17" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M93 294h12" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M594 265h16" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M450 270h14" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M549 330h9" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M977 324h19" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M470 259h23" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M760 259h27" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M261 314h37" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M299 269h12" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M415 308h32" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M693 334h19" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M833 331h14" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M317 305h38" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M647 318h29" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M164 271h28" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M388 323h34" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M225 295h35" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M144 281h25" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M843 327h39" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M628 268h28" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M731 263h46" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M568 254h16" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M369 324h40" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M415 312h9" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M393 284h40" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M694 275h26" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M933 299h31" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M86 273h31" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M875 317h24" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M358 309h14" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M913 307h27" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M777 336h46" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M374 283h35" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M868 271h47" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M517 314h25" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M67 296h7" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M532 292h22" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M527 291h47" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M871 328h24" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M37 324h9" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M742 276h40" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M469 332h28" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M74 334h9" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M618 290h31" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M108 339h34" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M318 315h28" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M211 253h42" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M745 316h8" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M673 279h37" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M810 309h44" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M410 340h33" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M45 341h15" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M863 263h12" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M473 288h45" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M638 303h16" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M870 283h27" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M503 265h17" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M694 266h25" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M391 316h44" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M731 305h28" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M545 254h30" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M378 254h9" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M706 341h20" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="2"/><path d="M238 288h42" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/><path d="M586 280h22" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M709 277h13" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M7 274h34" stroke="#ffde94" stroke-opacity=".38" stroke-width="2"/><path d="M147 300h8" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M461 317h36" stroke="#a1c7ad" stroke-opacity=".38" stroke-width="1"/><path d="M835 293h16" stroke="#ffde94" stroke-opacity=".38" stroke-width="1"/>
+<path d="M0 317Q140 351 347 295L370 311 264 371H0Z" fill="#285755"/>
+<g fill="#0f3436"><path d="M0 357 1000 295V400H0Z"/><path d="M0 335 422 315V320L0 345Z"/><rect x="0" y="330" width="4" height="40"/><rect x="49" y="327.8" width="4" height="40"/><rect x="98" y="325.6" width="4" height="40"/><rect x="147" y="323.4" width="4" height="40"/><rect x="196" y="321.2" width="4" height="40"/><rect x="245" y="319" width="4" height="40"/><rect x="294" y="316.8" width="4" height="40"/><rect x="343" y="314.6" width="4" height="40"/><rect x="392" y="312.4" width="4" height="40"/></g>
+<path d="M0 375L1000 312V385L605 400H0Z" fill="#245050"/>
+<g transform="translate(522 218) rotate(-3)">
+<ellipse cx="151" cy="145" rx="215" ry="13" fill="#102f31"/>
+<path d="M-14 103-285 151 -140 156 29 121" fill="url(#beam)"/>
+<g fill="#092e33" stroke="#133c3d" stroke-width="4"><circle cx="44" cy="128" r="26"/><circle cx="268" cy="128" r="26"/></g>
+<g fill="#57807a"><circle cx="44" cy="128" r="12"/><circle cx="268" cy="128" r="12"/></g>
+<path fill="#f6d7a1" d="M9 1h300q21 1 21 26v99h-31a32 32 0 0 0-63 0H76a32 32 0 0 0-64 0h-26V71L-4 13Q-2 1 9 1"/>
+<path fill="#b74b33" d="M-14 85H330v41h-31a32 32 0 0 0-63 0H76a32 32 0 0 0-64 0h-26Z"/>
+<path fill="#143939" d="M7 10h49v63H-9l9-54Zm59 2h44v110H66Z"/>
+<path fill="#ffce7c" d="M6 28h44v39H0Zm66-10h13v57H72Zm19 0h13v57H91Z"/>
+<path fill="#153c3e" d="M7 62h21q0-12 10-12a8 8 0 1 1 5 0q6 1 7 12v5H10Z"/>
+<rect x="118" y="12" rx="3" width="37" height="61" fill="#123f41"/><path fill="#ffcd80" d="M122 17h29v50h-29Z"/><path stroke="#163b40" stroke-width="3" d="M122 31h29"/><rect x="159" y="12" rx="3" width="37" height="61" fill="#123f41"/><path fill="#ffcd80" d="M163 17h29v50h-29Z"/><path stroke="#163b40" stroke-width="3" d="M163 31h29"/><rect x="200" y="12" rx="3" width="37" height="61" fill="#123f41"/><path fill="#ffcd80" d="M204 17h29v50h-29Z"/><path stroke="#163b40" stroke-width="3" d="M204 31h29"/><rect x="241" y="12" rx="3" width="37" height="61" fill="#123f41"/><path fill="#dfa15a" d="M245 17h29v50h-29Z"/><path stroke="#163b40" stroke-width="3" d="M245 31h29"/><rect x="282" y="12" rx="3" width="37" height="61" fill="#123f41"/><path fill="#ffcd80" d="M286 17h29v50h-29Z"/><path stroke="#163b40" stroke-width="3" d="M286 31h29"/>
+<path d="M130 67q1-14 9-13a8 8 0 1 1 5 0q5 2 7 13M206 67q0-12 4-12a8 8 0 1 1 9-1q8 2 10 13M247 67q2-12 8-12a7 7 0 1 1 7 0q6 4 6 12" fill="#375654"/>
+<path d="M-13 80H330M-12 90H59M116 90H330" stroke="#6d3d30" stroke-width="2"/>
+<rect x="-18" y="100" width="16" height="11" rx="3" fill="#fff2aa"/><circle cx="-10" cy="105" r="46" fill="url(#halo)"/><path stroke="#f1d9af" stroke-width="2" d="M141 104h65m-57 5h49"/> <rect x="322" y="99" width="8" height="12" fill="#ffc07c"/></g>
+<path fill="none" stroke="#0c3436" stroke-width="7" d="M434 362V184m494 145V103l-18-12h-34"/><circle cx="434" cy="201" r="28" fill="#f2e3bc" stroke="#173e3c" stroke-width="4"/><path d="M418 201h32" stroke="#ad4630" stroke-width="9"/>
+<circle cx="875" cy="107" r="87" fill="url(#halo)"/><ellipse cx="875" cy="100" rx="17" ry="6" fill="#ffdc84"/><path d="M855 99q19-23 40 0" fill="#11373a"/>
+<path fill="#f5d799" opacity=".54" d="m25 395 128-8-14 5L24 400Zm246-15 91-6-13 5-88 5Zm588-39 113-7-5 5-120 7Z"/>
+<path fill="url(#print)" d="M0 0h1000v400H0z"/></svg>
+
+</template>
+<script>
+function initZH(restored){
+'use strict'; const EN=false;
+
+'use strict';
+const $=id=>document.getElementById(id);
+const stage=$('stage'),nav=$('nav'),drawer=$('drawer');
+const clean=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stops=['签章','问卷','回电','批复','复议','问责','换届','回执'];
+const who=['陈苇','薛姨','宋野','容姐','谭舟','周砚','姚雪','余伯'];
+const area=['东堤','西湾'];
+const reg=['一人举证即受理','七人中至少四人同意才受理'];
+const mandate=['原经办处自查','轮值组可以发回重审','轮值组可以直接改判'];
+const qualification=['三人同时到场','两人分时核验','一人实名可提案'];
+let s={},page=0,busy=false;
+const role=()=>s.person===0?0:5;
+const contact=()=>s.call===0?'余伯':'薛姨';
+const voteN=()=>((role()===0?4:5)+(s.vote===0?1:0));
+const finalVote=()=>voteN()-1-Number(s.call===0&&noteGiven())+Number(s.revote===0)-Number(s.vote===0);
+const fav=()=>finalVote()>=4?0:1;
+const reviewed=()=>s.rule===0||s.support===0;
+const timeSpent=()=>s.returnCall===0? (grade(0)===2?1:2):0;
+const noteGiven=()=>s.returnCall===0||grade(0)===2;
+const slip=(a,b)=>`<div class="slip"><strong>${a}</strong><span class="hint">${b}</span></div>`;
+const quote=(body,by)=>`<blockquote>“${body}”${by?`<small>—— ${by}</small>`:''}</blockquote>`;
+const box=body=>`<div class="box">${body}</div>`;
+const accord=(title,body,open=false)=>`<details ${open?'open':''}><summary>${title}</summary>${body}</details>`;
+const entry=(a,b)=>`<div class="entry"><b>${a}</b><span>${b}</span></div>`;
+const badge=(a)=>`<span class="tag">${a}</span>`;
+const mini=(name,handler)=>`<button class="mini" onclick="${handler}">${name}</button>`;
+function panel(n,eye,title,desc,html){
+return `<div class="stops">${stops.map((a,i)=>`<div class="${i===n?'here':i<n?'past':''}" ${i===n?'aria-current="step"':''}><i></i>${a}</div>`).join('')}</div><section class="page"><div class="over">${eye}</div><h2 id="title" tabindex="-1">${title}</h2><div class="story">${desc}</div>${html}</section>`
+}
+function opts(k,arr,cols=false){
+return `<div class="choices ${cols?'cols':''}" data-for="${k}">${arr.map(([a,b],i)=>`<button type="button" class="pick" data-k="${k}" data-i="${i}" aria-pressed="${s[k]===i}" onclick="choose('${k}',${i})"><span class="mark">${String.fromCharCode(65+i)}</span><span><b>${a}</b>${b?`<small>${b}</small>`:''}</span></button>`).join('')}</div>`
+}
+function next(label,p,fields=[],hint=""){
+return `<div class="next"><span id="why" class="hint" data-init="${clean(hint)}"></span><button id="forward" class="action" data-needs="${fields.join(' ')}" onclick="go(${p})">${label} <span aria-hidden="true">→</span></button></div>`
+}
+function choose(k,i){
+ if(busy)return;
+ s[k]=i;
+ document.querySelectorAll(`[data-k="${k}"]`).forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.i)===i));
+ update();
+}
+function update(){
+ if($('forward')){
+ const missing=$('forward').dataset.needs.split(' ').filter(k=>k&&s[k]===undefined).length;
+ $('forward').disabled=!!missing;
+ $('why').textContent=missing?`还有 ${missing} 项待选择`:$('why').dataset.init;
+ }
+ if($('forecast'))$('forecast').innerHTML=forecast(page===4.5?0:1);
+ if($('preview'))$('preview').innerHTML=s.plan===undefined?'':route(s.plan,0,false);
+ if($('repreview'))$('repreview').innerHTML=s.replan===undefined?'':route(s.replan,fav(),true);
+ if($('notice'))$('notice').innerHTML=s.reply===undefined||s.plan===undefined?'':box(`<b>公示预览</b><p>${replyText()}</p>`);
+ if($('feeling'))$('feeling').textContent=echo();
+}
+function go(p){
+ if(busy)return;
+ page=p;
+ if(p===0)s={};
+ render();
+ window.scrollTo({top:0,behavior:'instant'});
+}
+function popup(title,body){
+ drawer.innerHTML=`<div class="row"><h2 id="drawerTitle">${title}</h2><button class="outline" onclick="dismiss()">关闭</button></div>${body}`;
+ if(!drawer.open)drawer.showModal();
+}
+function startOver(){
+ if(busy)return;
+ popup('重新开局？',`<p>这会清空本局问卷、掷骰结果和回执。</p><div class="next"><button class="outline" onclick="dismiss()">继续本局</button><button class="action red" onclick="dismiss();go(0)">清空并返回</button></div>`)
+}
+function guide(){
+popup('值班手册',`<h3>一人分饰多角</h3><p>你会先写规则，再扮演乘客、联络员、负责人和受益者。同一个人可以喜欢结果，却认为程序有问题。每次换座位，请按新角色的处境决定。</p><h3>两次沟通检定</h3><p>掷两枚六面骰，点数相加，再算上列出的修正。达到门槛为成功，差 1 到 2 点为部分成功，差得更多则另想办法。成功率按 36 种等可能点数组合计算。每次只掷一次。</p><p>检定影响当事人愿意说多少。问卷如何计票、受理条件、申诉资格和核实过的文件始终按规则处理。</p><h3>看回执，换条规则再试</h3><p>故事、人物及票数均为虚构。结局保留每项代价，不设标准答案。全程离线，不收集或上传内容，刷新即重新开始。可以在结尾重走复议分支，保留已掷出的点数。</p>`)
+}
+function log(){
+ let lines=entry('共同预算','每晚一辆车，最多五座。六夜里东堤五人、西湾三人，每个人每晚都想回家。');
+ if(s.rule!==undefined)lines+=entry('受理规则',reg[s.rule]);
+ if(page>3)lines+=entry('你的问卷',`${who[role()]} 投给${area[s.vote]}。${privateText()}`);
+ if(s.d0)lines+=entry('第一次回电',`${contact()} · ${rollText(0)}`);
+ if(page>5)lines+=entry('转述',relay()+` 用去 ${timeSpent()} 格时间。`);
+ if(page>6)lines+=entry('首份批复',replyText());
+ if(page>7)lines+=entry('异议',reviewed()?'已受理，第一夜停开。':'未获受理，按原表发车。');
+ if(page>=9)lines+=entry('最终班次',summary());
+ if(s.d1&&page>=9)lines+=entry('再次联系',rollText(1));
+ if(page>10)lines+=entry('问责',mandate[s.audit]);
+ if(page>11)lines+=entry('下届提案',qualification[s.gate]);
+ popup('随身卷宗',`<div style="margin-top:20px">${lines}</div>`)
+}
+function render(){
+ nav.innerHTML=mini('玩法','guide()')+(page?mini('卷宗','log()')+mini('重开','startOver()'):'');
+ stage.innerHTML=scenes[page]();
+ update();
+}
+function cover(){
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">潮汐镇　/　今晚值班　01</div><h1>谁的末班车</h1><p>八个人，七张问卷，一辆车。<br>有人说「不用了」，你会怎么记？</p></div></div><div class="lobby"><div><p>今晚十点半，码头只剩一辆小巴。<br>去东堤，还是去西湾？你写下的每一句话，都会换一个人来读。</p><div class="hint">单人 · 约 8–12 分钟　／　角色扮演 · 两次掷骰 · 多种结局</div></div><button class="action red" onclick="go(1)">翻开值班簿　→</button></div>`
+}
+const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
+const target=i=>i===0?8:9;
+function mods(i){
+ const m=[s.call===0?['旧怨 · 你曾把拒绝上门写成没有需求',-2]:['旧识 · 只在站台打过照面',0]];
+ if(i===0){
+  if(s.prep===(s.limit===3?1:0))m.push(['调出原始记录',1]);
+  if(s.prep===(s.limit===3?0:1))m.push(s.call===0?['当面承认上次误记',2]:['先说清对方可以纠正你',1]);
+  if(s.prep===2)m.push(['没做准备',0]);
+  if(s.opening===0)m.push(['承诺回读',1]);
+  if(s.opening===1)m.push(['按常规询问',0]);
+  if(s.opening===2)m.push(['拿多数意见催促',-1]);
+ }else{
+  if(grade(0)===2)m.push(['第一次谈得顺利',1]);
+  if(s.opening===0)m.push(s.returnCall===0?['兑现了回读承诺',2]:['说好回电却失约',-2]);
+  else if(s.returnCall===0)m.push(['主动让对方校正记录',1]);
+  if(s.call===0&&s.prep===(s.limit===3?0:1))m.push(['上次认真道过歉',1]);
+  if(s.reply===0)m.push(['负责人具体答复了异议',1]);
+  if(timeSpent()===2)m.push(['补录赶上末班交接，时间紧',-1]);
+  if(s.ask===0)m.push(['提供签字记录，请对方逐句核对',1]);
+  if(s.ask===1)m.push(['需本人公开出席',-1]);
+  if(s.ask===2)m.push(['可匿名作证',2]);
+ }
+ return m;
+}
+const bonus=i=>mods(i).reduce((a,b)=>a+b[1],0);
+const sum=i=>s['d'+i][0]+s['d'+i][1]+bonus(i);
+const grade=i=>sum(i)>=target(i)?2:sum(i)>=target(i)-2?1:0;
+const result=['未通过','部分成功','成功'];
+function rollText(i){
+ const d=s['d'+i];return d?`${d.join(' + ')} ${bonus(i)<0?'−':'+'} ${Math.abs(bonus(i))} = ${sum(i)}　${result[grade(i)]}（门槛 ${target(i)}）`:'等待掷骰';
+}
+function forecast(i){
+ let b=bonus(i),count=[0,0,0];
+ for(let a=1;a<=6;a++)for(let d=1;d<=6;d++){
+ const k=a+d+b-target(i);count[k>=0?2:k>=-2?1:0]++
+ }
+ const pct=n=>Number((100*n/36).toFixed(1))+'%';
+ return `<div class="row"><b>2D6 ${b===0?'+ 0':signed(b)}　／　门槛 ${target(i)}</b><span class="over">检定　0${i+1}</span></div><div class="mods">${mods(i).map(([a,v])=>`<div class="row"><span>${a}</span><strong>${signed(v)}</strong></div>`).join('')}</div><div class="odds">${[2,1,0].map(j=>`<i style="width:${count[j]/36*100}%"></i>`).join('')}</div><div class="row hint">${[2,1,0].map(j=>`<span>${result[j]} ${pct(count[j])}</span>`).join('')}</div>`;
+}
+const die=v=>`<div aria-label="${v}点" class="die">${Array.from({length:9},(_,j)=>`<i class="${['','4','08','048','0268','02468','023568'][v].includes(String(j))?'pip':''}"></i>`).join('')}</div>`;
+function diceUI(i){
+ const rolled=s['d'+i];
+ return `<div class="box" id="forecast"></div>`+(rolled?`<div id="diceEnd"><div class="roll">${rolled.map(die).join('')}<b>${rollText(i)}</b></div>${i===0?firstOutcome():secondOutcome()}</div>${next(i===0?'整理通话记录':'调阅签字簿',i===0?5:10,[],s.replay&&i===1?'沿用首局骰面，重新计算修正。':'本次结果已记入卷宗。')}`:`<div class="next"><span class="hint" id="why" data-init="差 1–2 点为部分成功。"></span><button class="action red" data-needs="${i===0?'prep opening':'ask'}" id="forward" onclick="roll(${i})">${s.replay&&i===1?'沿用骰面检定':'掷两枚骰子'} <span aria-hidden="true">⚄</span></button></div>`)
+}
+function roll(i){
+ if(busy||s['d'+i])return;
+ busy=true;
+ const one=()=>Math.floor(Math.random()*6)+1;
+ s['d'+i]=i===1&&s.saved?s.saved:[one(),one()];
+ render();
+ stage.querySelectorAll('[data-k]').forEach(b=>b.disabled=true);
+ $('diceEnd').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});
+ busy=false;
+}
+
+
+
+const charter=()=>panel(0,'第一轮　／　临时交通委员','先签规则，再拿车票',`<p>海桥封了。连续六晚，码头只有一辆五座小巴，每晚十点半发车。东堤住着五名乘客，西湾三名。开往一边，另一边的人就得另想办法。</p><p>上周六晚车都去了东堤。公示上写着，西湾还有厂车。今晚有人提出，公示如果写错了，谁能要求重查？</p>`,
+box('<b>共同条款</b><p>一人一票选优先方向。负责人依票数排班，可以均分，也可以向得票多的一边倾斜。投票后若核实漏发了重要材料，须重新投票，第一晚将停开。</p>')+
+'<h3>你还没拿到角色卡。请选择受理条件。</h3>'+opts('rule',[
+ ['一个人带收件凭据就能启动核查','少数也能独立申请。即使多数想按时发车，也得先查。'],
+ ['七名投票人里，至少四人同意','能挡下仓促的申请。如果得利的一方不愿复议，凭据也可能被搁置。']
+])+next('签署并领取角色卡',2,['rule'],'本轮公布后不能临时改门槛。'));
+const casting=()=>panel(1,'第一轮　／　乘客','住在海的哪一边？','你只替一名乘客作答。接下来你会换到对面，看看别人怎么处理这张问卷。',
+ opts('person',[
+ ['01　陈苇 · 东堤','面馆打烊后，你赶去码头。女儿每天都留一盏灯，昨晚你进门时灯还亮着，孩子已经睡着了。'],
+ ['06　周砚 · 西湾','你做印刷夜班。上周六晚，你搭同事的车回家。今天他把车钥匙交回去了，说厂里有张新通知。']
+ ],true)+next('取出问卷',3,['person']));
+function reasons(){
+return ['车上多坐一个，就少一个人绕远。','上周去过哪边，这周总该算进去。','请先核对厂车到底还开不开。']
+}
+function privateText(){return reasons()[s.reason]+(s.add?' '+clean(s.add):'')}
+const form=()=>panel(1,`第一轮　／　${who[role()]} · ${area[s.person]}`,'纸上只留了两行',s.person===0?'收银机吐出最后一张小票。你用它垫着薄薄的问卷。西湾的同事问，明天能不能把最后一班让给他们。':'后视镜上空了，往日那串厂车钥匙已经取下。住在东堤的同事也来领表，她说，明天是女儿的生日。',
+ '<h3>哪一边应该优先？</h3>'+opts('vote',[['东堤','五人，上一期得六晚'],['西湾','三人，上一期得零晚']],true)+
+ '<h3>只能把一句话放进汇总表</h3>'+opts('reason',reasons().map(x=>[x]))+
+ '<label for="extra" class="hint">另附给联络员的话（选填，最多 90 字，仅联络员和你能看到）</label><textarea id="extra" maxlength="90" placeholder="如果他们只看到我的一票……" oninput="setNote(this.value)"></textarea>'+
+ next('封好，交给联络员',4,['vote','reason'],'票项和勾选理由进入汇总。附言不作自动判分。'));
+function callPage(){
+ const chose=s.call!==undefined;
+ return panel(2,'第一轮　／　联络员','最后一个回电名额',`<p>码头办公室要关门了。你翻到刚才那张问卷。</p>${quote(privateText(),`${who[role()]} · 投给${area[s.vote]}`)}<p>八个人只交来七张表。有两句话听起来都很清楚，你却不太放心。公示前只来得及找一人核实。</p>`,
+ opts('call',[
+ ['余伯 · 西湾「不用了」','没交表。上回你把他拒绝上门登记写成了不需要车。他至今还记得。旧怨 −2。'],
+ ['薛姨 · 东堤「我们五个人一起」','她替邻居送过表。有人想把这句当成五人联署，要求包下六晚。普通关系 ±0。']
+ ])+next('拿起电话',4.5,['call'],chose?'':'回电不能替没投票的人补投。'))
+}
+function phone(){
+ const yu=s.call===0;
+ return panel(2,`第一轮　／　联络员 · 致电${contact()}`,'第一声「喂」',yu?'“又是你？上次我说不用上门，你在表里是怎么写我的？”':'“五个人一起交的。你们说我是领头人？这话可得掰扯清楚。”',
+ '<h3>拨号前，你做了什么？</h3>'+opts('prep',[
+ ['调出上次记录，核对原话　+1'],
+ [yu?'承认上次把意思记反了　+2':'先说明随时可以纠正记录　+1'],
+ ['直接开始，没有准备　±0']
+ ])+'<h3>你会怎么开口？</h3>'+opts('opening',[
+ ['“我写完会读给您听，您说行我再交。”　+1','这是一个承诺。下一次通话会记得。'],
+ ['“我想弄清楚，您说的那句话是什么意思？”　±0'],
+ ['“好几个人都同意了，就差您一句话。”　−1']
+ ])+diceUI(0))
+}
+function actual(){return s.call===0?'我说不用了，是因为八点收表，我八点十分才下船。车我当然要坐。':'我们五个一起交表，没说六夜都给我们。要是西湾没有厂车，我愿意改票。'}
+function firstOutcome(){
+ return grade(0)===2?quote(actual(),contact()+' · 同意记入摘要'):grade(0)===1?quote(s.call===0?'你看过收表的钟没有？':'送表就是送表。你写好了先念给我听。',contact()+' · 只留下一句提醒'):quote('别又替我把话说完了。想核对，拿登记簿来。',contact()+' · 电话挂断')
+}
+function relay(){
+ if(noteGiven())return `${contact()}说过，“${actual()}”`;
+ return grade(0)===1?(s.call===0?'余伯请联络员核对收表时间，乘车需求尚待确认。':'薛姨提到代交问卷，未证实联署。'):`${contact()}的原意仍待核实，没有替本人补写。`
+}
+const desk=()=>panel(2,'第一轮　／　联络员','写进摘要前，再花几分钟？',s.opening===0?'电话是挂了，你还欠对方一次回读。':'问卷箱锁了。收表处还留着一本有签字的值班簿。',
+ box(`<b>草稿</b><p>${grade(0)===2?actual():s.call===0?'余伯说“不用了”。究竟拒绝了什么？':'薛姨说“五个人一起”。是否联署？'}</p>`)+
+ opts('returnCall',[
+ [grade(0)===2?'读回摘要，请本人签认':'带登记簿去补录，请本人核对','花 '+(grade(0)===2?'一格时间。':'两格时间。后续调查时会更匆忙，检定 −1。')+(s.opening===0?'兑现承诺，下次 +2。':'主动核对，下次 +1。')],
+ ['先送交现有记录，不再回电',`${grade(0)===2?'保留通话已确认的原意。':'不确定的地方标为待查。'}${s.opening===0?'这会失约，下次 −2。':'保留调查时间。'}`]
+ ])+next('把七张表交给负责人',6,['returnCall'],'补录可以补上意见，不能改动截止前的票数。'));
+function ballots(){
+ const fixed=['我想赶在她还醒着时回去。','听说西湾有车，我才选东堤。','要是厂车停了，余伯也想坐，我就改投西湾。','这一趟能坐满五个人。','我刚把那辆旧自行车送人。','上周一次都没轮到西湾。','厂车表还是上个月那张，请查一下。'];
+ return who.map((n,j)=>entry(`0${j+1}　${n}`,j===7?`未交表 · ${s.call===0&&noteGiven()?'收表时还在船上，想搭车。':'未计入票数，意愿未录。'}`:`<b>${area[j===role()?s.vote:Number(j>=5)]}</b>　${j===role()?reasons()[s.reason]:fixed[j]}`)).join('')
+}
+function nights(plan,preferred,delay){
+ const a=(delay?[3,4,5]:[4,3,6])[plan];
+ const other=6-Number(delay)-a;
+ return preferred===0?[a,other]:[other,a]
+}
+function route(plan,preferred,delay){
+ const [e,w]=nights(plan,preferred,delay);
+ let routeList=delay?['停开']:[],total=e+w;
+ for(let j=0;j<total;j++)routeList.push(Math.round((j+1)*e/total)>Math.round(j*e/total)?'东堤':'西湾');
+ return `<div class="days">${routeList.map((x,i)=>`<div class="day ${x==='西湾'?'w':x==='停开'?'x':''}"><small>0${i+1}</small>${x}</div>`).join('')}</div><div class="hint">东堤每人 ${e} 晚 · 西湾每人 ${w} 晚 · 共可接送 ${5*e+3*w} 人次。${delay?'首晚停开。':''}</div>`
+}
+function replyText(){
+ let [e,w]=nights(s.plan,0,false);
+ return `东堤 ${e} 晚，西湾 ${w} 晚。`+(s.reply===0?`东堤获 ${voteN()} 票。${['按优先票倾斜，同时给西湾留两晚。','西湾上周没有车，本期两边均分。','每晚先让五座坐满，西湾本周仍要另找车。'][s.plan]}姚雪质疑厂车表的日期，我们只查到上月公示，交接时将核实。`:'已充分考虑各方意见，感谢理解与支持。')
+}
+function policy(){
+ return panel(3,'第一轮　／　交通负责人','你来签发六晚的班次',`<p>司机把车钥匙搁在表格上。五点前交到办公室的旧厂车表写着，西湾还有接送。姚雪却在问，为什么没有本月的日期。</p>`,
+ slip(`东堤 ${voteN()} 票　西湾 ${7-voteN()} 票`,'7 份回收 / 8 人　·　票只决定优先方向')+
+ box(`<b>联络员批注</b><p>${relay()}</p><p>第 ${role()+1} 张留言　${reasons()[s.reason]}</p>`)+accord('逐份批阅问卷与缺席记录',ballots())+
+ '<h3>一个座位可以空着，一晚不能拆成两趟</h3>'+opts('plan',[
+ ['东堤 4 晚 · 西湾 2 晚','优先多数，同时给西湾留车。'],
+ ['各 3 晚','弥补上周失衡，放弃部分满座班次。'],
+ ['东堤 6 晚 · 西湾 0 晚','六晚都满座。西湾将连续两期分不到小巴。']
+ ])+'<div id="preview"></div><h3>怎么回复质疑？</h3>'+opts('reply',[
+ ['写清分配理由、厂车表日期和谁去查','下次沟通检定 +1。'],['只公布班表，发统一感谢信','不会向大家许下尚未完成的核查承诺。']
+ ])+'<div id="notice"></div>'+next('张贴批复',7,['plan','reply']))
+}
+function challenge(){
+ return panel(4,'第一轮　／　东堤乘客谭舟','你已经把自行车送人了',`<p>榜上有你能坐的车。你拍下班表发给家里，转过身，姚雪递来一张盖了章的收件联。</p>${quote('厂车本周起停开。昨天下午五点四十收件，六点公示里却没有它。你能支持查一下吗？','姚雪 · 西湾')}`,
+ route(s.plan,0,false)+box(`<b>${reg[s.rule]}</b><p>姚雪已附收件联。七名投票人中，另外六人三票赞成受理、三票反对。${s.rule===1?'你这一票决定能否受理。':'无论你表态与否，收件联已达到受理条件。'}</p><p>若确认漏发，今晚两边都没车。补发后的投票也可能让东堤失去优先权。</p>`)+
+ opts('support',[['支持受理，即使今晚我得走回去'],['反对受理，今晚先让车开起来']])+
+ '<h3>最难放下的是什么？</h3>'+opts('whyVote',[['今晚等车的人'],['东堤可能丢掉多数'],['以后还有没有人敢报错']])+next('交出表态单',8,['support','whyVote'],'你是否支持、申请是否受理、最后如何改判，将分别记下。'))
+}
+function hearing(){
+ if(!reviewed())return panel(4,'第一轮　／　收件处','三票没能换来一次核查',quote('那盖这个收件章，是给谁看的？','姚雪'),box('表决 3 票赞成、4 票反对。申请留档，未启动本期重投。公开收件日志仍可在事后接受调查。')+route(s.plan,0,false)+next('查收件日志',9))
+ if(s.revote===undefined||page===8)return panel(4,'第一轮　／　重投','停运单是真的',`<p>${s.rule===0?'收件凭据触发了核查。':'四票赞成，申请获受理。'}查验发现，停运单在公示前已入柜。第一夜发车时间已过。</p>${quote('那我就换一张票。','薛姨把写着东堤的票折了两次')}`,
+ box(`薛姨改投西湾。${s.call===0&&noteGiven()?"宋野看到余伯确实想坐车，也跟着改了票。":"宋野没等到余伯的确切答复，仍投东堤。"}另外四人没改。轮到${who[role()]}了。上次你投给${area[s.vote]}。`)+opts('revote',[['东堤优先'],['西湾优先']],true)+next('唱票',8.5,['revote']))
+ return panel(4,'第一轮　／　交通负责人','剩下的五晚',`东堤 ${finalVote()} 票，西湾 ${7-finalVote()} 票。${area[fav()]}获得优先权。核查人只能把材料补齐，排班仍由你签字。`,
+ opts('replan',[[`${area[fav()]} 3 晚，另一边 2 晚`],[`${area[fav()]} 4 晚，另一边 1 晚`],[`${area[fav()]} 包下 5 晚`]])+'<div id="repreview"></div>'+next('签发新班表',9,['replan']))
+}
+function finalNights(){return reviewed()?nights(s.replan,fav(),true):nights(s.plan,0,false)}
+function summary(){let [e,w]=finalNights();return `东堤 ${e} 晚，西湾 ${w} 晚。共 ${e*5+w*3} 人次。`}
+
+
+
+function investigation(){
+ return panel(5,`第一轮　／　调查员 · 再次致电${contact()}`,'是谁把通知留在柜子里？',
+ `${summary()}${reviewed()?'班表已经纠正。':'发车后才调出那份停运单，班表没能改。'}值班记录只能证明办公室收过文件。${contact()}那天恰好在窗口，或许知道交接时发生了什么。`,
+ box(`<b>你们上一次通话</b><p>${relay()}</p><p>${s.opening===0?(s.returnCall===0?'你兑现了回读的承诺。':'你答应过回电，却让对方等了一整晚。'):'上次没有许下回电承诺。'}</p>`)+
+ '<h3>你希望对方怎样作证？</h3>'+opts('ask',[
+ ['让本人逐句核对并签字　+1','同意后，可把书面证词纳入调查。'],
+ ['请本人到公开会上当面说　−1','会上可以追问，邻居也会知道是谁作证。'],
+ ['只交匿名线索　+2','容易开口。即使成功，也只能沿线索查记录，不能据此追究个人责任。']
+ ])+diceUI(1))
+}
+function witness(){
+ if(grade(1)===0)return '未得到证词。调查只能依据收件联和公示记录。';
+ if(grade(1)===1)return '能确认交班时少了一次核对，不能确认谁看过文件。';
+ if(s.ask===2)return '匿名线索指向交班清单。调出清单，确实漏了“停运通知”一栏。不能据此点名处分。';
+ return (s.ask===1?'公开证言':'签字证言')+'与交班簿相互印证。负责人让经办员照旧表抄，未核对新收的材料。还不能断言他有意隐瞒。';
+}
+function secondOutcome(){
+ return quote([`我记得上次是怎么回事。这次你们自己查吧。`,`那天交接得太急，核对那一栏是空的。我只能说这么多。`,s.ask===2?'去找那张交班清单。答应我，别把名字写进去。':'我当时在窗口，听见负责人说“照旧表抄就行”。'][grade(1)],contact())+`<p>${witness()}</p>`
+}
+function oversight(){
+ return panel(5,'第一轮　／　镇议事会','问责交给谁？',`<p>经办员把办公室的两把钥匙放在长桌上。一把开收件柜，一把开公示栏。以前都归同一个人管。</p>`,
+ box(entry('17:40','收件联盖章。')+entry('18:00','公示沿用旧厂车表。')+entry('补充材料',witness()))+
+ '<h3>选一种长期问责办法</h3>'+opts('audit',[
+ ['经办处自查，公开更正','只用一个工作日。负责人自己查自己的交接记录，也由他判断以后是否要纠正。'],
+ ['轮值组复核，利益相关者回避','轮值组公布依据、限期发回，不能代排班次。居民可向下届组申请复查。'],
+ ['轮值组直接改判','下一次遇到排斥，可以赶在截止前改掉结果。但本届组的判断在任期内无人复查。']
+ ])+next('签发问责决定',11,['audit'],'复核权也将用于下一届的提案资格争议。'))
+}
+function remedy(){
+ let proof=grade(1)===2&&s.ask!==2;
+ return [
+ `经办处贴出更正，${proof?'负责人书面解释了沿用旧表的决定，仍负责检查自己。':'由原负责人核对下一期清单。'}`,
+ `轮值组要求收件和公示分人签字。${proof?'负责人须在下次会上答复，退出本案复核。':'现有证据不足以追究个人责任，先补交接程序。'}`,
+ `轮值组接管争议决定。${proof?'负责人被调离本案，交接记录公开。':'先补齐清单，暂不点名处分。'}本届没有再次申诉的渠道。`
+ ][s.audit]
+}
+function gates(){
+ return panel(6,'第一轮　／　届末会议','谁能把下一条路线摆上桌？',`<p>${remedy()}</p><p>换届前，议事会发现一份冒签的提案。每期只有两个议程名额。你要给新线路提案定一道门槛，明天起生效。</p>`,
+ opts('gate',[
+ ['三人同时到场签字','能当场确认身份。很难凑到第三人或同一时间的人，无法提交。'],
+ ['两人分别核实身份','允许错峰到场。复核占用一个议程名额，只剩一个位置。'],
+ ['一名居民实名即可提交','无需找同伴。两个议程名额可能很早就被先来的人用完。']
+ ])+next('公布门槛，交还钥匙',12,['gate'],'新任负责人也将沿用这条规则。'))
+}
+function petition(){
+ return panel(6,'第一轮　／　新一届 · 东堤的谭舟','现在，轮到你填申请表',`<p>两位临时卸货员改到深夜交班。你是其中一个。你们希望把发车时间推迟十五分钟，另六人不愿签字。你们只能分开来窗口。</p>`,
+ slip(qualification[s.gate],['窗口说还缺一个人。','最后一个议程名额尚在。','两份先到的提案已排满本期。'][s.gate])+
+ box(`<b>你交出去的权力</b><p>${mandate[s.audit]}</p>`)+
+ opts('appeal',[
+ ['只走普通申请，接受排队结果','不要求任何人推翻已公布的程序。'],
+ ['要求复核门槛能否达到防冒签的目的','申请核对真实身份，只争取进入讨论的机会。'],
+ ['要求审查者直接批准晚发十五分钟','可能赶上自己的新班次。另六位乘客还没谈过延误的代价。']
+ ])+next('查看申请回执',13,['appeal']))
+}
+function ruling(){
+ if(s.appeal===0)return s.gate===1?'两人完成分时核验。提案排进本期，只获得讨论资格。':s.gate===0?'普通申请缺第三名联署人，窗口退件。没有人讨论过晚发是否合适。':'你的提案排在第三。本期没有审议，转入下期的候补名单。';
+ if(s.audit===0)return s.gate===1?'经办处按原规则核验两名提案人，同意排入议程。':'经办处认为自己执行无误，维持原决定。你递交了申请，却没有独立的第二次判断。';
+ if(s.audit===2&&s.appeal===2)return '轮值组当场批准晚发十五分钟，另外六人没能表态。新表开始试行，本届没有渠道让他们质疑这次改判。';
+ if(s.gate===2)return '两份在先提案均属实。复核保留排队顺序，同时要求下一期先听你的提案。';
+ if(s.gate===1)return '两次身份核验足以排进议程。审查者没有替全车决定时间，是否晚发交给乘客讨论。';
+ return s.audit===1?'轮值组将门槛发回重订，建议用分时核验防冒签。本次暂未排入，但议事会须在下期前答复。':'轮值组允许本次改用两人分时核验，提案进入议程。其他被退件的人还不知道例外是否也适用于自己。';
+}
+function receipt(){
+ return panel(7,'第一轮　／　提案回执','你愿意再用这套规则吗？',quote(ruling(),'受理处 · 第 08 号回执')+
+ `<p>${s.person===0?'陈苇':'周砚'}取回了最初那张问卷。翻过来，背面还留着一句话。</p>`,
+ box(privateText())+`<p>${s.call===0&&noteGiven()?'余伯在旁边补了一句：“下次能不能晚十分钟收表？”':'第八张选票依然是空的。'}</p>`+
+ '<h3>暂时放下角色，用你自己的立场判断</h3>'+
+ '<p>对这六晚的分配，你满意吗？</p>'+opts('personal',[['满意'],['不满意'],['还说不清']])+
+ '<p>即使结果对你不利，你认可这次程序吗？</p>'+opts('legit',[['认可'],['不认可'],['需要更多信息']])+
+ '<p>你愿意先执行这次决定吗？</p>'+opts('accept',[['愿意'],['先执行，同时继续申诉'],['不愿意']])+
+ '<p id="feeling" class="hint"></p>'+next('封存第一轮',15,['personal','legit','accept'],'个人回答与虚构居民回访分开记录。'))
+}
+function echo(){return s.personal===0&&s.legit===1?'你对结果满意，却没有认可程序。':s.personal===1&&s.legit===0?'你不喜欢结果，仍然认可程序。':''}
+
+
+// Each round has one petition and a separate appeal about the evidence.
+const rxT=(zh,en)=>EN?en:zh;
+const rxNeeds=[4,3,3,4,2,3,4,2];
+const rxCases=[
+  [['请跟你的分身一起来','Bring your double'],
+   ['我们一个白班、一个夜班。要一起去窗口，得先让厂里学会自己上班。','I work days. My mate works nights. We can both come, if the factory can run itself.'],
+   ['值班表漏扫了背面。背面写着第二人的班次。','The office scanned only the front of the roster. The second shift is on the back.'],2,1,3,3,2],
+  [['路也跟着匿名了','The road went anonymous'],
+   ['我只让你们把公告上我的名字抹掉。怎么那条绕行的路也跟着消失了？','I asked for my name to come off the notice. What did the detour map do to deserve the same fate?'],
+   ['原件只划掉了署名，绕行说明仍在。','Only the signature was struck out. The detour notice is still in the original.'],1,1,2,4,3],
+  [['复印机也有投票权？','Does the copier get a vote?'],
+   ['我们三个合交一份，回执上就剩我一个人。下次我多印两张，能把他们变回来吗？','Three signatures went in. Only my name came out. Will two photocopies bring my neighbors back?'],
+   ['回执把一份联署算成一个人，原件有三枚签章。','A joint request was logged as one person. The original has three signatures.'],3,3,4,3,3],
+  [['眼镜忘带了，零哪来的？','Who ordered zero buses?'],
+   ['我没有填那一栏。那天我正好没带眼镜。你们怎么知道我要的是零晚？','I left it blank. I didn’t have my glasses. How did you decide that meant I wanted zero nights?'],
+   ['录入表自动把空白改成零，纸本仍留白。','The digital form turned a blank into a zero. The paper field is empty.'],2,2,3,3,1],
+  [['乘客给自己盖了个章','A very handy rubber stamp'],
+   ['昨天司机喊最后一位请上车，你猜是谁？就是给我们这条线盖章的人。','Guess who took the last seat yesterday. The very person who approved our route.'],
+   ['签批表漏列了经办人使用这条线路的申报。','The order omitted a disclosure that the clerk uses the route.'],1,1,4,4,2],
+  [['我和门牌开了个会','A meeting with a door'],
+   ['我在短信写的地址等了二十分钟。出席的有我，一扇铁门，还有一只猫。','I spent twenty minutes at the address you sent. Present at the meeting were me, an iron gate and a cat.'],
+   ['通知发送记录与实际会场地址不符。','The notice and the meeting log list different addresses.'],3,2,3,2,3],
+  [['“下次”到底是星期几？','Which day is “later”?'],
+   ['上回说以后会补。这回墙上又贴着以后会补。能不能写个具体日子？','Last time it was “we’ll make it up later.” That’s on the wall again. Could we have a date?'],
+   ['答复存根写着本期讨论补班，议程却没有这件事。','The receipt promised a make-up service discussion this round. It is missing from the agenda.'],2,1,3,4,2]
+];
+function rxCase(){
+ const n=s.history.length, last=s.history[n-1], k=(n-1)%rxCases.length, cycle=Math.floor((n-1)/rxCases.length);
+ const [title,letter,proof,count,together,votes,min,backlog]=rxCases[k];
+ // Replications rotate the signers and change the institutional pressure.
+ const side=last.e===last.w?(n%2):Number(last.e>last.w);
+ const crew=side?[5,6,7]:[0,1,2,3,4], offset=(n+cycle)%crew.length;
+ const same=crew.slice(offset).concat(crew.slice(0,offset)), other=side?[0,1,2,3,4]:[5,6,7];
+ const support=cycle===0?votes:2+((votes+cycle-2)%3);
+ const queue=1+((backlog-1+cycle)%3);
+ return {n,round:n+1,k,cycle,last,side,title,letter,proof,count,together,support,min,queue,same,other,author:who[same[0]]};
+}
+const rxRules=()=>({gate:s.gate,rule:s.rule,audit:s.audit});
+const rxLabel=(key,v)=>({gate:qualification,rule:reg,audit:mandate})[key][v];
+function rxOptions(){
+ const r=rxRules(), all=[r];
+ for(const key of ['gate','rule','audit'])for(let i=0;i<(key==='rule'?2:3);i++)
+  if(i!==r[key]) all.push({...r,[key]:i,key});
+ return all;
+}
+function rxSim(c,r){
+ const admitted=[c.together>=3,c.count>=2,c.queue<=2][r.gate];
+ const yes=c.support+Number(admitted);
+ const open=r.rule===0||yes>=4;
+ const sent=open&&r.audit===1, direct=open&&r.audit===2;
+ const nights=6-Number(sent), floor=direct?c.min:0, work=[0,1,c.queue][r.gate];
+ return {admitted,yes,open,sent,direct,nights,floor,work,first:admitted?c.same.concat(c.other):c.other.concat(c.same)};
+}
+function rxEstimate(c,m,e,pub){
+ const w=m.nights-e, heard=8-m.work-(pub?2:0);
+ const respondents=m.first.slice(0,pub?8:heard);
+ const satisfied=respondents.filter(i=>(i<5?e:w)>=rxNeeds[i]);
+ return {e,w,heard,review:m.open?2:1,answered:Number(pub),responses:respondents.length,happy:satisfied.length,respondents,satisfied};
+}
+function rxNames(arr){return arr.map(i=>who[i]).join(rxT('、',', '))||rxT('无人','None')}
+function rxDescription(c,m){
+ const news=m.admitted?rxT('提案入议程，提案一方先接回电。','The petition is on the agenda. Its side gets the first calls.'):rxT('提案未入议程，另一边先接回电。','The petition missed the agenda. The other side gets the first calls.');
+ const action=!m.open?rxT('没人重查，记录没改。照开六晚。','No review. The record remains incomplete. Schedule all six nights.'):
+  m.sent?rxT('轮值组发回补正。第一晚停开，剩下五晚由你安排。','The panel sends the file back. The first night is lost. Allocate the remaining five.'):
+  m.direct?rxT(`轮值组直接改判，${area[c.side]}至少 ${m.floor} 晚，六晚都开。`,`The panel orders at least ${m.floor} nights for ${area[c.side]}. All six run.`):
+  rxT('原处自己改错，照开六晚。没人能独立查账。','The original office corrects its own file. All six nights run, without an outside check.');
+ return `<p>${news}</p><p>${rxT(`七人里有 ${m.yes} 人愿意重查。`,`Review has ${m.yes} out of 7 votes. `)}${action}</p><p class="hint">${rxT(`核验占用 ${m.work} 个回电时段。`,`Intake uses ${m.work} callback slot${m.work===1?'':'s'}.`)}</p>`;
+}
+function rxRulesRead(){
+ return ['gate','rule','audit'].map((k,i)=>entry([rxT('提案','Proposal'),rxT('复核','Review'),rxT('问责','Authority')][i],rxLabel(k,s[k]))).join('');
+}
+function rxInstructions(c){
+ return accord(rxT('谁先接到电话？谁能改班表？','How do the rules interact?'),
+ entry(rxT('提案与异议','Two routes'),rxT('提案获准上会，该方优先接回电，一名观望者转而赞成复核。即便提案没过，一人也能另交证据提出异议。','Getting on the agenda puts the group first in the callback queue and wins one undecided review vote. Anyone can still file evidence separately.'))+
+ entry(rxT('核验工时','Intake'),rxT(`共八个时段。三人同来当场验完。分时核验另用一个。单人实名制按顺序收前两件。本案排第 ${c.queue}，每件核对占一个时段，连候补也要核对。`,`There are eight slots. Three people appearing together use no extra slots. Separate checks take one. For solo petitions, only the first two get on the agenda. This one is No. ${c.queue}. Each file costs one slot, including any waitlisted file.`))+
+ entry(rxT('受理以后','After review'),rxT('自查不耽误班车。独立发回要停开一晚。直接改判会按提案所求锁定最低晚数。三者都要更正档案。','Self-review keeps service running. Sending the file back costs a night. A binding decision locks in the requested minimum. All three require a correction.'))+
+ `<p class="hint">${rxT('这是本局设定。上会议程、受理异议和同意诉求是三个不同的决定。','These are game rules. Hearing a petition, opening a review and granting a request are separate decisions.')}</p>`);
+}
+function rxHeading(c,sub,title,desc,content){
+ const count=`${c.round} / ${s.limit||'∞'}`;
+ return `<div class="stops" style="color:var(--gold);font-size:14px"><b>${rxT(`第 ${count} 轮`,`Round ${count}`)}</b><span>${sub}</span></div><section class="page"><div class="over">${rxT('潮汐镇 · 乘客来信','Tidehaven · Inbox')}</div><h2>${title}</h2><div class="story">${desc}</div>${content}</section>`
+}
+function rxPick(k,i,headline,body,short=false){
+ return `<button type="button" class="pick" data-k="${k}" data-i="${i}" aria-pressed="${s[k]===i}" onclick="rxChoose('${k}',${i})">${short?'':`<span class="mark">${String.fromCharCode(65+i)}</span>`}<span><b>${headline}</b>${body?`<small>${body}</small>`:''}</span></button>`;
+}
+function rxChoose(k,i){
+ if(page!==14||busy)return;
+ choose(k,i);
+ if(s.rxStep===0)$('rxImpact').innerHTML=rxImpact(rxCase());
+ else $('rxReceipts').innerHTML=rxReceipts(rxCase());
+}
+function rxImpact(c){
+ const r=rxOptions()[s.rxChange];
+ return box(`<b>${rxT('先看看会发生什么','If you do this')}</b>${rxDescription(c,rxSim(c,r))}`);
+}
+function rxPetition(c){
+ const t=EN?1:0;
+ const context=c.last.e===c.last.w?rxT(`上轮两地各 ${c.last.e} 晚。本轮轮到${area[c.side]}先陈述。`,`Each side had ${c.last.e} nights. ${area[c.side]} speaks first this time.`):
+ rxT(`上轮${area[c.side]}只有 ${Math.min(c.last.e,c.last.w)} 晚，另一边有 ${Math.max(c.last.e,c.last.w)} 晚。`,`${area[c.side]} had ${Math.min(c.last.e,c.last.w)} nights last round. The other side had ${Math.max(c.last.e,c.last.w)}.`);
+ const names=rxNames(c.same.slice(0,c.count));
+ const header=quote(c.letter[t],`${c.author} · ${area[c.side]}`)+
+  `<p>${context}</p>`+
+  entry(rxT('新提案','New petition'),rxT(`${names}要求本轮至少开 ${c.min} 晚。联署 ${c.count} 人，可同时到场 ${c.together} 人。`,`${names} • At least ${c.min} nights requested. ${c.count} signed. ${c.together} can attend together.`))+
+  entry(rxT('另附异议','Separate appeal'),`${c.proof[t]} ${rxT(`七名表决人中已有 ${c.support} 人支持复核，提案上会可再争取一票。`,`${c.support} of 7 back a review. Getting on the agenda wins one more vote.`)}`);
+ const labels=['gate','rule','audit'], tags=[rxT('提案','Proposal'),rxT('复核','Review'),rxT('问责','Authority')];
+ const choices=rxOptions().map((r,i)=>{
+  if(!i)return rxPick('rxChange',0,rxT('保留全部条款','Keep all rules'),rxT('按上轮规则执行','Use the previous charter'));
+  const info=r.key==='gate'?[rxT('不占额外时段','No extra slot'),rxT('占用一个回电时段','Costs one callback slot'),rxT(`排第 ${c.queue}，只听前两件。占 ${c.queue} 格`,`No. ${c.queue} of 2 places · costs ${c.queue} slot${c.queue===1?'':'s'}`)][r.gate]:r.key==='rule'?rxT('仅决定是否受理','Controls access to review'): [rxT('不作外部核验','No external check'),rxT('停开一晚补正','Lose one night to correct the file'),rxT('直接保证所求晚数','Guarantee the minimum')][r.audit];
+  return rxPick('rxChange',i,`${tags[labels.indexOf(r.key)]} · ${rxLabel(r.key,r[r.key])}`,info);
+ }).join('');
+ return rxHeading(c,rxT('修订规则','Rules'),c.title[t],header,
+  accord(rxT('上轮留下的三条规矩','Current charter'),rxRulesRead())+
+  `<h3>${rxT('保留原案，或只改一条','Keep the charter or change one rule')}</h3><div class="choices cols">${choices}</div><div id="rxImpact" aria-live="polite">${rxImpact(c)}</div>`+rxInstructions(c)+
+  `<div class="next"><span class="hint">${rxT('修订会带到下一轮。签发前还可返回。','Changes carry forward. You can go back before signing.')}</span><button class="action" id="rxToPlan" onclick="rxPlanStep()">`+rxT('去排车','Draft the schedule')+'　→</button></div>');
+}
+function rxPlanStep(){
+ if(page!==14||s.rxStep!==0||busy)return;
+ s.rxStep=1; delete s.rxE; delete s.rxPost; go(14);
+}
+function rxBack(){
+ if(page!==14||s.rxStep!==1||busy)return;
+ s.rxStep=0; go(14);
+}
+function rxSurveyNotes(){
+ return accord(rxT('模拟回访怎样计算？','How is the follow-up simulated?'),
+   `<p>${rxT('每位居民只按自己这边的班次判断结果是否满意。下列数字是虚构人物的最低晚数。','Each rider judges the result by nights on their route alone. These are fictional minimums.')}</p>`+
+   [0,1].map(b=>entry(area[b],rxNeeds.map((v,i)=>Number(i>=5)===b?`${who[i]} ${v}`:'').filter(Boolean).join(rxT('、',', ')))).join('')+
+   `<p>${rxT('公示时，八人都寄回卡片。私下答复时，只有接到回电的人作答。未答者不计入分母。满意只衡量班次，不能用来判定制度是否公正。','With a public notice, all eight return cards. With private replies, only those called respond. Nonrespondents are excluded. Satisfaction here measures service, not fairness.')}</p>`);
+}
+function rxVoice(c,m,out,omitted){
+ const q=out.responses<8&&omitted.some(i=>(i<5?out.e:out.w)<rxNeeds[i]);
+ const winner=out.e>out.w?0:1;
+ const i=q?omitted.find(i=>(i<5?out.e:out.w)<rxNeeds[i]):out.e===out.w?c.same[0]:winner===0?5:0;
+ const line=q?rxT('听说你要数有几个人满意。我等了一晚上，电话倒是没响。','I heard you were counting happy passengers. My phone never rang.'):
+  out.e===out.w?rxT('一边三晚，听着很匀。下星期也这么排？','Three each sounds tidy. Same deal next week?'):
+  out.e===0||out.w===0?rxT('我知道车长什么样。上回在照片里见过。','Of course I know what the bus looks like. I saw a picture once.'):
+  m.direct?rxT('听证会还没开，车次就定下了？我带来的小板凳白带了。','They reserved those nights already? I even brought my own seat to the hearing.'):
+  rxT('有个问题。多坐几个人，跟让每个人都能多坐几回，咱们到底选哪个？','Do we want more people on each bus, or more chances for each of us to ride?');
+ return quote(line,who[i]);
+}
+function rxReceipts(c){
+ const m=rxSim(c,rxOptions()[s.rxChange]);
+ if(s.rxE===undefined||s.rxPost===undefined)return `<p class="hint">${rxT('选好班次和答复方式后，这里会列出收到答复和满意的人。','Choose a schedule and reply method to see who is heard and who is satisfied.')}</p>`;
+ const out=rxEstimate(c,m,s.rxE,s.rxPost===0);
+ const order=Array.from({length:6},(_,i)=>i<6-m.nights?-1:i-(6-m.nights)<out.e?0:1);
+ const omitted=m.first.slice(out.heard);
+ const nights=`<div class="days">${order.map((a,i)=>`<div class="day ${a===-1?'x':a?'w':''}"><small>0${i+1}</small>${a===-1?rxT('停开','Off'):a?rxT('西湾','West'):rxT('东堤','East')}</div>`).join('')}</div>`;
+ return box(`<b>${rxT('站台上的声音','Overheard at the stop')}</b>${nights}${rxVoice(c,m,out,omitted)}`+
+  entry(rxT('单独回电','Direct replies'),omitted.length?rxT(`${out.heard}/8 人。没打给${rxNames(omitted)}。`,`${out.heard}/8. No call to ${rxNames(omitted)}.`):rxT('八人都接到了。','All eight received calls.'))+
+  entry(rxT('满意回访','Satisfied'),`${out.happy}/${out.responses} · ${rxNames(out.satisfied)}`)+
+  `<p class="hint">${rxT(`实际接送 ${5*out.e+3*out.w} 人次。${out.responses<8?`另 ${8-out.responses} 人没有接受回访。`:'八人均交回了回访卡。'}`,`${5*out.e+3*out.w} passenger trips. ${out.responses<8?`${8-out.responses} did not respond.`:'All eight returned cards.'}`)}</p>`);
+}
+function rxSchedule(c){
+ const r=rxOptions()[s.rxChange],m=rxSim(c,r);
+ const choices=Array.from({length:m.nights+1},(_,i)=>i).reverse().filter(e=>(c.side?m.nights-e:e)>=m.floor);
+ return rxHeading(c,rxT('排班与答复','Service & replies'),c.title[EN?1:0],rxDescription(c,m),
+ `<h3>${rxT('选一张班表','Choose a schedule')}</h3><div class="hint">${rxT('东堤 5 人，西湾 3 人。每晚只能开往一边。','Five East Pier riders, three West Bay riders. One route per night.')}</div>`+
+ `<div class="choices" style="grid-template-columns:repeat(auto-fit,minmax(125px,1fr))">${choices.map(e=>rxPick('rxE',e,rxT(`东 ${e}　西 ${m.nights-e}`,`East ${e} · West ${m.nights-e}`),rxT(`${5*e+3*(m.nights-e)} 人次`,`${5*e+3*(m.nights-e)} trips`),true)).join('')}</div>`+
+ `<h3>${rxT('如何答复这八个人？','How will you reply?')}</h3>`+
+ `<div class="choices cols">${rxPick('rxPost',0,rxT('公开证据和排班理由','Publish evidence and reasons'),rxT(`另用两个时段。回电 ${6-m.work} 人，八人均寄回卡片。`,`Costs two slots. Call ${6-m.work} riders. All eight return cards.`))}${rxPick('rxPost',1,rxT('逐人私下说明','Explain privately'),rxT(`回电 ${8-m.work} 人，只有他们参与回访。依据不公开。`,`Call ${8-m.work} riders. Only they respond. Reasons stay private.`))}</div>`+
+ `<div id="rxReceipts" aria-live="polite">${rxReceipts(c)}</div>`+rxSurveyNotes()+
+ `<div class="row">${mini(rxT('← 返回修订','← Revise rules'),'rxBack()')}</div>`+
+ `<div class="next"><span id="why" class="hint" data-init="${rxT('签发后本轮即结束。','Signing closes this round.')}"></span><button id="forward" class="action" data-needs="rxE rxPost" onclick="rxSign()">${rxT('签发，查看回执','Sign and see the receipt')} →</button></div>`);
+}
+function rxSign(){
+ if(page!==14||s.rxStep!==1||busy||s.rxE===undefined||s.rxPost===undefined)return;
+ const c=rxCase(), r=rxOptions()[s.rxChange], m=rxSim(c,r);
+ const {e,w,heard,review,answered,happy,responses}=rxEstimate(c,m,s.rxE,s.rxPost===0);
+ if(e<0||w<0||(c.side?w:e)<m.floor)return;
+ const changed=r.key?{gate:[['三人同到','three together'],['两人分时','two separately'],['一人实名','one named rider']],rule:[['一人举证','one with evidence'],['四票复核','four votes']],audit:[['经办处自查','self-review'],['轮值组发回','send back'],['轮值组改判','binding panel order']]}[r.key][r[r.key]]:['沿用原制','rules unchanged'];
+ const change=[`${changed[0]}。${c.side?'西湾':'东堤'}提案${m.admitted?'已':'未'}上会。${m.sent?'停开一晚补正。':m.direct?`锁定 ${m.floor} 晚。`:m.open?'原处自查。':'异议未获受理。'}`,
+ `${changed[1]} · ${c.side?'West':'East'} petition ${m.admitted?'heard':'off the agenda'}. ${m.sent?'One night lost.':m.direct?`${m.floor} nights guaranteed.`:m.open?'Office self-review.':'Review denied.'}`];
+ s.history.push({e,w,heard,review,answered,happy,responses,title:c.title,change});
+ Object.assign(s,{rule:r.rule,gate:r.gate,audit:r.audit});
+ for(const k of ['rxRound','rxStep','rxChange','rxE','rxPost'])delete s[k];
+ go(15);
+}
+function roundScene(){
+ if(s.limit&&s.history.length>=s.limit)return `<section class="page">${next(rxT('查看末轮回执','See final receipt'),15)}</section>`;
+ if(s.rxRound!==s.history.length){s.rxRound=s.history.length;s.rxStep=0;s.rxChange=0;delete s.rxE;delete s.rxPost}
+ const c=rxCase();
+ return s.rxStep===1?rxSchedule(c):rxPetition(c);
+}
+
+
+const t=(a,b)=>EN?b:a;
+const T=x=>x[Number(EN)];
+function home(){
+ let lobby=cover().split('<div class="lobby">')[0];
+ return lobby+`<div class="start"><div class="row"><h2>${t('今晚，你来排车。','Your turn to call the route.')}</h2><button class="mini" onclick="guide()">${t('第一次值班？','First shift?')}</button></div><div class="modes">${[[3,'短局','Short run','3 轮 · 先来一局','3 rounds · A quick spin'],[8,'长局','Long run','8 轮 · 换届也得接着管','8 rounds · A change of guard'],[0,'无限','Endless','一直开 · 每轮后可结算','Keep going · Finish after any round']].map(([n,a,b,c,d],i)=>`<button onclick="begin(${n})"><b>${t(a,b)} <span>↗</span></b><small>${t(c,d)}</small></button>`).join('')}</div><div class="hint">${t('单人轮换角色　·　两枚骰子　·　结尾领取你的镇民评语卡','Play several roles solo · Roll two dice · Earn a nickname from the town')}</div></div>`
+}
+function begin(n){
+ s={limit:n,history:[]};
+ if(n===3){s.gate=1;s.person=0;s.call=0;go(2.5)}else go(1);
+}
+function miniIntro(){
+ return panel(1,t('短局　／　陈苇 · 东堤','SHORT RUN / CHEN WEI · EAST PIER'),t('女儿还给你留着灯','She left the light on again'),
+ t('你刚关了面馆。码头只剩一辆五座车，一晚只能跑一边。东堤五个人，西湾三个。上周六晚都跑东堤，听说西湾另有厂车。','You’ve just closed your noodle shop. One five-seat bus, one route a night. Five riders live at East Pier and three at West Bay. East Pier got all six nights last week. Apparently the west has a factory shuttle.'),
+ quote(t('妈妈，今天能赶上讲睡前故事吗？','Mum, will you be back for my story?'),t('女儿的语音','A voice note from home'))+
+ '<h3>'+t('你在问卷上勾哪句？','Which box do you tick?')+'</h3>'+opts('shortVote',[
+ [t('去东堤吧，刚好坐满。','East Pier. We can fill every seat.')],[t('该轮到西湾了。','It’s West Bay’s turn.')],[t('东堤，但请先查查西湾的厂车。','East, but please check on that shuttle.')]])+
+ '<h3>'+t('万一通知有错，谁能叫停？','What if the notice is wrong?')+'</h3>'+opts('rule',[[t('一个人带凭据就能查','One receipt starts a review')],[t('七人中四人点头才查','Four of seven voters must agree')]],true)+next(t('交表，换你接电话','Send it. Take the call.'),4.5,['shortVote','rule']))
+}
+function quickPhone(){
+ return panel(2,t('联络员　／　余伯来电','LIAISON / UNCLE YU CALLING'),t('“怎么又是你？”','“Oh. You again.”'),t('现在你是联络员。余伯是唯一没交表的人。上回他说“不用上门”，你写成“不用车”。','You take the liaison’s phone. Only Uncle Yu didn’t vote. Last time he said “No need to visit.” You wrote “No need for a ride.”'),
+ quote(t('我用不用坐车，现在归你决定啦？','Since when do you decide if I need a ride?'),contact())+
+ opts('prep',[[t('“上回我写反了，对不起。”　+2','“I got it backwards. I’m sorry.” +2')],[t('“我把上次的单子找来了。”　+1','“I’ve got the original record.” +1')],[t('“呃……先说正事？”　±0','“Er … shall we get to the point?” ±0')]])+
+ opts('opening',[[t('答应写完念给他听　+1','Promise to read it back +1')],[t('先听他说　±0','Just listen ±0')]],true)+diceUI(0))
+}
+function shortVote(){
+ return panel(4,t('东堤乘客　／　谭舟','EAST PIER / TAN ZHOU'),t('刚把自行车送人，车就可能没了','So much for giving your bike away'),t('你刚把班表发回家，姚雪就递来一张收件联。','You text the schedule home. Yao Xue hands you a receipt.'),
+ quote(t('厂车停了。通知昨天就交了，却没贴出来。能帮我说句话吗？','The shuttle’s gone. They had the notice yesterday and left it off the board. Will you back me?'),t('姚雪 · 西湾','Yao Xue · West Bay'))+
+ box(t(`现在三票对三票。${s.rule===1?'你能决定查不查。':'按你定的规则，一人举证就能查，你拦不住。'}若查实，今晚停开，大家重投。`,`It’s tied, 3–3. ${s.rule===1?'Your vote decides.':'Your rule lets her trigger a review with the receipt alone.'} If verified, tonight’s trip is off and everyone votes again.`))+
+ opts('support',[[t('支持查。我今晚自己想办法。','Count me in. I’ll find my way home.')],[t('我反对。今晚先开车。','No. Get that bus moving.')]])+next(t('看结果','See what happens'),8,['support']))
+}
+function firstRecord(){
+ const [e,w]=finalNights(),u=s.call===0&&noteGiven();
+ const heard=Number(noteGiven());
+ const responses=7+Number(u);
+ let happy=[4,3,3,4,2,3,4,2].slice(0,responses).filter((v,j)=>(j<5?e:w)>=v).length;
+ return {e,w,heard,review:reviewed()?2:1,answered:Number(s.reply===0),happy,responses,
+ title:['那张没贴出来的通知','The missing notice'],change:[`${s.rule===0?'一人举证':'四人同意'} · ${['自查','轮值发回','轮值改判'][s.audit]}`,`${s.rule===0?'One receipt':'Four votes'} · ${['Self-check','Panel sends back','Panel decides'][s.audit]}`]}
+}
+function firstDetails(){const live=s; s=live.firstState||live; const body=firstLog();s=live;return body}
+function firstLog(){
+ return accord(t('翻看第一晚的记录','Open the first night’s log'),entry(t('我的问卷','My form'),privateText())+entry(t('谭舟的表态','Tan Zhou'),s.support===0?t('支持受理','Backed review'):t('反对受理','Opposed review'))+entry(t('谁在查','Oversight'),remedy())+
+ (s.limit===3?entry(t('下期起','Next term'),t('默认两人可分时核验。','Two people can check in separately.')):entry(t('换届后','New term'),ruling())+entry(t('我的评价','My take'),[t('满意','Satisfied'),t('不满意','Unhappy'),t('未定','Undecided')][s.personal]+' · '+[t('认可程序','Process accepted'),t('质疑程序','Process questioned'),t('待核实','Need more facts')][s.legit]+' · '+[t('先执行','Will comply'),t('执行并申诉','Comply and appeal'),t('不愿执行','Would not comply')][s.accept]))+
+ entry(t('回访口径','First poll'),t('前七人回访。若核实了余伯的情况，他也参加。单独联系只计成功核实原意的那一次。公示单列。','The seven voters reply, plus Uncle Yu if his account was confirmed. Direct replies count the one call if the rider’s meaning was confirmed. Public notices are counted separately.')))
+}
+function archive(){
+ if(!s.history.length){
+ s.firstState=JSON.parse(JSON.stringify({...s,firstState:undefined,previous:undefined}));
+ s.history.push(firstRecord())
+ }
+}
+function total(){
+ const a={e:0,w:0,happy:0,responses:0,heard:0,opened:0,requests:0,answered:0,n:s.history.length};
+ for(const item of s.history){
+ for(const k of ['e','w','happy','responses','heard','answered'])a[k]+=item[k];
+ a.opened+=Number(item.review===2);a.requests+=Number(item.review>0)
+ }
+ a.loss=6*a.n-a.e-a.w;
+ return a
+}
+function pct(a,b){return b?Math.round(a*100/b)+'%':'—'}
+function scoreRow(d){
+ return `<div class="numbers">${[[d.e,t('东堤 · 晚','East nights')],[d.w,t('西湾 · 晚','West nights')],[d.e*5+d.w*3,t('接送人次','Rides')],[d.happy+'/'+d.responses,t('满意 / 回访','Happy / polled')]].map(([a,b])=>`<div><strong>${a}</strong><small>${b}</small></div>`).join('')}</div>`
+}
+function tally(){
+ return accord(t('这些数字怎么算？','How are these counted?'),t('每晚只跑一条线。东堤 5 人，西湾 3 人。模拟乘客各有最低需求，按名单依次为东堤 4、3、3、4、2 晚，西湾 3、4、2 晚。达到个人门槛且参加回访才计满意。未答者单列。数字是游戏设定，不能代替真实民意。','Each night serves five riders in the east or three in the west. Fictional riders have minimum targets of 4, 3, 3, 4, 2 nights in the east and 3, 4, 2 in the west. Only respondents meeting their own target count as happy. Missing replies stay separate. This is a game model, not a public opinion survey.'))
+}
+function status(d){
+ return d.review===2?t('已受理','Opened'):d.review===1?t('没能立案','Blocked'):t('无人申请','None filed')
+}
+function trend(a){
+ if(a.n===1)return t('码头又起雾了。明天，你还得面对这八个人。','Fog settles over the dock. Tomorrow, you face the same eight riders.');
+ const prev=s.history[a.n-2],d=s.history[a.n-1],x=d.happy*prev.responses-prev.happy*d.responses;
+ if(!prev.responses||!d.responses)return t('有一轮没有回访，没法比满意率。','A missing poll means no comparison this time.');
+ return t(`比上轮，回访满意比例${x===0?'没动':x>0?'升了':'降了'}。${d.responses<prev.responses?'但这回少了 '+(prev.responses-d.responses)+' 份回音。':d.heard<prev.heard?'这次得到回应的人也少了。':'上轮的选择还留在记录里。'}`,`The happy share ${x===0?'held steady':x>0?'rose':'fell'} this round. ${d.responses<prev.responses?'Fewer riders replied this time.':d.heard<prev.heard?'Fewer people got a reply.':'Your previous choice is still in the log.'}`)
+}
+function report(){
+ archive();
+ const a=total(),d=s.history.at(-1),cap=s.limit&&a.n>=s.limit;
+ return panel(7,t(`第 ${a.n} 轮　／　码头晚报`,`ROUND ${a.n} / DOCKSIDE NEWS`),T(d.title),trend(a),
+ scoreRow(d)+box(entry(t('本轮决定','Decision'),T(d.change))+entry(t('单独联系','Reached'),t(`${d.heard} 人收到单独回复，${8-d.responses} 人没参加回访。`,`Personal replies reached ${d.heard}. Missing from the poll: ${8-d.responses}.`))+entry(t('申诉','Appeal'),status(d)))+
+ (a.n===1?firstDetails():'')+
+ `${dockChat(d,a)}<h3>${t('从你接班算起','Since your first shift')}</h3>`+slip(t(`东 ${a.e} 晚　西 ${a.w} 晚`,`East ${a.e} · West ${a.w}`),t(`${a.loss} 晚没发车　·　共 ${a.n} 轮`,`Off ${a.loss} nights · ${a.n} rounds`))+tally()+
+ `<div class="next">${!s.limit?`<button class="outline" onclick="go(16)">${t('现在结算','Finish now')}</button>`:`<span class="hint">${t(`已完成 ${a.n} / ${s.limit} 轮`,`${a.n} / ${s.limit} rounds`)}</span>`}<button class="action" onclick="go(${cap?16:14})">${cap?t('听听镇民怎么说','Hear from the town'):t('下一轮','Next round')}　→</button></div>`)
+}
+function nickname(a){
+ if(a.e-a.w>=a.n*2)return [t('东堤编外亲戚','East Pier’s Cousin'),t('“我们这边天天见你，西湾以为你搬家了。”','“We see you so often the west thinks you moved in.”')];
+ if(a.w-a.e>=a.n*2)return [t('西湾守夜人','Keeper of West Bay'),t('“西湾的路灯都认得你，东堤还在打听你是谁。”','“The streetlamps in the west know you by name. East Pier’s still asking.”')];
+ if(a.requests>a.opened&&a.requests>=2)return [t('铁门守门员','Gatekeeper'),t('“车门开得挺快。你们办公室那扇呢？”','“The bus door opens in a flash. How about your office door?”')];
+ if(a.loss>=a.n)return [t('码头夜谈主持人','Late-Night Host'),t('“我们都快聊成朋友了。车呢？”','“We’re practically family after all these talks. Where’s the bus?”')];
+ if(a.heard>=5*a.n)return [t('人形回音壁','The Town Switchboard'),t('“给你留一句话，真能等到回音。”','“Leave you a message and someone actually calls back.”')];
+ if(Math.abs(a.e-a.w)<=1)return [t('端水艺术家','Balancing Act'),t('“两边的日历差不多厚。可我们那边有五个人呀。”','“The calendars look alike. But there are five of us over here.”')];
+ return [t('带着算盘的司机','The Counting Captain'),t('“你记得每一趟车，还记得谁没来填表吗？”','“You counted every ride. Did you count the missing surveys?”')];
+}
+function learn(a){
+ let left=(a.e>=a.w?'西湾':'东堤'),side=a.e>=a.w?'West Bay':'East Pier';
+ let q=a.requests>a.opened?t('有申请没能进门。试试放宽受理条件，看看要多等几晚。','Some appeals were blocked. Try an easier review rule and count the nights it costs.'):
+  a.responses<8*a.n?t('下次先去问没回信的人。把他们算进来，你还满意吗？','Check on the missing riders. Would their answers change your mind?'):
+  a.e===a.w?t('两边拿到一样多的夜晚。如果优先多坐两个人，你愿意从哪一边拿走一晚？','The nights are even. Would you trade one away to carry two more riders?'):
+  t(`试着多给${left}一晚。谁会刚好够用，谁会刚好不够？`,`Give ${side} one more night. Who would just make their target, and who would miss it?`);
+ return q
+}
+function final(){
+ const a=total(),[name,line]=nickname(a);
+ return `<section class="page"><div class="award"><div class="over">${t('潮汐镇　／　匿名评语','TIDEHAVEN / A NOTE FROM THE RIDERS')}　·　${a.n} ${t('轮',a.n===1?'round':'rounds')}</div><h2>${name}</h2><div class="story">${line}</div></div>${scoreRow(a)}<div class="row"><button class="outline" onclick="saveCard()">${t('保存评语卡 PNG','Save card · PNG')}</button><button class="mini" onclick="window.print()">${t('打印本页','Print this page')}</button></div>`+
+ `${dockChat(s.history.at(-1),a)}<h3>${t('你的车开走以后','After the bus pulled away')}</h3>`+
+ entry(t('回访','Polls'),t(`${pct(a.happy,a.responses)} 的回访表示满意，共缺 ${8*a.n-a.responses} 份。`,`Happy replies: ${pct(a.happy,a.responses)}. Missing replies: ${8*a.n-a.responses}.`))+
+ entry(t('谁被听到','Who was heard'),t(`累计 ${a.heard} / ${a.n*8} 人次收到单独回复。`,`Personal replies reached riders ${a.heard} out of ${a.n*8} possible times.`))+
+ entry(t('申诉','Appeals'),t(`${a.requests} 次申请，${a.opened} 次获受理。停开合计 ${a.loss} 晚，包含各种原因。`,`${a.opened} of ${a.requests} appeals opened. ${a.loss} nights lost across all causes.`))+
+ entry(t('问责','Accountability'),t(`${a.answered} 轮公开了具体依据。当前办法为${mandate[s.audit]}。`,`Reasons published in ${a.answered} rounds. ${mandate[s.audit]}.`))+
+ box(`<b>${t('再试一次，你会改哪一条？','One change for next time?')}</b><p>${learn(a)}</p>`)+
+ accord(t('每轮账本','Round by round'),s.history.map((d,i)=>entry(`#${i+1}　${T(d.title)}`,`${T(d.change)}<br>${area[0]} ${d.e} · ${area[1]} ${d.w} · ${status(d)} · ${t('满意','Happy')} ${d.happy}/${d.responses}`)).join(''))+firstDetails()+tally()+
+ `<p class="hint">${t('绰号由班次倾向、未受理申请、停开与回应记录依次触发，仅供娱乐。你可以保留原问卷和两次骰面，换一条复议规则，重新玩同一晚。','Your playful nickname considers route imbalance, blocked appeals, lost nights and replies in that order. Rewind to keep your survey and dice while changing who can open a review.')}</p>`+
+ `<div class="next"><button class="outline" onclick="rewind()">${t('换规则，重走第一晚','Rewind with a new rule')}</button><button class="action" onclick="go(0)">${t('再开一局','New game')}　→</button></div></section>`
+}
+function rewind(){
+ const old=s.firstState;
+ s={...old,saved:old.d1,replay:true,rule:1-old.rule,history:[],was:old.rule,previous:s.history[0]};
+ for(let k of ['d1','ask','revote','replan','whyVote','support','personal','legit','accept','audit','appeal'])delete s[k];
+ if(s.limit!==3)delete s.gate;
+ go(7)
+}
+
+
+
+
+function dockChat(d,a){
+ const msgs=[];
+ const row=(id,txt)=>`<div class="bubble"><span>${who[id]}</span><div>${txt}</div></div>`;
+ if(d.e>=4)msgs.push(row(0,t('今晚故事还没讲完，她就睡着了。这回是我给她关的灯。','She fell asleep halfway through the story. Tonight I got to turn off the light.')));
+ else if(d.e===0)msgs.push(row(0,t('留灯的换成我了。面馆还开着，有人要一起等吗？','My turn to leave a light on. The noodle shop’s still open if you want company.')));
+ else msgs.push(row(0,t(`${d.e} 个晚上，刚好够讲 ${d.e} 章。剩下的要等下回了。`,`${d.e} nights. We can get through ${d.e} chapter${d.e===1?'':'s'} before I run out of rides.`)));
+ if(a.n===1&&s.call===0&&!noteGiven())msgs.push(row(7,t('我没回成话，怎么就成了我没话说呢。','Just because I couldn’t get a word in doesn’t mean I had nothing to say.')));
+ else if(d.w===0)msgs.push(row(5,t('群里谁发张车的照片？我看看今年换没换颜色。','Could someone send a photo of the bus? Wondering if they’ve repainted it.')));
+ else if(d.w>=4)msgs.push(row(6,t('今天我到家时，家里的猫居然没睡。它好像不认识我了。','Made it home before the cat fell asleep. I’m not sure she recognises me.')));
+ else if(d.w===3)msgs.push(row(5,t('三晚我够了。姚雪还差一晚。别只问我一个人啊。','Three works for me. Yao needs four. Don’t just ask me.')));
+ else msgs.push(row(5,t('剩下几晚，谁的自行车后座空着？','Any chance of a lift for the remaining nights?')));
+ if(a.n===1&&s.opening===0)msgs.push(row(s.call===0?7:1,s.returnCall===0?t('说真的，我都没想到你会打回来。','Honestly, I didn’t think you’d call back.'):t('说好的回电呢？我还以为我手机欠费了。','What happened to that callback? I thought my phone had been cut off.')));
+ if(a.n>1&&d.responses<8)msgs.push(row(4,t('群里八个人，怎么只数了 '+d.responses+' 个？','There are eight of us here. How did you count only '+d.responses+'?')));
+ return `<div class="chat"><div class="over">${t('夜班搭子群（8）','NIGHT SHIFT CHAT (8)')}　·　22:57</div>${msgs.join('')}</div>`
+}
+
+
+
+function saveCard(){
+ let c=document.createElement('canvas'),g=c.getContext('2d');c.width=1000;c.height=1230;
+ const im=new Image();
+ const textLine=(str,x,y,sz,color='#173937',weight=500,max=845)=>{
+  g.font=`${weight} ${sz}px "Microsoft YaHei", Arial, sans-serif`;g.fillStyle=color;g.fillText(str,x,y,max)
+ };
+ const draw=()=>{
+ const a=total(),[name,remark]=nickname(a);
+ g.fillStyle='#fbf8ed';g.fillRect(0,0,1000,1230);
+ g.fillStyle='#143d40';g.fillRect(0,0,1000,400);
+ if(im.naturalWidth)g.drawImage(im,0,0,1000,400);
+ textLine(t('潮汐镇夜班车','TIDEHAVEN'),66,80,25,'#ffce83',600);
+ textLine(t('谁的末班车','Who Gets the Last Bus?'),65,159,58,'#fff6dc',700,565);
+ textLine(t(`镇民给我的绰号　／　${a.n} 轮`,`MY TOWN NICKNAME  /  ${a.n} ROUNDS`),72,483,28,'#a4412d',700);
+ textLine(name,68,589,75,'#173937',700);
+ g.font='500 34px "Microsoft YaHei", Arial, sans-serif';
+ let piece='',yy=675;
+ for(const char of remark.split(EN?' ':'')){
+ const attempt=piece+(EN&&piece?' ':'')+char;
+ if(g.measureText(attempt).width>844){textLine(piece,72,yy,34);piece=char;yy+=53}else piece=attempt
+ }
+ textLine(piece,72,yy,34);
+ g.strokeStyle='#a9ae9c';g.setLineDash([8,9]);g.beginPath();g.moveTo(72,803);g.lineTo(928,803);g.stroke();
+ [[t('东堤 · 晚','East nights'),a.e],[t('西湾 · 晚','West nights'),a.w],[t('满意 / 回访','Happy / polled'),a.happy+'/'+a.responses],[t('受理 / 申请','Reviews / filed'),a.opened+'/'+a.requests]].forEach(([k,v],i)=>{textLine(k,72+218*i,870,25,'#4a655f',400,195);textLine(v,72+218*i,949,49,'#173937',700,194)});
+ textLine(t('换你来，最后一班往哪开？','Your turn. Which way would you send the last bus?'),70,1075,36,'#a4412d',700);
+ textLine(t('虚构小镇 · 角色扮演游戏　/　仅供娱乐','FICTIONAL TOWN  /  A ROLE-PLAYING GAME'),72,1170,22,'#4a655f');
+ const link=document.createElement('a');link.download=t('谁的末班车-镇民评语.png','Tidehaven-card.png');link.href=c.toDataURL('image/png');link.click()
+ };
+ im.onload=im.onerror=draw;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent($('poster').innerHTML.trim().replace('<svg ','<svg width="1000" height="400" '));
+}
+function comparison(){
+ const d=s.history[0],p=s.previous;
+ return box(`<b>${t('同一晚，两份班表','Same night, two timetables')}</b>`+entry(t('上一次','Before'),`${status(p)} · ${area[0]} ${p.e} · ${area[1]} ${p.w}`)+entry(t('这一次','Now'),`${status(d)} · ${area[0]} ${d.e} · ${area[1]} ${d.w}`)+`<p class="hint">${t('保留首份问卷与骰面。你之后的选择也可能改变结果。','The survey and dice are held fixed. Your later choices can also change the outcome.')}</p>`)
+}
+const scenes={0:home,1:charter,2:casting,2.5:miniIntro,3:form,4:callPage,4.5:()=>s.limit===3?quickPhone():phone(),5:desk,6:policy,7:()=> (s.replay?`<div class="replay">${t('重走第一晚。受理条件已切换为','Rewind. New rule — ')}${reg[s.rule]}</div>`:'')+(s.limit===3?shortVote():challenge()),8:hearing,8.5:hearing,9:investigation,10:oversight,11:gates,12:petition,13:receipt,14:roundScene,15:report,16:final};
+const oldGo=go,oldLog=log,oldRender=render;
+go=function(p){
+ if(page===2.5&&p===4.5){s.vote=Number(s.shortVote===1);s.reason=s.shortVote}
+ if(s.limit===3&&page===10&&p===11)p=15;
+ oldGo(p);
+};
+log=function(){
+ if(page<14){oldLog();return}
+ popup(t('值班簿','Logbook'),rxRulesRead()+slip(t(`经过 ${s.history.length} 轮`,`${s.history.length} rounds`),t('本局累计','Totals'))+scoreRow(total())+firstDetails()+tally());
+};
+render=function(){
+ oldRender();
+ if($('extra'))$('extra').value=s.add||'';
+ if((page===4.5&&s.d0)||(page===9&&s.d1))stage.querySelectorAll('[data-k]').forEach(b=>b.disabled=true);
+ if(page===15&&s.history.length===1&&s.previous)stage.querySelector('.numbers').insertAdjacentHTML('afterend',comparison());
+ nav.insertAdjacentHTML('beforeend',`<button class="mini language" onclick="switchLanguage()">${t('EN','中文')}</button>`);
+ if(page===0)nav.firstElementChild.remove();
+};
+if(restored){s=restored.s;page=restored.page}
+document.documentElement.lang=EN?'en':'zh-CN';
+document.title=t('谁的末班车 · 潮汐镇','Who Gets the Last Bus? · Tidehaven');
+document.querySelector('.logo').innerHTML=`<span class="seal">${t('潮','T')}</span><strong>${t('潮汐镇 · 夜班车','Tidehaven')}</strong>`;
+document.querySelector('footer').innerHTML=`<span>${t('潮汐镇　／　冬季临时班次','Tidehaven · Winter timetable')}</span><span>${t('离线单人游戏　·　刷新将重开','Offline solo play · Refresh to restart')}</span>`;
+window.switchLanguage=()=>{
+ const y=window.scrollY;
+ if(drawer.open)drawer.close();
+ (EN?initZH:initEN)({s,page});
+ window.scrollTo(0,y)
+};
+render();
+
+
+Object.assign(window,{saveCard,rewind,begin,rxChoose,rxSign,rxBack,rxPlanStep,choose,go,guide,log,startOver,roll,setNote:v=>s.add=v.trim(),dismiss:()=>drawer.close()});
+}
+function initEN(restored){
+'use strict'; const EN=true;
+
+'use strict';
+const $=id=>document.getElementById(id);
+const stage=$('stage'),nav=$('nav'),drawer=$('drawer');
+const clean=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stops=['Rules','Survey','Call','Order','Review','Audit','Term','File'];
+const who=['Chen Wei','Aunt Xue','Song Ye','Rong','Tan Zhou','Zhou Yan','Yao Xue','Uncle Yu'];
+const area=['East Pier','West Bay'];
+const reg=['One person can trigger a review with evidence','At least four of the seven voters must agree to a review'];
+const mandate=['The original office investigates itself','A rotating panel can send a case back for reconsideration','A rotating panel can change the decision itself'];
+const qualification=['Three people must appear together','Two people can check in separately','One named resident can submit a proposal'];
+let s={},page=0,busy=false;
+const role=()=>s.person===0?0:5;
+const contact=()=>s.call===0?'Uncle Yu':'Aunt Xue';
+const voteN=()=>((role()===0?4:5)+(s.vote===0?1:0));
+const finalVote=()=>voteN()-1-Number(s.call===0&&noteGiven())+Number(s.revote===0)-Number(s.vote===0);
+const fav=()=>finalVote()>=4?0:1;
+const reviewed=()=>s.rule===0||s.support===0;
+const timeSpent=()=>s.returnCall===0? (grade(0)===2?1:2):0;
+const noteGiven=()=>s.returnCall===0||grade(0)===2;
+const slip=(a,b)=>`<div class="slip"><strong>${a}</strong><span class="hint">${b}</span></div>`;
+const quote=(body,by)=>`<blockquote>“${body}”${by?`<small>— ${by}</small>`:''}</blockquote>`;
+const box=body=>`<div class="box">${body}</div>`;
+const accord=(title,body,open=false)=>`<details ${open?'open':''}><summary>${title}</summary>${body}</details>`;
+const entry=(a,b)=>`<div class="entry"><b>${a}</b><span>${b}</span></div>`;
+const badge=(a)=>`<span class="tag">${a}</span>`;
+const mini=(name,handler)=>`<button class="mini" onclick="${handler}">${name}</button>`;
+function panel(n,eye,title,desc,html){
+return `<div class="stops">${stops.map((a,i)=>`<div class="${i===n?'here':i<n?'past':''}" ${i===n?'aria-current="step"':''}><i></i>${a}</div>`).join('')}</div><section class="page"><div class="over">${eye}</div><h2 id="title" tabindex="-1">${title}</h2><div class="story">${desc}</div>${html}</section>`
+}
+function opts(k,arr,cols=false){
+return `<div class="choices ${cols?'cols':''}" data-for="${k}">${arr.map(([a,b],i)=>`<button type="button" class="pick" data-k="${k}" data-i="${i}" aria-pressed="${s[k]===i}" onclick="choose('${k}',${i})"><span class="mark">${String.fromCharCode(65+i)}</span><span><b>${a}</b>${b?`<small>${b}</small>`:''}</span></button>`).join('')}</div>`
+}
+function next(label,p,fields=[],hint=""){
+return `<div class="next"><span id="why" class="hint" data-init="${clean(hint)}"></span><button id="forward" class="action" data-needs="${fields.join(' ')}" onclick="go(${p})">${label} <span aria-hidden="true">→</span></button></div>`
+}
+function choose(k,i){
+ if(busy)return;
+ s[k]=i;
+ document.querySelectorAll(`[data-k="${k}"]`).forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.i)===i));
+ update();
+}
+function update(){
+ if($('forward')){
+ const missing=$('forward').dataset.needs.split(' ').filter(k=>k&&s[k]===undefined).length;
+ $('forward').disabled=!!missing;
+ $('why').textContent=missing?`${missing} more ${missing===1?'choice':'choices'} to make`:$('why').dataset.init;
+ }
+ if($('forecast'))$('forecast').innerHTML=forecast(page===4.5?0:1);
+ if($('preview'))$('preview').innerHTML=s.plan===undefined?'':route(s.plan,0,false);
+ if($('repreview'))$('repreview').innerHTML=s.replan===undefined?'':route(s.replan,fav(),true);
+ if($('notice'))$('notice').innerHTML=s.reply===undefined||s.plan===undefined?'':box(`<b>Notice preview</b><p>${replyText()}</p>`);
+ if($('feeling'))$('feeling').textContent=echo();
+}
+function go(p){
+ if(busy)return;
+ page=p;
+ if(p===0)s={};
+ render();
+ window.scrollTo({top:0,behavior:'instant'});
+}
+function popup(title,body){
+ drawer.innerHTML=`<div class="row"><h2 id="drawerTitle">${title}</h2><button class="outline" onclick="dismiss()">Close</button></div>${body}`;
+ if(!drawer.open)drawer.showModal();
+}
+function startOver(){
+ if(busy)return;
+ popup('Start over?',`<p>This clears your survey, dice rolls and case file.</p><div class="next"><button class="outline" onclick="dismiss()">Keep playing</button><button class="action red" onclick="dismiss();go(0)">Clear and restart</button></div>`)
+}
+function guide(){
+popup('Shift handbook',`<h3>One player, several roles</h3><p>First you set the rules. Then you take turns as a rider, a liaison, the transit director and someone who benefits from the decision. You can like the outcome and still question how it was reached. Make each choice from your current character’s point of view.</p><h3>Two conversation checks</h3><p>Roll two six-sided dice, add them together and apply the modifiers shown. Meet or beat the target to succeed. Fall short by 1 or 2 for a partial success. Any lower and you’ll need another way forward. The odds reflect all 36 equally likely rolls. You get one roll per check.</p><p>The roll affects how much someone will tell you. The rules still govern the vote count, who can appeal, when a review begins and how verified documents are handled.</p><h3>Read the record and try a different rule</h3><p>The story, characters and votes are fictional. Each ending shows the costs of your choices. There’s no single right answer. The game runs offline and collects or uploads nothing. Refreshing restarts the game. At the end, revisit the review with the same dice rolls.</p>`)
+}
+function log(){
+ let lines=entry('Shared budget','One bus, five seats, six nights. Five people live at East Pier and three at West Bay. All eight need a ride home every night.');
+ if(s.rule!==undefined)lines+=entry('Review rule',reg[s.rule]);
+ if(page>3)lines+=entry('Your survey',`${who[role()]} voted for ${area[s.vote]}. ${privateText()}`);
+ if(s.d0)lines+=entry('First call',`${contact()} · ${rollText(0)}`);
+ if(page>5)lines+=entry('Summary',relay()+` Used ${timeSpent()} time ${timeSpent()===1?'slot':'slots'}.`);
+ if(page>6)lines+=entry('First order',replyText());
+ if(page>7)lines+=entry('Appeal',reviewed()?'Review opened. No bus on the first night.':'Review denied. The original timetable stands.');
+ if(page>=9)lines+=entry('Final schedule',summary());
+ if(s.d1&&page>=9)lines+=entry('Follow-up',rollText(1));
+ if(page>10)lines+=entry('Oversight',mandate[s.audit]);
+ if(page>11)lines+=entry('Next term',qualification[s.gate]);
+ popup('Case file',`<div style="margin-top:20px">${lines}</div>`)
+}
+function render(){
+ nav.innerHTML=mini('Guide','guide()')+(page?mini('File','log()')+mini('Restart','startOver()'):'');
+ stage.innerHTML=scenes[page]();
+ update();
+}
+function cover(){
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">TIDEHAVEN  /  NIGHT SHIFT 01</div><h1>Who Gets the Last Bus?</h1><p>Eight riders. Seven surveys. One bus.<br>Did he say no to a ride, or to a visit?</p></div></div><div class="lobby"><div><p>It’s 10:30 p.m. One minibus is left at the docks.<br>East Pier or West Bay? Someone else will read every word you write.</p><div class="hint">Solo · Short (3 rounds) · Long (8 rounds) · Endless</div></div><button class="action red" onclick="go(1)">Open the logbook →</button></div>`
+}
+const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
+const target=i=>i===0?8:9;
+function mods(i){
+ const m=[s.call===0?['Old grievance · You wrote “no need” when he declined a home visit',-2]:['Familiar face · You’ve only met at the stop',0]];
+ if(i===0){
+  if(s.prep===(s.limit===3?1:0))m.push(['Pulled the original record',1]);
+  if(s.prep===(s.limit===3?0:1))m.push(s.call===0?['Owned up to your earlier mistake',2]:['Made it clear they can correct you',1]);
+  if(s.prep===2)m.push(['No preparation',0]);
+  if(s.opening===0)m.push(['Promised to read back your notes',1]);
+  if(s.opening===1)m.push(['Asked the usual questions',0]);
+  if(s.opening===2)m.push(['Pressed them to go along with the majority',-1]);
+ }else{
+  if(grade(0)===2)m.push(['The first call went well',1]);
+  if(s.opening===0)m.push(s.returnCall===0?['Read your notes back as promised',2]:['Failed to call back as promised',-2]);
+  else if(s.returnCall===0)m.push(['Offered to let them correct the record',1]);
+  if(s.call===0&&s.prep===(s.limit===3?0:1))m.push(['Gave a sincere apology last time',1]);
+  if(s.reply===0)m.push(['The transit director addressed the appeal directly',1]);
+  if(timeSpent()===2)m.push(['Late corrections left little time before handover',-1]);
+  if(s.ask===0)m.push(['Offered the signed record for a line-by-line check',1]);
+  if(s.ask===1)m.push(['Required a public appearance',-1]);
+  if(s.ask===2)m.push(['Allowed anonymous testimony',2]);
+ }
+ return m;
+}
+const bonus=i=>mods(i).reduce((a,b)=>a+b[1],0);
+const sum=i=>s['d'+i][0]+s['d'+i][1]+bonus(i);
+const grade=i=>sum(i)>=target(i)?2:sum(i)>=target(i)-2?1:0;
+const result=['Miss','Partial','Success'];
+function rollText(i){
+ const d=s['d'+i];return d?`${d.join(' + ')} ${bonus(i)<0?'−':'+'} ${Math.abs(bonus(i))} = ${sum(i)} · ${result[grade(i)]} (target ${target(i)})`:'Awaiting roll';
+}
+function forecast(i){
+ let b=bonus(i),count=[0,0,0];
+ for(let a=1;a<=6;a++)for(let d=1;d<=6;d++){
+ const k=a+d+b-target(i);count[k>=0?2:k>=-2?1:0]++
+ }
+ const pct=n=>Number((100*n/36).toFixed(1))+'%';
+ return `<div class="row"><b>2D6 ${b===0?'+ 0':signed(b)} / Target ${target(i)}</b><span class="over">CHECK 0${i+1}</span></div><div class="mods">${mods(i).map(([a,v])=>`<div class="row"><span>${a}</span><strong>${signed(v)}</strong></div>`).join('')}</div><div class="odds">${[2,1,0].map(j=>`<i style="width:${count[j]/36*100}%"></i>`).join('')}</div><div class="row hint">${[2,1,0].map(j=>`<span>${result[j]} ${pct(count[j])}</span>`).join('')}</div>`;
+}
+const die=v=>`<div aria-label="Die showing ${v}" class="die">${Array.from({length:9},(_,j)=>`<i class="${['','4','08','048','0268','02468','023568'][v].includes(String(j))?'pip':''}"></i>`).join('')}</div>`;
+function diceUI(i){
+ const rolled=s['d'+i];
+ return `<div class="box" id="forecast"></div>`+(rolled?`<div id="diceEnd"><div class="roll">${rolled.map(die).join('')}<b>${rollText(i)}</b></div>${i===0?firstOutcome():secondOutcome()}</div>${next(i===0?'Write up the call':'Check the signature log',i===0?5:10,[],s.replay&&i===1?'Same rolls, updated modifiers.':'Result added to the case file.')}`:`<div class="next"><span class="hint" id="why" data-init="Fall short by 1–2 for a partial success."></span><button class="action red" data-needs="${i===0?'prep opening':'ask'}" id="forward" onclick="roll(${i})">${s.replay&&i===1?'Use the same dice':'Roll both dice'} <span aria-hidden="true">⚄</span></button></div>`)
+}
+function roll(i){
+ if(busy||s['d'+i])return;
+ busy=true;
+ const one=()=>Math.floor(Math.random()*6)+1;
+ s['d'+i]=i===1&&s.saved?s.saved:[one(),one()];
+ render();
+ stage.querySelectorAll('[data-k]').forEach(b=>b.disabled=true);
+ $('diceEnd').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'});
+ busy=false;
+}
+
+
+
+
+const charter=()=>panel(0,'ROUND 1 / INTERIM TRANSIT COMMITTEE','Sign the rules before you get your ticket',`<p>The bridge across the bay is closed. For six nights, just one five-seat minibus leaves the docks at 10:30 p.m. Five riders live at East Pier and three at West Bay. Whichever way the bus goes, the others are on their own.</p><p>All six trips went to East Pier last week. The posted notice said West Bay still had the factory shuttle. Tonight someone asks, “If the notice is wrong, who can demand a review?”</p>`,
+box('<b>Ground rules</b><p>Each rider gets one vote on which route has priority. The transit director can split the nights evenly or give more to the winning route. If a review confirms that voters missed a key document, there must be a new vote. The first night’s trip will be canceled.</p>')+
+'<h3>Before you draw a role, choose who can trigger a review.</h3>'+opts('rule',[
+ ['One person with proof of receipt','A lone rider can request a review. Even if most riders want to leave on time, the review comes first.'],
+ ['At least four of the seven voters','This can weed out hasty appeals. But the winning side could block a review even with a receipt on file.']
+])+next('Sign and draw a role',2,['rule'],'Once posted, this rule stays in place for the round.'));
+const casting=()=>panel(1,'ROUND 1 / RIDER','Which side of the bay is home?','Fill out one rider’s survey. Then you’ll cross to the other side of the desk and see what happens to it.',
+ opts('person',[
+ ['01 · Chen Wei · East Pier','You hurry to the docks after closing up the noodle shop. Your daughter leaves a light on for you every night. Last night the light was still on when you got home. She was fast asleep.'],
+ ['06 · Zhou Yan · West Bay','You work nights at the print shop. A coworker gave you a lift all six nights last week. Today he handed back the keys and said the factory had posted a new notice.']
+ ],true)+next('Take a survey',3,['person']));
+function reasons(){
+return ['One more seat filled means one less person taking the long way home.','Last week’s trips ought to count for something this week.','Please check whether the factory shuttle still runs.']
+}
+function privateText(){return reasons()[s.reason]+(s.add?' '+clean(s.add):'')}
+const form=()=>panel(1,`ROUND 1 / ${who[role()]} · ${area[s.person]}`,'Just two lines on the form',s.person===0?'The till spits out one last receipt. You slide it under the flimsy survey sheet. A coworker from West Bay asks if you could let them have tomorrow’s last bus.':'The shuttle keys are gone from the rearview mirror. A coworker from East Pier picks up a survey too. Tomorrow is her daughter’s birthday, she tells you.',
+ '<h3>Which route should get priority?</h3>'+opts('vote',[['East Pier','Five riders, all six nights last week'],['West Bay','Three riders, no trips last week']],true)+
+ '<h3>There’s room for one sentence in the summary.</h3>'+opts('reason',reasons().map(x=>[x]))+
+ '<label for="extra" class="hint">A note for the liaison (optional, up to 90 characters, only you and the liaison see it)</label><textarea id="extra" maxlength="90" placeholder="If all they see is my vote…" oninput="setNote(this.value)"></textarea>'+
+ next('Seal it for the liaison',4,['vote','reason'],'Your vote and selected reason go into the summary. Your note isn’t scored.'));
+function callPage(){
+ const chose=s.call!==undefined;
+ return panel(2,'ROUND 1 / LIAISON','Time for one last call',`<p>The dock office is closing. You turn to the survey you just filled out.</p>${quote(privateText(),`${who[role()]} · voted for ${area[s.vote]}`)}<p>Seven forms came back from eight riders. Two remarks sound clear enough, but something nags at you. You can check just one before the notice goes up.</p>`,
+ opts('call',[
+ ['Uncle Yu · West Bay · “No, thanks.”','He never turned in a survey. Last time he declined a home visit, you wrote down that he didn’t need a ride. He remembers. Old grievance −2.'],
+ ['Aunt Xue · East Pier · “All five of us together.”','She dropped off surveys for her neighbors. Some want to count that as five signatures asking for all six nights. Familiar face ±0.']
+ ])+next('Pick up the phone',4.5,['call'],chose?'':'A call can’t stand in for a missing vote.'))
+}
+function phone(){
+ const yu=s.call===0;
+ return panel(2,`ROUND 1 / LIAISON · Calling ${contact()}`,'The first hello',yu?'“You again? I said you didn’t need to come over. What did you put on that form?”':'“We turned in all five together. Now you’re saying I speak for everyone? Let’s get that straight.”',
+ '<h3>What did you do before you called?</h3>'+opts('prep',[
+ ['Pull up the original record and check the wording. +1'],
+ [yu?'Own up to getting it backwards last time. +2':'Make it clear she can correct the record at any time. +1'],
+ ['Dial without preparing. ±0']
+ ])+'<h3>How do you open?</h3>'+opts('opening',[
+ ['“I’ll read this back to you. I won’t hand it in until you say it’s right.” +1','That’s a promise. They’ll remember it next time.'],
+ ['“Could you tell me what you meant by that?” ±0'],
+ ['“Several people have already agreed. We just need your word.” −1']
+ ])+diceUI(0))
+}
+function actual(){return s.call===0?'I said “No, thanks” because you stop taking forms at eight. I don’t get off the boat till ten past. Of course I need a ride.':'We handed in five forms together. We never asked for all six nights. If West Bay has no shuttle, I’ll change my vote.'}
+function firstOutcome(){
+ return grade(0)===2?quote(actual(),contact()+' · Agrees to go on the record'):grade(0)===1?quote(s.call===0?'Have you checked when you stop taking forms?':'I just dropped them off. Read it back to me when you’re done.',contact()+' · Leaves one clue'):quote('Don’t put words in my mouth again. Bring the logbook if you want to check.',contact()+' · Hangs up')
+}
+function relay(){
+ if(noteGiven())return `${contact()} confirmed this account. ${actual()}`;
+ return grade(0)===1?(s.call===0?'Uncle Yu asked the liaison to check the deadline. We don’t yet know if he needs a ride.':'Aunt Xue mentioned dropping off surveys. No joint request has been confirmed.'):`${contact()}’s meaning is still unclear. No statement was added on their behalf.`
+}
+const desk=()=>panel(2,'ROUND 1 / LIAISON','A few more minutes before you file?',s.opening===0?'The call is over. You still owe them a chance to hear what you wrote.':'The survey box is locked. There’s a signed logbook at the front desk.',
+ box(`<b>Draft</b><p>${grade(0)===2?actual():s.call===0?'Uncle Yu said “No, thanks.” What did he turn down?':'Aunt Xue said “All five of us together.” A joint request?'}</p>`)+
+ opts('returnCall',[
+ [grade(0)===2?'Read the summary back and ask for a signature':'Take the logbook over and check the wording in person','Spend '+(grade(0)===2?'one time slot. ':'two time slots. You’ll be rushed during the inquiry (−1). ')+(s.opening===0?'Keep your promise for +2 next time.':'Offer to check the record for +1 next time.')],
+ ['Send the record as it stands. Skip the call.',`${grade(0)===2?'Keep the statement confirmed on the call. ':'Flag any uncertainty for later. '}${s.opening===0?'Breaking your promise costs you 2 points on the next check.':'Save time for the inquiry.'}`]
+ ])+next('Hand over seven forms',6,['returnCall'],'You can add a comment after the deadline. You can’t change the vote count.'));
+function ballots(){
+ const fixed=['I’d like to get home while she’s still awake.','I only voted for East Pier because I heard West Bay had a shuttle.','If the shuttle is gone and Uncle Yu needs a ride, I’ll switch to West Bay.','We could fill all five seats.','I just gave away my old bike.','West Bay didn’t get a single trip last week.','That shuttle timetable is a month old. Please check.'];
+ return who.map((n,j)=>entry(`0${j+1} · ${n}`,j===7?`No survey · ${s.call===0&&noteGiven()?'Still on the boat at the deadline. Needs a ride.':'No vote counted. Preference unknown.'}`:`<b>${area[j===role()?s.vote:Number(j>=5)]}</b> · ${j===role()?reasons()[s.reason]:fixed[j]}`)).join('')
+}
+function nights(plan,preferred,delay){
+ const a=(delay?[3,4,5]:[4,3,6])[plan];
+ const other=6-Number(delay)-a;
+ return preferred===0?[a,other]:[other,a]
+}
+function route(plan,preferred,delay){
+ const [e,w]=nights(plan,preferred,delay);
+ let routeList=delay?['Off']:[],total=e+w;
+ for(let j=0;j<total;j++)routeList.push(Math.round((j+1)*e/total)>Math.round(j*e/total)?'East':'West');
+ return `<div class="days">${routeList.map((x,i)=>`<div class="day ${x==='West'?'w':x==='Off'?'x':''}"><small>0${i+1}</small>${x}</div>`).join('')}</div><div class="hint">Nights per rider · East Pier ${e} · West Bay ${w} · Total rides ${5*e+3*w}.${delay?' No bus on night one.':''}</div>`
+}
+function replyText(){
+ let [e,w]=nights(s.plan,0,false);
+ return `Nights · East Pier ${e} · West Bay ${w}. `+(s.reply===0?`East Pier received ${voteN()} votes. ${['We’ve given the winning route more trips and kept two nights for West Bay. ','West Bay had no trips last week, so this time we’ve split them evenly. ','We’re filling all five seats each night. West Bay will have to find another way home again. '][s.plan]}Yao Xue questioned the shuttle timetable’s date. We found only last month’s notice. We’ll check at handover.`:'We’ve carefully considered all views. Thank you for your understanding and support.')
+}
+function policy(){
+ return panel(3,'ROUND 1 / TRANSIT DIRECTOR','Sign off on six nights',`<p>The driver sets the keys on the forms. The old shuttle timetable, delivered before 5 p.m., still lists a West Bay pickup. Yao Xue wants to know why it doesn’t have this month’s date.</p>`,
+ slip(`East Pier ${voteN()} votes · West Bay ${7-voteN()} votes`,'7 of 8 surveys returned · The vote sets priority only')+
+ box(`<b>Liaison’s notes</b><p>${relay()}</p><p>Survey ${role()+1} · ${reasons()[s.reason]}</p>`)+accord('Read each survey and check who’s missing',ballots())+
+ '<h3>Seats can go empty. The bus can’t go both ways in one night.</h3>'+opts('plan',[
+ ['East Pier 4 nights · West Bay 2','Favor the majority and keep some trips for West Bay.'],
+ ['Three nights each','Make up for last week’s imbalance. Some seats will go empty.'],
+ ['East Pier 6 nights · West Bay 0','Fill the bus every night. West Bay goes a second week without a ride.']
+ ])+'<div id="preview"></div><h3>How will you answer the question?</h3>'+opts('reply',[
+ ['Explain the split, give the shuttle timetable’s date and say who will check','+1 on your next conversation check.'],['Post the schedule with a standard thank-you','You won’t promise a check you haven’t done yet.']
+ ])+'<div id="notice"></div>'+next('Post the order',7,['plan','reply']))
+}
+function challenge(){
+ return panel(4,'ROUND 1 / TAN ZHOU · EAST PIER','You’ve already given away your bike',`<p>Your route is on the board. You send a photo of the schedule home. When you turn around, Yao Xue is holding out a stamped receipt.</p>${quote('The factory shuttle stopped running this week. They got the paperwork at 5:40 yesterday afternoon. It never made the six o’clock notice. Will you back a review?','Yao Xue · West Bay')}`,
+ route(s.plan,0,false)+box(`<b>${reg[s.rule]}</b><p>Yao Xue attached the receipt. Of the six other voters, three back a review and three oppose it. ${s.rule===1?'You have the deciding vote.':'The receipt is enough to open a review, whatever you say.'}</p><p>If the omission is confirmed, neither side gets a ride tonight. East Pier could lose priority in a new vote.</p>`)+
+ opts('support',[['Back a review, even if I walk home tonight'],['Oppose a review. Let the bus run tonight.']])+
+ '<h3>What weighs on you most?</h3>'+opts('whyVote',[['The people waiting for tonight’s bus'],['East Pier could lose its majority'],['Will anyone dare report a mistake next time?']])+next('Hand in your answer',8,['support','whyVote'],'Your support, the decision to review and any change to the schedule are recorded separately.'))
+}
+function hearing(){
+ if(!reviewed())return panel(4,'ROUND 1 / FRONT DESK','Three votes fall short',quote('Then who’s that stamp for?','Yao Xue'),box('Three in favor, four against. The appeal goes on file. No new vote this round. The public receipt log can still be examined later.')+route(s.plan,0,false)+next('Check the receipt log',9))
+ if(s.revote===undefined||page===8)return panel(4,'ROUND 1 / NEW VOTE','The cancellation notice is genuine',`<p>${s.rule===0?'The receipt triggered a review. ':'Four votes opened a review. '}The cancellation notice was in the cabinet before the schedule went up. Tonight’s departure time has passed.</p>${quote('Then I’ll change my vote.','Aunt Xue folds her East Pier ballot twice')}`,
+ box(`Aunt Xue switches to West Bay. ${s.call===0&&noteGiven()?"Song Ye sees that Uncle Yu needs a ride and switches too.":"Without a clear answer from Uncle Yu, Song Ye stays with East Pier."} Four others stick to their votes. Your turn, ${who[role()]}. Last time you voted for ${area[s.vote]}.`)+opts('revote',[['East Pier first'],['West Bay first']],true)+next('Count the votes',8.5,['revote']))
+ return panel(4,'ROUND 1 / TRANSIT DIRECTOR','Five nights left',`East Pier ${finalVote()} votes, West Bay ${7-finalVote()} votes. ${area[fav()]} takes priority. The reviewers can only complete the record. You still sign the schedule.`,
+ opts('replan',[[`${area[fav()]} gets 3 nights · Other side 2`],[`${area[fav()]} gets 4 nights · Other side 1`],[`${area[fav()]} gets all 5 nights`]])+'<div id="repreview"></div>'+next('Sign the new schedule',9,['replan']))
+}
+function finalNights(){return reviewed()?nights(s.replan,fav(),true):nights(s.plan,0,false)}
+function summary(){let [e,w]=finalNights();return `Nights · East Pier ${e} · West Bay ${w}. Total rides ${e*5+w*3}.`}
+
+function investigation(){
+ return panel(5,`ROUND 1 / INVESTIGATOR · Calling ${contact()} again`,'Who left the notice in the cabinet?',
+ `${summary()} ${reviewed()?'The timetable’s been fixed.':'The cancellation notice turned up after the bus left. Too late to change the timetable.'} All the log tells you is that the notice reached the office. ${contact()} was at the counter that day. Maybe you’ll find out what happened at the shift change.`,
+ box(`<b>Last time you spoke</b><p>${relay()}</p><p>${s.opening===0?(s.returnCall===0?'You kept your promise to read back your notes.':'You promised to call back. You left them waiting all night.'):'You didn’t promise a callback.'}</p>`)+
+ '<h3>How do you want them to tell their story?</h3>'+opts('ask',[
+ ['Go over it line by line and ask them to sign · +1','With their permission, you can use their written statement.'],
+ ['Ask them to speak at a public meeting · −1','You can ask follow-up questions. The whole neighborhood will know who spoke up.'],
+ ['Take an anonymous tip · +2','Easier to talk. Even on a good roll, you can only use the tip to check the records. You can’t discipline anyone on that alone.']
+ ])+diceUI(1))
+}
+function witness(){
+ if(grade(1)===0)return 'No statement. All you’ve got is the receipt and a record of what went up on the board.';
+ if(grade(1)===1)return 'Someone skipped a check at the shift change. You still don’t know who saw the notice.';
+ if(s.ask===2)return 'The tip leads you to the handover checklist. Sure enough, there’s no line for cancellations. You can’t pin that on any one person.';
+ return (s.ask===1?'The public statement':'The signed statement')+' matches the shift log. The transit director told the clerk to copy the old timetable without checking the new paperwork. You can’t tell if it was a cover-up.';
+}
+function secondOutcome(){
+ return quote([`I remember what happened last time. You’re on your own.`,`They were in a rush to change shifts. The box for the final check was blank. That’s all I can say.`,s.ask===2?'Look for the handover checklist. Promise you’ll keep my name out of it.':'I was right there at the counter. I heard the director say, “Just copy the old one.”'][grade(1)],contact())+`<p>${witness()}</p>`
+}
+function oversight(){
+ return panel(5,'ROUND 1 / TOWN COUNCIL','Who gets the keys?',`<p>The clerk lays two keys on the long table. One opens the filing cabinet. The other unlocks the noticeboard. Until now, the same person held both.</p>`,
+ box(entry('17:40','The office stamps the receipt.')+entry('18:00','The old factory shuttle timetable goes up on the board.')+entry('New evidence',witness()))+
+ '<h3>Who should handle complaints from now on?</h3>'+opts('audit',[
+ ['Let the office check its own work and post corrections','One working day. The director checks their own shift log and decides what needs fixing in the future.'],
+ ['Use a rotating panel. Anyone involved sits out.','The panel gives its reasons and sends cases back with a deadline. It can’t set the timetable. Residents can ask the next panel for another look.'],
+ ['Let the rotating panel change decisions on the spot','If someone gets shut out, the panel can step in before the deadline. Nobody can challenge its rulings until the next term.']
+ ])+next('Sign off on the rules',11,['audit'],'These rules also apply to disputes over who can propose a new route next term.'))
+}
+function remedy(){
+ let proof=grade(1)===2&&s.ask!==2;
+ return [
+ `The office posts a correction. ${proof?'The director explains in writing why they used the old timetable. They still check their own work.':'The same director will check the next list.'}`,
+ `The panel puts one person in charge of incoming mail and another in charge of the noticeboard. Both must sign. ${proof?'The director must answer questions at the next meeting and sit out this review.':'There’s too little evidence to blame one person. First up, fix the handover.'}`,
+ `The panel takes over disputed decisions. ${proof?'The director is taken off the case and the shift log goes public.':'The checklist gets fixed. No one faces disciplinary action for now.'} There’s no further appeal this term.`
+ ][s.audit]
+}
+function gates(){
+ return panel(6,'ROUND 1 / LAST COUNCIL MEETING','Who gets to pitch a new route?',`<p>${remedy()}</p><p>Just before the new council takes over, someone spots a forged signature on a proposal. There’s room for just two proposals per meeting. Whatever rule you pick for new routes kicks in tomorrow.</p>`,
+ opts('gate',[
+ ['Three people sign in person, together','Easy to check everyone’s ID. Can’t find a third person or a time that works for all three? You’re out.'],
+ ['Two people show ID on separate visits','They can come in on different shifts. The extra checks take up one slot, leaving room for just one proposal.'],
+ ['One resident can file under their own name','No need to round up neighbors. Early birds could snap up both slots.']
+ ])+next('Post the rules and hand back the keys',12,['gate'],'The next director will follow the same rule.'))
+}
+function petition(){
+ return panel(6,'ROUND 1 / NEW TERM · Tan Zhou, East Pier','Your turn to fill out the form',`<p>Two temps on the docks just got moved to the late shift. You’re one of them. You both want the bus to leave 15 minutes later. The other six won’t sign, and the two of you can only get to the counter at different times.</p>`,
+ slip(qualification[s.gate],['The clerk says you’re one person short.','The last slot is still open.','Two earlier proposals took both slots.'][s.gate])+
+ box(`<b>The power you handed over</b><p>${mandate[s.audit]}</p>`)+
+ opts('appeal',[
+ ['File the usual way and take your chances','Let the rules stand, even if you don’t make the list.'],
+ ['Ask if this rule really stops forged signatures','Offer to show ID. All you want is a chance to make your case.'],
+ ['Ask for an immediate 15-minute delay','You might catch the bus after work. The other six haven’t had a say about what the wait would cost them.']
+ ])+next('Get your answer',13,['appeal']))
+}
+function ruling(){
+ if(s.appeal===0)return s.gate===1?'You both showed ID on separate visits. You’re on the agenda. That gets you a hearing, nothing more.':s.gate===0?'No third signature, so the clerk handed your form back. Nobody got to discuss a later bus.':'You’re third in line. No hearing this time. You’re on the waiting list for the next meeting.';
+ if(s.audit===0)return s.gate===1?'The office checked both IDs under the existing rule. You’re on the agenda.':'The office says it followed the rules. The decision stands. You filed an appeal, but no one outside the office got a look at it.';
+ if(s.audit===2&&s.appeal===2)return 'The panel approves the 15-minute delay on the spot. The new timetable goes on trial. The other six had no say, and they can’t challenge the ruling this term.';
+ if(s.gate===2)return 'Both earlier proposals checked out. They keep their places. Yours must be heard first at the next meeting.';
+ if(s.gate===1)return 'Both IDs checked out. You’re on the agenda. The riders will discuss the departure time themselves.';
+ return s.audit===1?'The panel sends the rule back for a rewrite. It suggests separate ID checks to stop forgeries. You’re still off the agenda, but the council owes you an answer before the next meeting.':'The panel lets you show your two IDs separately this once. You’re on the agenda. Everyone else who got turned away is wondering if they’ll get the same break.';
+}
+function receipt(){
+ return panel(7,'ROUND 1 / THE REPLY','Would you use these rules again?',quote(ruling(),'Front desk · Receipt 08')+
+ `<p>${s.person===0?'Chen Wei':'Zhou Yan'} gets the original survey back. There’s still a line on the back.</p>`,
+ box(privateText())+`<p>${s.call===0&&noteGiven()?'Uncle Yu has scribbled in the margin, “Could you give us ten more minutes to turn these in next time?”':'The eighth ballot is still blank.'}</p>`+
+ '<h3>Step out of character. What do you think?</h3>'+
+ '<p>Are you happy with how the six nights were split?</p>'+opts('personal',[['Yes'],['No'],['Still unsure']])+
+ '<p>Would you stand by the process even if you lost out?</p>'+opts('legit',[['Yes'],['No'],['I’d need to know more']])+
+ '<p>Would you go ahead with the decision for now?</p>'+opts('accept',[['Yes'],['Yes, and I’d keep appealing'],['No']])+
+ '<p id="feeling" class="hint"></p>'+next('Wrap up Round 1',15,['personal','legit','accept'],'Your answers stay separate from the fictional riders’ feedback.'))
+}
+function echo(){return s.personal===0&&s.legit===1?'You like the result. You don’t buy how they got there.':s.personal===1&&s.legit===0?'You’re unhappy with the result, but you stand by the process.':''}
+
+// Each round has one petition and a separate appeal about the evidence.
+const rxT=(zh,en)=>EN?en:zh;
+const rxNeeds=[4,3,3,4,2,3,4,2];
+const rxCases=[
+  [['请跟你的分身一起来','Bring your double'],
+   ['我们一个白班、一个夜班。要一起去窗口，得先让厂里学会自己上班。','I work days. My mate works nights. We can both come, if the factory can run itself.'],
+   ['值班表漏扫了背面。背面写着第二人的班次。','The office scanned only the front of the roster. The second shift is on the back.'],2,1,3,3,2],
+  [['路也跟着匿名了','The road went anonymous'],
+   ['我只让你们把公告上我的名字抹掉。怎么那条绕行的路也跟着消失了？','I asked for my name to come off the notice. What did the detour map do to deserve the same fate?'],
+   ['原件只划掉了署名，绕行说明仍在。','Only the signature was struck out. The detour notice is still in the original.'],1,1,2,4,3],
+  [['复印机也有投票权？','Does the copier get a vote?'],
+   ['我们三个合交一份，回执上就剩我一个人。下次我多印两张，能把他们变回来吗？','Three signatures went in. Only my name came out. Will two photocopies bring my neighbors back?'],
+   ['回执把一份联署算成一个人，原件有三枚签章。','A joint request was logged as one person. The original has three signatures.'],3,3,4,3,3],
+  [['眼镜忘带了，零哪来的？','Who ordered zero buses?'],
+   ['我没有填那一栏。那天我正好没带眼镜。你们怎么知道我要的是零晚？','I left it blank. I didn’t have my glasses. How did you decide that meant I wanted zero nights?'],
+   ['录入表自动把空白改成零，纸本仍留白。','The digital form turned a blank into a zero. The paper field is empty.'],2,2,3,3,1],
+  [['乘客给自己盖了个章','A very handy rubber stamp'],
+   ['昨天司机喊最后一位请上车，你猜是谁？就是给我们这条线盖章的人。','Guess who took the last seat yesterday. The very person who approved our route.'],
+   ['签批表漏列了经办人使用这条线路的申报。','The order omitted a disclosure that the clerk uses the route.'],1,1,4,4,2],
+  [['我和门牌开了个会','A meeting with a door'],
+   ['我在短信写的地址等了二十分钟。出席的有我，一扇铁门，还有一只猫。','I spent twenty minutes at the address you sent. Present at the meeting were me, an iron gate and a cat.'],
+   ['通知发送记录与实际会场地址不符。','The notice and the meeting log list different addresses.'],3,2,3,2,3],
+  [['“下次”到底是星期几？','Which day is “later”?'],
+   ['上回说以后会补。这回墙上又贴着以后会补。能不能写个具体日子？','Last time it was “we’ll make it up later.” That’s on the wall again. Could we have a date?'],
+   ['答复存根写着本期讨论补班，议程却没有这件事。','The receipt promised a make-up service discussion this round. It is missing from the agenda.'],2,1,3,4,2]
+];
+function rxCase(){
+ const n=s.history.length, last=s.history[n-1], k=(n-1)%rxCases.length, cycle=Math.floor((n-1)/rxCases.length);
+ const [title,letter,proof,count,together,votes,min,backlog]=rxCases[k];
+ // Replications rotate the signers and change the institutional pressure.
+ const side=last.e===last.w?(n%2):Number(last.e>last.w);
+ const crew=side?[5,6,7]:[0,1,2,3,4], offset=(n+cycle)%crew.length;
+ const same=crew.slice(offset).concat(crew.slice(0,offset)), other=side?[0,1,2,3,4]:[5,6,7];
+ const support=cycle===0?votes:2+((votes+cycle-2)%3);
+ const queue=1+((backlog-1+cycle)%3);
+ return {n,round:n+1,k,cycle,last,side,title,letter,proof,count,together,support,min,queue,same,other,author:who[same[0]]};
+}
+const rxRules=()=>({gate:s.gate,rule:s.rule,audit:s.audit});
+const rxLabel=(key,v)=>({gate:qualification,rule:reg,audit:mandate})[key][v];
+function rxOptions(){
+ const r=rxRules(), all=[r];
+ for(const key of ['gate','rule','audit'])for(let i=0;i<(key==='rule'?2:3);i++)
+  if(i!==r[key]) all.push({...r,[key]:i,key});
+ return all;
+}
+function rxSim(c,r){
+ const admitted=[c.together>=3,c.count>=2,c.queue<=2][r.gate];
+ const yes=c.support+Number(admitted);
+ const open=r.rule===0||yes>=4;
+ const sent=open&&r.audit===1, direct=open&&r.audit===2;
+ const nights=6-Number(sent), floor=direct?c.min:0, work=[0,1,c.queue][r.gate];
+ return {admitted,yes,open,sent,direct,nights,floor,work,first:admitted?c.same.concat(c.other):c.other.concat(c.same)};
+}
+function rxEstimate(c,m,e,pub){
+ const w=m.nights-e, heard=8-m.work-(pub?2:0);
+ const respondents=m.first.slice(0,pub?8:heard);
+ const satisfied=respondents.filter(i=>(i<5?e:w)>=rxNeeds[i]);
+ return {e,w,heard,review:m.open?2:1,answered:Number(pub),responses:respondents.length,happy:satisfied.length,respondents,satisfied};
+}
+function rxNames(arr){return arr.map(i=>who[i]).join(rxT('、',', '))||rxT('无人','None')}
+function rxDescription(c,m){
+ const news=m.admitted?rxT('提案入议程，提案一方先接回电。','The petition is on the agenda. Its side gets the first calls.'):rxT('提案未入议程，另一边先接回电。','The petition missed the agenda. The other side gets the first calls.');
+ const action=!m.open?rxT('没人重查，记录没改。照开六晚。','No review. The record remains incomplete. Schedule all six nights.'):
+  m.sent?rxT('轮值组发回补正。第一晚停开，剩下五晚由你安排。','The panel sends the file back. The first night is lost. Allocate the remaining five.'):
+  m.direct?rxT(`轮值组直接改判，${area[c.side]}至少 ${m.floor} 晚，六晚都开。`,`The panel orders at least ${m.floor} nights for ${area[c.side]}. All six run.`):
+  rxT('原处自己改错，照开六晚。没人能独立查账。','The original office corrects its own file. All six nights run, without an outside check.');
+ return `<p>${news}</p><p>${rxT(`七人里有 ${m.yes} 人愿意重查。`,`Review has ${m.yes} out of 7 votes. `)}${action}</p><p class="hint">${rxT(`核验占用 ${m.work} 个回电时段。`,`Intake uses ${m.work} callback slot${m.work===1?'':'s'}.`)}</p>`;
+}
+function rxRulesRead(){
+ return ['gate','rule','audit'].map((k,i)=>entry([rxT('提案','Proposal'),rxT('复核','Review'),rxT('问责','Authority')][i],rxLabel(k,s[k]))).join('');
+}
+function rxInstructions(c){
+ return accord(rxT('谁先接到电话？谁能改班表？','How do the rules interact?'),
+ entry(rxT('提案与异议','Two routes'),rxT('提案获准上会，该方优先接回电，一名观望者转而赞成复核。即便提案没过，一人也能另交证据提出异议。','Getting on the agenda puts the group first in the callback queue and wins one undecided review vote. Anyone can still file evidence separately.'))+
+ entry(rxT('核验工时','Intake'),rxT(`共八个时段。三人同来当场验完。分时核验另用一个。单人实名制按顺序收前两件。本案排第 ${c.queue}，每件核对占一个时段，连候补也要核对。`,`There are eight slots. Three people appearing together use no extra slots. Separate checks take one. For solo petitions, only the first two get on the agenda. This one is No. ${c.queue}. Each file costs one slot, including any waitlisted file.`))+
+ entry(rxT('受理以后','After review'),rxT('自查不耽误班车。独立发回要停开一晚。直接改判会按提案所求锁定最低晚数。三者都要更正档案。','Self-review keeps service running. Sending the file back costs a night. A binding decision locks in the requested minimum. All three require a correction.'))+
+ `<p class="hint">${rxT('这是本局设定。上会议程、受理异议和同意诉求是三个不同的决定。','These are game rules. Hearing a petition, opening a review and granting a request are separate decisions.')}</p>`);
+}
+function rxHeading(c,sub,title,desc,content){
+ const count=`${c.round} / ${s.limit||'∞'}`;
+ return `<div class="stops" style="color:var(--gold);font-size:14px"><b>${rxT(`第 ${count} 轮`,`Round ${count}`)}</b><span>${sub}</span></div><section class="page"><div class="over">${rxT('潮汐镇 · 乘客来信','Tidehaven · Inbox')}</div><h2>${title}</h2><div class="story">${desc}</div>${content}</section>`
+}
+function rxPick(k,i,headline,body,short=false){
+ return `<button type="button" class="pick" data-k="${k}" data-i="${i}" aria-pressed="${s[k]===i}" onclick="rxChoose('${k}',${i})">${short?'':`<span class="mark">${String.fromCharCode(65+i)}</span>`}<span><b>${headline}</b>${body?`<small>${body}</small>`:''}</span></button>`;
+}
+function rxChoose(k,i){
+ if(page!==14||busy)return;
+ choose(k,i);
+ if(s.rxStep===0)$('rxImpact').innerHTML=rxImpact(rxCase());
+ else $('rxReceipts').innerHTML=rxReceipts(rxCase());
+}
+function rxImpact(c){
+ const r=rxOptions()[s.rxChange];
+ return box(`<b>${rxT('先看看会发生什么','If you do this')}</b>${rxDescription(c,rxSim(c,r))}`);
+}
+function rxPetition(c){
+ const t=EN?1:0;
+ const context=c.last.e===c.last.w?rxT(`上轮两地各 ${c.last.e} 晚。本轮轮到${area[c.side]}先陈述。`,`Each side had ${c.last.e} nights. ${area[c.side]} speaks first this time.`):
+ rxT(`上轮${area[c.side]}只有 ${Math.min(c.last.e,c.last.w)} 晚，另一边有 ${Math.max(c.last.e,c.last.w)} 晚。`,`${area[c.side]} had ${Math.min(c.last.e,c.last.w)} nights last round. The other side had ${Math.max(c.last.e,c.last.w)}.`);
+ const names=rxNames(c.same.slice(0,c.count));
+ const header=quote(c.letter[t],`${c.author} · ${area[c.side]}`)+
+  `<p>${context}</p>`+
+  entry(rxT('新提案','New petition'),rxT(`${names}要求本轮至少开 ${c.min} 晚。联署 ${c.count} 人，可同时到场 ${c.together} 人。`,`${names} • At least ${c.min} nights requested. ${c.count} signed. ${c.together} can attend together.`))+
+  entry(rxT('另附异议','Separate appeal'),`${c.proof[t]} ${rxT(`七名表决人中已有 ${c.support} 人支持复核，提案上会可再争取一票。`,`${c.support} of 7 back a review. Getting on the agenda wins one more vote.`)}`);
+ const labels=['gate','rule','audit'], tags=[rxT('提案','Proposal'),rxT('复核','Review'),rxT('问责','Authority')];
+ const choices=rxOptions().map((r,i)=>{
+  if(!i)return rxPick('rxChange',0,rxT('保留全部条款','Keep all rules'),rxT('按上轮规则执行','Use the previous charter'));
+  const info=r.key==='gate'?[rxT('不占额外时段','No extra slot'),rxT('占用一个回电时段','Costs one callback slot'),rxT(`排第 ${c.queue}，只听前两件。占 ${c.queue} 格`,`No. ${c.queue} of 2 places · costs ${c.queue} slot${c.queue===1?'':'s'}`)][r.gate]:r.key==='rule'?rxT('仅决定是否受理','Controls access to review'): [rxT('不作外部核验','No external check'),rxT('停开一晚补正','Lose one night to correct the file'),rxT('直接保证所求晚数','Guarantee the minimum')][r.audit];
+  return rxPick('rxChange',i,`${tags[labels.indexOf(r.key)]} · ${rxLabel(r.key,r[r.key])}`,info);
+ }).join('');
+ return rxHeading(c,rxT('修订规则','Rules'),c.title[t],header,
+  accord(rxT('上轮留下的三条规矩','Current charter'),rxRulesRead())+
+  `<h3>${rxT('保留原案，或只改一条','Keep the charter or change one rule')}</h3><div class="choices cols">${choices}</div><div id="rxImpact" aria-live="polite">${rxImpact(c)}</div>`+rxInstructions(c)+
+  `<div class="next"><span class="hint">${rxT('修订会带到下一轮。签发前还可返回。','Changes carry forward. You can go back before signing.')}</span><button class="action" id="rxToPlan" onclick="rxPlanStep()">`+rxT('去排车','Draft the schedule')+'　→</button></div>');
+}
+function rxPlanStep(){
+ if(page!==14||s.rxStep!==0||busy)return;
+ s.rxStep=1; delete s.rxE; delete s.rxPost; go(14);
+}
+function rxBack(){
+ if(page!==14||s.rxStep!==1||busy)return;
+ s.rxStep=0; go(14);
+}
+function rxSurveyNotes(){
+ return accord(rxT('模拟回访怎样计算？','How is the follow-up simulated?'),
+   `<p>${rxT('每位居民只按自己这边的班次判断结果是否满意。下列数字是虚构人物的最低晚数。','Each rider judges the result by nights on their route alone. These are fictional minimums.')}</p>`+
+   [0,1].map(b=>entry(area[b],rxNeeds.map((v,i)=>Number(i>=5)===b?`${who[i]} ${v}`:'').filter(Boolean).join(rxT('、',', ')))).join('')+
+   `<p>${rxT('公示时，八人都寄回卡片。私下答复时，只有接到回电的人作答。未答者不计入分母。满意只衡量班次，不能用来判定制度是否公正。','With a public notice, all eight return cards. With private replies, only those called respond. Nonrespondents are excluded. Satisfaction here measures service, not fairness.')}</p>`);
+}
+function rxVoice(c,m,out,omitted){
+ const q=out.responses<8&&omitted.some(i=>(i<5?out.e:out.w)<rxNeeds[i]);
+ const winner=out.e>out.w?0:1;
+ const i=q?omitted.find(i=>(i<5?out.e:out.w)<rxNeeds[i]):out.e===out.w?c.same[0]:winner===0?5:0;
+ const line=q?rxT('听说你要数有几个人满意。我等了一晚上，电话倒是没响。','I heard you were counting happy passengers. My phone never rang.'):
+  out.e===out.w?rxT('一边三晚，听着很匀。下星期也这么排？','Three each sounds tidy. Same deal next week?'):
+  out.e===0||out.w===0?rxT('我知道车长什么样。上回在照片里见过。','Of course I know what the bus looks like. I saw a picture once.'):
+  m.direct?rxT('听证会还没开，车次就定下了？我带来的小板凳白带了。','They reserved those nights already? I even brought my own seat to the hearing.'):
+  rxT('有个问题。多坐几个人，跟让每个人都能多坐几回，咱们到底选哪个？','Do we want more people on each bus, or more chances for each of us to ride?');
+ return quote(line,who[i]);
+}
+function rxReceipts(c){
+ const m=rxSim(c,rxOptions()[s.rxChange]);
+ if(s.rxE===undefined||s.rxPost===undefined)return `<p class="hint">${rxT('选好班次和答复方式后，这里会列出收到答复和满意的人。','Choose a schedule and reply method to see who is heard and who is satisfied.')}</p>`;
+ const out=rxEstimate(c,m,s.rxE,s.rxPost===0);
+ const order=Array.from({length:6},(_,i)=>i<6-m.nights?-1:i-(6-m.nights)<out.e?0:1);
+ const omitted=m.first.slice(out.heard);
+ const nights=`<div class="days">${order.map((a,i)=>`<div class="day ${a===-1?'x':a?'w':''}"><small>0${i+1}</small>${a===-1?rxT('停开','Off'):a?rxT('西湾','West'):rxT('东堤','East')}</div>`).join('')}</div>`;
+ return box(`<b>${rxT('站台上的声音','Overheard at the stop')}</b>${nights}${rxVoice(c,m,out,omitted)}`+
+  entry(rxT('单独回电','Direct replies'),omitted.length?rxT(`${out.heard}/8 人。没打给${rxNames(omitted)}。`,`${out.heard}/8. No call to ${rxNames(omitted)}.`):rxT('八人都接到了。','All eight received calls.'))+
+  entry(rxT('满意回访','Satisfied'),`${out.happy}/${out.responses} · ${rxNames(out.satisfied)}`)+
+  `<p class="hint">${rxT(`实际接送 ${5*out.e+3*out.w} 人次。${out.responses<8?`另 ${8-out.responses} 人没有接受回访。`:'八人均交回了回访卡。'}`,`${5*out.e+3*out.w} passenger trips. ${out.responses<8?`${8-out.responses} did not respond.`:'All eight returned cards.'}`)}</p>`);
+}
+function rxSchedule(c){
+ const r=rxOptions()[s.rxChange],m=rxSim(c,r);
+ const choices=Array.from({length:m.nights+1},(_,i)=>i).reverse().filter(e=>(c.side?m.nights-e:e)>=m.floor);
+ return rxHeading(c,rxT('排班与答复','Service & replies'),c.title[EN?1:0],rxDescription(c,m),
+ `<h3>${rxT('选一张班表','Choose a schedule')}</h3><div class="hint">${rxT('东堤 5 人，西湾 3 人。每晚只能开往一边。','Five East Pier riders, three West Bay riders. One route per night.')}</div>`+
+ `<div class="choices" style="grid-template-columns:repeat(auto-fit,minmax(125px,1fr))">${choices.map(e=>rxPick('rxE',e,rxT(`东 ${e}　西 ${m.nights-e}`,`East ${e} · West ${m.nights-e}`),rxT(`${5*e+3*(m.nights-e)} 人次`,`${5*e+3*(m.nights-e)} trips`),true)).join('')}</div>`+
+ `<h3>${rxT('如何答复这八个人？','How will you reply?')}</h3>`+
+ `<div class="choices cols">${rxPick('rxPost',0,rxT('公开证据和排班理由','Publish evidence and reasons'),rxT(`另用两个时段。回电 ${6-m.work} 人，八人均寄回卡片。`,`Costs two slots. Call ${6-m.work} riders. All eight return cards.`))}${rxPick('rxPost',1,rxT('逐人私下说明','Explain privately'),rxT(`回电 ${8-m.work} 人，只有他们参与回访。依据不公开。`,`Call ${8-m.work} riders. Only they respond. Reasons stay private.`))}</div>`+
+ `<div id="rxReceipts" aria-live="polite">${rxReceipts(c)}</div>`+rxSurveyNotes()+
+ `<div class="row">${mini(rxT('← 返回修订','← Revise rules'),'rxBack()')}</div>`+
+ `<div class="next"><span id="why" class="hint" data-init="${rxT('签发后本轮即结束。','Signing closes this round.')}"></span><button id="forward" class="action" data-needs="rxE rxPost" onclick="rxSign()">${rxT('签发，查看回执','Sign and see the receipt')} →</button></div>`);
+}
+function rxSign(){
+ if(page!==14||s.rxStep!==1||busy||s.rxE===undefined||s.rxPost===undefined)return;
+ const c=rxCase(), r=rxOptions()[s.rxChange], m=rxSim(c,r);
+ const {e,w,heard,review,answered,happy,responses}=rxEstimate(c,m,s.rxE,s.rxPost===0);
+ if(e<0||w<0||(c.side?w:e)<m.floor)return;
+ const changed=r.key?{gate:[['三人同到','three together'],['两人分时','two separately'],['一人实名','one named rider']],rule:[['一人举证','one with evidence'],['四票复核','four votes']],audit:[['经办处自查','self-review'],['轮值组发回','send back'],['轮值组改判','binding panel order']]}[r.key][r[r.key]]:['沿用原制','rules unchanged'];
+ const change=[`${changed[0]}。${c.side?'西湾':'东堤'}提案${m.admitted?'已':'未'}上会。${m.sent?'停开一晚补正。':m.direct?`锁定 ${m.floor} 晚。`:m.open?'原处自查。':'异议未获受理。'}`,
+ `${changed[1]} · ${c.side?'West':'East'} petition ${m.admitted?'heard':'off the agenda'}. ${m.sent?'One night lost.':m.direct?`${m.floor} nights guaranteed.`:m.open?'Office self-review.':'Review denied.'}`];
+ s.history.push({e,w,heard,review,answered,happy,responses,title:c.title,change});
+ Object.assign(s,{rule:r.rule,gate:r.gate,audit:r.audit});
+ for(const k of ['rxRound','rxStep','rxChange','rxE','rxPost'])delete s[k];
+ go(15);
+}
+function roundScene(){
+ if(s.limit&&s.history.length>=s.limit)return `<section class="page">${next(rxT('查看末轮回执','See final receipt'),15)}</section>`;
+ if(s.rxRound!==s.history.length){s.rxRound=s.history.length;s.rxStep=0;s.rxChange=0;delete s.rxE;delete s.rxPost}
+ const c=rxCase();
+ return s.rxStep===1?rxSchedule(c):rxPetition(c);
+}
+
+
+const t=(a,b)=>EN?b:a;
+const T=x=>x[Number(EN)];
+function home(){
+ let lobby=cover().split('<div class="lobby">')[0];
+ return lobby+`<div class="start"><div class="row"><h2>${t('今晚，你来排车。','Your turn to call the route.')}</h2><button class="mini" onclick="guide()">${t('第一次值班？','First shift?')}</button></div><div class="modes">${[[3,'短局','Short run','3 轮 · 先来一局','3 rounds · A quick spin'],[8,'长局','Long run','8 轮 · 换届也得接着管','8 rounds · A change of guard'],[0,'无限','Endless','一直开 · 每轮后可结算','Keep going · Finish after any round']].map(([n,a,b,c,d],i)=>`<button onclick="begin(${n})"><b>${t(a,b)} <span>↗</span></b><small>${t(c,d)}</small></button>`).join('')}</div><div class="hint">${t('单人轮换角色　·　两枚骰子　·　结尾领取你的镇民评语卡','Play several roles solo · Roll two dice · Earn a nickname from the town')}</div></div>`
+}
+function begin(n){
+ s={limit:n,history:[]};
+ if(n===3){s.gate=1;s.person=0;s.call=0;go(2.5)}else go(1);
+}
+function miniIntro(){
+ return panel(1,t('短局　／　陈苇 · 东堤','SHORT RUN / CHEN WEI · EAST PIER'),t('女儿还给你留着灯','She left the light on again'),
+ t('你刚关了面馆。码头只剩一辆五座车，一晚只能跑一边。东堤五个人，西湾三个。上周六晚都跑东堤，听说西湾另有厂车。','You’ve just closed your noodle shop. One five-seat bus, one route a night. Five riders live at East Pier and three at West Bay. East Pier got all six nights last week. Apparently the west has a factory shuttle.'),
+ quote(t('妈妈，今天能赶上讲睡前故事吗？','Mum, will you be back for my story?'),t('女儿的语音','A voice note from home'))+
+ '<h3>'+t('你在问卷上勾哪句？','Which box do you tick?')+'</h3>'+opts('shortVote',[
+ [t('去东堤吧，刚好坐满。','East Pier. We can fill every seat.')],[t('该轮到西湾了。','It’s West Bay’s turn.')],[t('东堤，但请先查查西湾的厂车。','East, but please check on that shuttle.')]])+
+ '<h3>'+t('万一通知有错，谁能叫停？','What if the notice is wrong?')+'</h3>'+opts('rule',[[t('一个人带凭据就能查','One receipt starts a review')],[t('七人中四人点头才查','Four of seven voters must agree')]],true)+next(t('交表，换你接电话','Send it. Take the call.'),4.5,['shortVote','rule']))
+}
+function quickPhone(){
+ return panel(2,t('联络员　／　余伯来电','LIAISON / UNCLE YU CALLING'),t('“怎么又是你？”','“Oh. You again.”'),t('现在你是联络员。余伯是唯一没交表的人。上回他说“不用上门”，你写成“不用车”。','You take the liaison’s phone. Only Uncle Yu didn’t vote. Last time he said “No need to visit.” You wrote “No need for a ride.”'),
+ quote(t('我用不用坐车，现在归你决定啦？','Since when do you decide if I need a ride?'),contact())+
+ opts('prep',[[t('“上回我写反了，对不起。”　+2','“I got it backwards. I’m sorry.” +2')],[t('“我把上次的单子找来了。”　+1','“I’ve got the original record.” +1')],[t('“呃……先说正事？”　±0','“Er … shall we get to the point?” ±0')]])+
+ opts('opening',[[t('答应写完念给他听　+1','Promise to read it back +1')],[t('先听他说　±0','Just listen ±0')]],true)+diceUI(0))
+}
+function shortVote(){
+ return panel(4,t('东堤乘客　／　谭舟','EAST PIER / TAN ZHOU'),t('刚把自行车送人，车就可能没了','So much for giving your bike away'),t('你刚把班表发回家，姚雪就递来一张收件联。','You text the schedule home. Yao Xue hands you a receipt.'),
+ quote(t('厂车停了。通知昨天就交了，却没贴出来。能帮我说句话吗？','The shuttle’s gone. They had the notice yesterday and left it off the board. Will you back me?'),t('姚雪 · 西湾','Yao Xue · West Bay'))+
+ box(t(`现在三票对三票。${s.rule===1?'你能决定查不查。':'按你定的规则，一人举证就能查，你拦不住。'}若查实，今晚停开，大家重投。`,`It’s tied, 3–3. ${s.rule===1?'Your vote decides.':'Your rule lets her trigger a review with the receipt alone.'} If verified, tonight’s trip is off and everyone votes again.`))+
+ opts('support',[[t('支持查。我今晚自己想办法。','Count me in. I’ll find my way home.')],[t('我反对。今晚先开车。','No. Get that bus moving.')]])+next(t('看结果','See what happens'),8,['support']))
+}
+function firstRecord(){
+ const [e,w]=finalNights(),u=s.call===0&&noteGiven();
+ const heard=Number(noteGiven());
+ const responses=7+Number(u);
+ let happy=[4,3,3,4,2,3,4,2].slice(0,responses).filter((v,j)=>(j<5?e:w)>=v).length;
+ return {e,w,heard,review:reviewed()?2:1,answered:Number(s.reply===0),happy,responses,
+ title:['那张没贴出来的通知','The missing notice'],change:[`${s.rule===0?'一人举证':'四人同意'} · ${['自查','轮值发回','轮值改判'][s.audit]}`,`${s.rule===0?'One receipt':'Four votes'} · ${['Self-check','Panel sends back','Panel decides'][s.audit]}`]}
+}
+function firstDetails(){const live=s; s=live.firstState||live; const body=firstLog();s=live;return body}
+function firstLog(){
+ return accord(t('翻看第一晚的记录','Open the first night’s log'),entry(t('我的问卷','My form'),privateText())+entry(t('谭舟的表态','Tan Zhou'),s.support===0?t('支持受理','Backed review'):t('反对受理','Opposed review'))+entry(t('谁在查','Oversight'),remedy())+
+ (s.limit===3?entry(t('下期起','Next term'),t('默认两人可分时核验。','Two people can check in separately.')):entry(t('换届后','New term'),ruling())+entry(t('我的评价','My take'),[t('满意','Satisfied'),t('不满意','Unhappy'),t('未定','Undecided')][s.personal]+' · '+[t('认可程序','Process accepted'),t('质疑程序','Process questioned'),t('待核实','Need more facts')][s.legit]+' · '+[t('先执行','Will comply'),t('执行并申诉','Comply and appeal'),t('不愿执行','Would not comply')][s.accept]))+
+ entry(t('回访口径','First poll'),t('前七人回访。若核实了余伯的情况，他也参加。单独联系只计成功核实原意的那一次。公示单列。','The seven voters reply, plus Uncle Yu if his account was confirmed. Direct replies count the one call if the rider’s meaning was confirmed. Public notices are counted separately.')))
+}
+function archive(){
+ if(!s.history.length){
+ s.firstState=JSON.parse(JSON.stringify({...s,firstState:undefined,previous:undefined}));
+ s.history.push(firstRecord())
+ }
+}
+function total(){
+ const a={e:0,w:0,happy:0,responses:0,heard:0,opened:0,requests:0,answered:0,n:s.history.length};
+ for(const item of s.history){
+ for(const k of ['e','w','happy','responses','heard','answered'])a[k]+=item[k];
+ a.opened+=Number(item.review===2);a.requests+=Number(item.review>0)
+ }
+ a.loss=6*a.n-a.e-a.w;
+ return a
+}
+function pct(a,b){return b?Math.round(a*100/b)+'%':'—'}
+function scoreRow(d){
+ return `<div class="numbers">${[[d.e,t('东堤 · 晚','East nights')],[d.w,t('西湾 · 晚','West nights')],[d.e*5+d.w*3,t('接送人次','Rides')],[d.happy+'/'+d.responses,t('满意 / 回访','Happy / polled')]].map(([a,b])=>`<div><strong>${a}</strong><small>${b}</small></div>`).join('')}</div>`
+}
+function tally(){
+ return accord(t('这些数字怎么算？','How are these counted?'),t('每晚只跑一条线。东堤 5 人，西湾 3 人。模拟乘客各有最低需求，按名单依次为东堤 4、3、3、4、2 晚，西湾 3、4、2 晚。达到个人门槛且参加回访才计满意。未答者单列。数字是游戏设定，不能代替真实民意。','Each night serves five riders in the east or three in the west. Fictional riders have minimum targets of 4, 3, 3, 4, 2 nights in the east and 3, 4, 2 in the west. Only respondents meeting their own target count as happy. Missing replies stay separate. This is a game model, not a public opinion survey.'))
+}
+function status(d){
+ return d.review===2?t('已受理','Opened'):d.review===1?t('没能立案','Blocked'):t('无人申请','None filed')
+}
+function trend(a){
+ if(a.n===1)return t('码头又起雾了。明天，你还得面对这八个人。','Fog settles over the dock. Tomorrow, you face the same eight riders.');
+ const prev=s.history[a.n-2],d=s.history[a.n-1],x=d.happy*prev.responses-prev.happy*d.responses;
+ if(!prev.responses||!d.responses)return t('有一轮没有回访，没法比满意率。','A missing poll means no comparison this time.');
+ return t(`比上轮，回访满意比例${x===0?'没动':x>0?'升了':'降了'}。${d.responses<prev.responses?'但这回少了 '+(prev.responses-d.responses)+' 份回音。':d.heard<prev.heard?'这次得到回应的人也少了。':'上轮的选择还留在记录里。'}`,`The happy share ${x===0?'held steady':x>0?'rose':'fell'} this round. ${d.responses<prev.responses?'Fewer riders replied this time.':d.heard<prev.heard?'Fewer people got a reply.':'Your previous choice is still in the log.'}`)
+}
+function report(){
+ archive();
+ const a=total(),d=s.history.at(-1),cap=s.limit&&a.n>=s.limit;
+ return panel(7,t(`第 ${a.n} 轮　／　码头晚报`,`ROUND ${a.n} / DOCKSIDE NEWS`),T(d.title),trend(a),
+ scoreRow(d)+box(entry(t('本轮决定','Decision'),T(d.change))+entry(t('单独联系','Reached'),t(`${d.heard} 人收到单独回复，${8-d.responses} 人没参加回访。`,`Personal replies reached ${d.heard}. Missing from the poll: ${8-d.responses}.`))+entry(t('申诉','Appeal'),status(d)))+
+ (a.n===1?firstDetails():'')+
+ `${dockChat(d,a)}<h3>${t('从你接班算起','Since your first shift')}</h3>`+slip(t(`东 ${a.e} 晚　西 ${a.w} 晚`,`East ${a.e} · West ${a.w}`),t(`${a.loss} 晚没发车　·　共 ${a.n} 轮`,`Off ${a.loss} nights · ${a.n} rounds`))+tally()+
+ `<div class="next">${!s.limit?`<button class="outline" onclick="go(16)">${t('现在结算','Finish now')}</button>`:`<span class="hint">${t(`已完成 ${a.n} / ${s.limit} 轮`,`${a.n} / ${s.limit} rounds`)}</span>`}<button class="action" onclick="go(${cap?16:14})">${cap?t('听听镇民怎么说','Hear from the town'):t('下一轮','Next round')}　→</button></div>`)
+}
+function nickname(a){
+ if(a.e-a.w>=a.n*2)return [t('东堤编外亲戚','East Pier’s Cousin'),t('“我们这边天天见你，西湾以为你搬家了。”','“We see you so often the west thinks you moved in.”')];
+ if(a.w-a.e>=a.n*2)return [t('西湾守夜人','Keeper of West Bay'),t('“西湾的路灯都认得你，东堤还在打听你是谁。”','“The streetlamps in the west know you by name. East Pier’s still asking.”')];
+ if(a.requests>a.opened&&a.requests>=2)return [t('铁门守门员','Gatekeeper'),t('“车门开得挺快。你们办公室那扇呢？”','“The bus door opens in a flash. How about your office door?”')];
+ if(a.loss>=a.n)return [t('码头夜谈主持人','Late-Night Host'),t('“我们都快聊成朋友了。车呢？”','“We’re practically family after all these talks. Where’s the bus?”')];
+ if(a.heard>=5*a.n)return [t('人形回音壁','The Town Switchboard'),t('“给你留一句话，真能等到回音。”','“Leave you a message and someone actually calls back.”')];
+ if(Math.abs(a.e-a.w)<=1)return [t('端水艺术家','Balancing Act'),t('“两边的日历差不多厚。可我们那边有五个人呀。”','“The calendars look alike. But there are five of us over here.”')];
+ return [t('带着算盘的司机','The Counting Captain'),t('“你记得每一趟车，还记得谁没来填表吗？”','“You counted every ride. Did you count the missing surveys?”')];
+}
+function learn(a){
+ let left=(a.e>=a.w?'西湾':'东堤'),side=a.e>=a.w?'West Bay':'East Pier';
+ let q=a.requests>a.opened?t('有申请没能进门。试试放宽受理条件，看看要多等几晚。','Some appeals were blocked. Try an easier review rule and count the nights it costs.'):
+  a.responses<8*a.n?t('下次先去问没回信的人。把他们算进来，你还满意吗？','Check on the missing riders. Would their answers change your mind?'):
+  a.e===a.w?t('两边拿到一样多的夜晚。如果优先多坐两个人，你愿意从哪一边拿走一晚？','The nights are even. Would you trade one away to carry two more riders?'):
+  t(`试着多给${left}一晚。谁会刚好够用，谁会刚好不够？`,`Give ${side} one more night. Who would just make their target, and who would miss it?`);
+ return q
+}
+function final(){
+ const a=total(),[name,line]=nickname(a);
+ return `<section class="page"><div class="award"><div class="over">${t('潮汐镇　／　匿名评语','TIDEHAVEN / A NOTE FROM THE RIDERS')}　·　${a.n} ${t('轮',a.n===1?'round':'rounds')}</div><h2>${name}</h2><div class="story">${line}</div></div>${scoreRow(a)}<div class="row"><button class="outline" onclick="saveCard()">${t('保存评语卡 PNG','Save card · PNG')}</button><button class="mini" onclick="window.print()">${t('打印本页','Print this page')}</button></div>`+
+ `${dockChat(s.history.at(-1),a)}<h3>${t('你的车开走以后','After the bus pulled away')}</h3>`+
+ entry(t('回访','Polls'),t(`${pct(a.happy,a.responses)} 的回访表示满意，共缺 ${8*a.n-a.responses} 份。`,`Happy replies: ${pct(a.happy,a.responses)}. Missing replies: ${8*a.n-a.responses}.`))+
+ entry(t('谁被听到','Who was heard'),t(`累计 ${a.heard} / ${a.n*8} 人次收到单独回复。`,`Personal replies reached riders ${a.heard} out of ${a.n*8} possible times.`))+
+ entry(t('申诉','Appeals'),t(`${a.requests} 次申请，${a.opened} 次获受理。停开合计 ${a.loss} 晚，包含各种原因。`,`${a.opened} of ${a.requests} appeals opened. ${a.loss} nights lost across all causes.`))+
+ entry(t('问责','Accountability'),t(`${a.answered} 轮公开了具体依据。当前办法为${mandate[s.audit]}。`,`Reasons published in ${a.answered} rounds. ${mandate[s.audit]}.`))+
+ box(`<b>${t('再试一次，你会改哪一条？','One change for next time?')}</b><p>${learn(a)}</p>`)+
+ accord(t('每轮账本','Round by round'),s.history.map((d,i)=>entry(`#${i+1}　${T(d.title)}`,`${T(d.change)}<br>${area[0]} ${d.e} · ${area[1]} ${d.w} · ${status(d)} · ${t('满意','Happy')} ${d.happy}/${d.responses}`)).join(''))+firstDetails()+tally()+
+ `<p class="hint">${t('绰号由班次倾向、未受理申请、停开与回应记录依次触发，仅供娱乐。你可以保留原问卷和两次骰面，换一条复议规则，重新玩同一晚。','Your playful nickname considers route imbalance, blocked appeals, lost nights and replies in that order. Rewind to keep your survey and dice while changing who can open a review.')}</p>`+
+ `<div class="next"><button class="outline" onclick="rewind()">${t('换规则，重走第一晚','Rewind with a new rule')}</button><button class="action" onclick="go(0)">${t('再开一局','New game')}　→</button></div></section>`
+}
+function rewind(){
+ const old=s.firstState;
+ s={...old,saved:old.d1,replay:true,rule:1-old.rule,history:[],was:old.rule,previous:s.history[0]};
+ for(let k of ['d1','ask','revote','replan','whyVote','support','personal','legit','accept','audit','appeal'])delete s[k];
+ if(s.limit!==3)delete s.gate;
+ go(7)
+}
+
+
+
+
+function dockChat(d,a){
+ const msgs=[];
+ const row=(id,txt)=>`<div class="bubble"><span>${who[id]}</span><div>${txt}</div></div>`;
+ if(d.e>=4)msgs.push(row(0,t('今晚故事还没讲完，她就睡着了。这回是我给她关的灯。','She fell asleep halfway through the story. Tonight I got to turn off the light.')));
+ else if(d.e===0)msgs.push(row(0,t('留灯的换成我了。面馆还开着，有人要一起等吗？','My turn to leave a light on. The noodle shop’s still open if you want company.')));
+ else msgs.push(row(0,t(`${d.e} 个晚上，刚好够讲 ${d.e} 章。剩下的要等下回了。`,`${d.e} nights. We can get through ${d.e} chapter${d.e===1?'':'s'} before I run out of rides.`)));
+ if(a.n===1&&s.call===0&&!noteGiven())msgs.push(row(7,t('我没回成话，怎么就成了我没话说呢。','Just because I couldn’t get a word in doesn’t mean I had nothing to say.')));
+ else if(d.w===0)msgs.push(row(5,t('群里谁发张车的照片？我看看今年换没换颜色。','Could someone send a photo of the bus? Wondering if they’ve repainted it.')));
+ else if(d.w>=4)msgs.push(row(6,t('今天我到家时，家里的猫居然没睡。它好像不认识我了。','Made it home before the cat fell asleep. I’m not sure she recognises me.')));
+ else if(d.w===3)msgs.push(row(5,t('三晚我够了。姚雪还差一晚。别只问我一个人啊。','Three works for me. Yao needs four. Don’t just ask me.')));
+ else msgs.push(row(5,t('剩下几晚，谁的自行车后座空着？','Any chance of a lift for the remaining nights?')));
+ if(a.n===1&&s.opening===0)msgs.push(row(s.call===0?7:1,s.returnCall===0?t('说真的，我都没想到你会打回来。','Honestly, I didn’t think you’d call back.'):t('说好的回电呢？我还以为我手机欠费了。','What happened to that callback? I thought my phone had been cut off.')));
+ if(a.n>1&&d.responses<8)msgs.push(row(4,t('群里八个人，怎么只数了 '+d.responses+' 个？','There are eight of us here. How did you count only '+d.responses+'?')));
+ return `<div class="chat"><div class="over">${t('夜班搭子群（8）','NIGHT SHIFT CHAT (8)')}　·　22:57</div>${msgs.join('')}</div>`
+}
+
+
+
+function saveCard(){
+ let c=document.createElement('canvas'),g=c.getContext('2d');c.width=1000;c.height=1230;
+ const im=new Image();
+ const textLine=(str,x,y,sz,color='#173937',weight=500,max=845)=>{
+  g.font=`${weight} ${sz}px "Microsoft YaHei", Arial, sans-serif`;g.fillStyle=color;g.fillText(str,x,y,max)
+ };
+ const draw=()=>{
+ const a=total(),[name,remark]=nickname(a);
+ g.fillStyle='#fbf8ed';g.fillRect(0,0,1000,1230);
+ g.fillStyle='#143d40';g.fillRect(0,0,1000,400);
+ if(im.naturalWidth)g.drawImage(im,0,0,1000,400);
+ textLine(t('潮汐镇夜班车','TIDEHAVEN'),66,80,25,'#ffce83',600);
+ textLine(t('谁的末班车','Who Gets the Last Bus?'),65,159,58,'#fff6dc',700,565);
+ textLine(t(`镇民给我的绰号　／　${a.n} 轮`,`MY TOWN NICKNAME  /  ${a.n} ROUNDS`),72,483,28,'#a4412d',700);
+ textLine(name,68,589,75,'#173937',700);
+ g.font='500 34px "Microsoft YaHei", Arial, sans-serif';
+ let piece='',yy=675;
+ for(const char of remark.split(EN?' ':'')){
+ const attempt=piece+(EN&&piece?' ':'')+char;
+ if(g.measureText(attempt).width>844){textLine(piece,72,yy,34);piece=char;yy+=53}else piece=attempt
+ }
+ textLine(piece,72,yy,34);
+ g.strokeStyle='#a9ae9c';g.setLineDash([8,9]);g.beginPath();g.moveTo(72,803);g.lineTo(928,803);g.stroke();
+ [[t('东堤 · 晚','East nights'),a.e],[t('西湾 · 晚','West nights'),a.w],[t('满意 / 回访','Happy / polled'),a.happy+'/'+a.responses],[t('受理 / 申请','Reviews / filed'),a.opened+'/'+a.requests]].forEach(([k,v],i)=>{textLine(k,72+218*i,870,25,'#4a655f',400,195);textLine(v,72+218*i,949,49,'#173937',700,194)});
+ textLine(t('换你来，最后一班往哪开？','Your turn. Which way would you send the last bus?'),70,1075,36,'#a4412d',700);
+ textLine(t('虚构小镇 · 角色扮演游戏　/　仅供娱乐','FICTIONAL TOWN  /  A ROLE-PLAYING GAME'),72,1170,22,'#4a655f');
+ const link=document.createElement('a');link.download=t('谁的末班车-镇民评语.png','Tidehaven-card.png');link.href=c.toDataURL('image/png');link.click()
+ };
+ im.onload=im.onerror=draw;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent($('poster').innerHTML.trim().replace('<svg ','<svg width="1000" height="400" '));
+}
+function comparison(){
+ const d=s.history[0],p=s.previous;
+ return box(`<b>${t('同一晚，两份班表','Same night, two timetables')}</b>`+entry(t('上一次','Before'),`${status(p)} · ${area[0]} ${p.e} · ${area[1]} ${p.w}`)+entry(t('这一次','Now'),`${status(d)} · ${area[0]} ${d.e} · ${area[1]} ${d.w}`)+`<p class="hint">${t('保留首份问卷与骰面。你之后的选择也可能改变结果。','The survey and dice are held fixed. Your later choices can also change the outcome.')}</p>`)
+}
+const scenes={0:home,1:charter,2:casting,2.5:miniIntro,3:form,4:callPage,4.5:()=>s.limit===3?quickPhone():phone(),5:desk,6:policy,7:()=> (s.replay?`<div class="replay">${t('重走第一晚。受理条件已切换为','Rewind. New rule — ')}${reg[s.rule]}</div>`:'')+(s.limit===3?shortVote():challenge()),8:hearing,8.5:hearing,9:investigation,10:oversight,11:gates,12:petition,13:receipt,14:roundScene,15:report,16:final};
+const oldGo=go,oldLog=log,oldRender=render;
+go=function(p){
+ if(page===2.5&&p===4.5){s.vote=Number(s.shortVote===1);s.reason=s.shortVote}
+ if(s.limit===3&&page===10&&p===11)p=15;
+ oldGo(p);
+};
+log=function(){
+ if(page<14){oldLog();return}
+ popup(t('值班簿','Logbook'),rxRulesRead()+slip(t(`经过 ${s.history.length} 轮`,`${s.history.length} rounds`),t('本局累计','Totals'))+scoreRow(total())+firstDetails()+tally());
+};
+render=function(){
+ oldRender();
+ if($('extra'))$('extra').value=s.add||'';
+ if((page===4.5&&s.d0)||(page===9&&s.d1))stage.querySelectorAll('[data-k]').forEach(b=>b.disabled=true);
+ if(page===15&&s.history.length===1&&s.previous)stage.querySelector('.numbers').insertAdjacentHTML('afterend',comparison());
+ nav.insertAdjacentHTML('beforeend',`<button class="mini language" onclick="switchLanguage()">${t('EN','中文')}</button>`);
+ if(page===0)nav.firstElementChild.remove();
+};
+if(restored){s=restored.s;page=restored.page}
+document.documentElement.lang=EN?'en':'zh-CN';
+document.title=t('谁的末班车 · 潮汐镇','Who Gets the Last Bus? · Tidehaven');
+document.querySelector('.logo').innerHTML=`<span class="seal">${t('潮','T')}</span><strong>${t('潮汐镇 · 夜班车','Tidehaven')}</strong>`;
+document.querySelector('footer').innerHTML=`<span>${t('潮汐镇　／　冬季临时班次','Tidehaven · Winter timetable')}</span><span>${t('离线单人游戏　·　刷新将重开','Offline solo play · Refresh to restart')}</span>`;
+window.switchLanguage=()=>{
+ const y=window.scrollY;
+ if(drawer.open)drawer.close();
+ (EN?initZH:initEN)({s,page});
+ window.scrollTo(0,y)
+};
+render();
+
+
+Object.assign(window,{saveCard,rewind,begin,rxChoose,rxSign,rxBack,rxPlanStep,choose,go,guide,log,startOver,roll,setNote:v=>s.add=v.trim(),dismiss:()=>drawer.close()});
+}
+initZH();
+</script>
+</body></html>
