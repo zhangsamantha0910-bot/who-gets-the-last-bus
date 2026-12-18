@@ -4,19 +4,25 @@
 
 > “我说的是不用上门，谁说我不用坐车了？”
 
-在潮汐镇轮流扮演乘客、联络员和交通负责人。打电话、掷骰子、排班，再用自己定下的规矩处理申诉。结局可以保存镇民评语卡，也能带着原来的骰点重玩第一晚。
+[直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
+
+你拿到了车票，却发现别人投票时看到的时刻表是错的。你愿意停开今晚的车，让大家再投一次吗？
+
+先从七名乘客中挑一人，替他填好两页问卷。换成联络员，听一听被截断的留言。再坐到站长的桌前，逐张批阅七份问卷，弄清第八个人为什么没交表。亲自分配六个晚上的班次，处理异议，追查漏发的通知。回到乘客身份时，你能看到最初写下的那句话。
 
 **玩法**　下载并在浏览器打开 [index.html](index.html)，手机和电脑都能玩。右上角可切换中英文。
 
-- **短局**　3 轮，从面馆老板的问卷开始。
-- **长局**　8 轮，选角色、处理换届，看看你定的规矩回到自己身上会怎样。
+- **短局**　3 轮，完整体验填表、批阅、分配、重查和问责。
+- **长局**　8 轮，看看自己订的规则怎样影响后来提出异议的人。
 - **无限模式**　每轮后都可以结算。后续事件循环，人物和要求随局势变化。
 
 ## English
 
 Eight riders, seven surveys, one last bus. East Pier has five riders and West Bay has three. East Pier got every trip last week. Where would you send the bus tonight?
 
-Play a rider, a liaison and the transit director in a seaside town. Roll two dice to navigate difficult conversations. Write rules, handle appeals and find out how it feels to live with your own decisions.
+Pick one of seven riders. Complete a two-page survey, make a difficult phone call and read each form as the director. What happened to the eighth rider? When a missing notice turns up, would you give up tonight’s ride for a new vote?
+
+All modes include the opening case. Later rounds bring new letters and evidence. Your promises and the rules you set carry forward.
 
 Download [index.html](index.html), open it in a browser and choose **EN** in the top right. Choose **Short run** for 3 rounds, **Long run** for 8 or **Endless** to finish after any round. Save your nickname card or replay the opening dispute with the same dice.
 
