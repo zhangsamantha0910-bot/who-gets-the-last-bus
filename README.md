@@ -12,6 +12,10 @@
 
 **玩法**　下载并在浏览器打开 [index.html](index.html)，手机和电脑都能玩。右上角可切换中英文。
 
+- 点一晚换一条路线，检查是哪些人刚好差一晚。发现登记表抄错了，可以对照纸本更正。
+- 在渡口、站台或值班室拖动画面转动视角。道具栏能翻人物笔记、查时间线、问小灯，也能单独关闭音乐和音效。
+- 第二轮结束会弹出可跳过的建议问卷，可以导出文本。游戏不会自动发送回答。结算页会按这一局推荐延伸阅读。
+
 - **短局**　3 轮，完整体验填表、批阅、分配、重查和问责。
 - **长局**　8 轮，看看自己订的规则怎样影响后来提出异议的人。
 - **无限模式**　每轮后都可以结算。后续事件循环，人物和要求随局势变化。
@@ -24,10 +28,14 @@ Pick one of seven riders. Complete a two-page survey, make a difficult phone cal
 
 All modes include the opening case. Later rounds bring new letters and evidence. Your promises and the rules you set carry forward.
 
+Tap a night to change its route. Check the paperwork for errors and deal with surprises on shift. Drag a scene to rotate it. The toolbar holds your notebook, timeline, hints and separate music and effects controls.
+
+After round two, you can skip the feedback form or export your answers as text. Feedback stays in your browser. The ending includes readings connected to your decisions.
+
 Download [index.html](index.html), open it in a browser and choose **EN** in the top right. Choose **Short run** for 3 rounds, **Long run** for 8 or **Endless** to finish after any round. Save your nickname card or replay the opening dispute with the same dice.
 
 ## 运行说明 · Technical notes
 
 单文件离线游戏，无需安装或注册。进度只保存在本页，刷新后重开。故事与回访数值均为虚构。
 
-A standalone HTML game with inline CSS, JavaScript and SVG. No installation, build step, account or network connection required. Progress lives in the current tab and resets on refresh. All characters and survey data are fictional.
+A standalone HTML game with inline CSS, JavaScript, Canvas, SVG and Web Audio. No installation or account required. Progress resets on refresh. Play offline or open the optional external reading links online. The story and rider polls are fictional.
