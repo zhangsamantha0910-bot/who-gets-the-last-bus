@@ -1,41 +1,45 @@
 # 谁的末班车 · Who Gets the Last Bus?
 
-八名乘客，七张问卷，一辆末班车。东堤住着五个人，西湾住着三个。上周六晚车都去了东堤。今晚轮到你排车。
+[直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
+
+**夜班纪事 05**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
 
-[直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
+## 今晚你来排车
 
-你拿到了车票，却发现别人投票时看到的时刻表是错的。你愿意停开今晚的车，让大家再投一次吗？
+短局共 3 轮。开场先听老白说说渡口的事。雨夜片头能暂停、跳过。选好排车办法后，替一位乘客填表。接着你会坐到车站的桌前，听留言、拨回电话，把七张表和一个空信封逐一看完。后来有人拿着盖过章的收件联来了。发车前还来得及重查吗？
 
-先从七名乘客中挑一人，替他填好两页问卷。换成联络员，听一听被截断的留言。再坐到站长的桌前，逐张批阅七份问卷，弄清第八个人为什么没交表。亲自分配六个晚上的班次，处理异议，追查漏发的通知。回到乘客身份时，你能看到最初写下的那句话。
+- **按七张票排车**。站长想先坐满五座，居民想让两边都有车。谁的方案先贴出来？
+- **两边各派一位代表**。西湾派了姚雪。东堤那五个人，想把话交给谁来说？
+- **先问谁最急**。你要去码头等余伯靠岸，还是赶去夜校找容姐？
 
-**玩法**　下载并在浏览器打开 [index.html](index.html)，手机和电脑都能玩。右上角可切换中英文。
+每晚只跑一边。点班表上的格子换方向。站里只有一张多余的复写纸，记得看看大家填的下车站，再决定把副本送到哪里。
 
-- 点一晚换一条路线，检查是哪些人刚好差一晚。发现登记表抄错了，可以对照纸本更正。
-- 在渡口、站台或值班室拖动画面转动视角。道具栏能翻人物笔记、查时间线、问小灯，也能单独关闭音乐和音效。
-- 第二轮结束会弹出可跳过的建议问卷，可以导出文本。游戏不会自动发送回答。结算页会按这一局推荐延伸阅读。
+从第二轮起，你当代理站长。可以接着查上封信，也可以先办另一件。有人说车站写错了公告，先读材料，找出对应的原件，再判断检举是否属实。有时关键的一页恰好不见了。
 
-- **短局**　3 轮，完整体验填表、批阅、分配、重查和问责。
-- **长局**　8 轮，看看自己订的规则怎样影响后来提出异议的人。
-- **无限模式**　每轮后都可以结算。后续事件循环，人物和要求随局势变化。
+**长局**共 8 轮，可以读完七封信。**无限模式**每轮结束都能收工。案件会循环，手里的材料、突发故障和上轮承诺会变。
+
+## 回头看看
+
+- 点「流程图」看现在该做什么。「人物簿」有背景和词条，「小灯」会提示下一步。「谁有权改班表？」随时可查居民复核组的权限。
+- 每轮回执里，点开东堤、西湾夜班工或船员余伯，就能看见这一组为什么改了评价。回访只统计回信者中坐够了几晚的人。总体满意度还包括没回信的人，按三组人数 5、2、1 加权。分数、权重和检定都是游戏设定。
+- 站长、值班组或议事会按开局签的约定负责。证据和公开程度影响处理决定。需要追加核查时，下一班会收到交接单。
+- 从「分支地图」选一轮重走。确认后会替换那一轮及之后的记录。结局也能保留原来的问卷和骰点，只换重查规则。
+- 第一轮回执会邀请你填试玩建议，可以跳过或导出。反馈只留在当前游戏里，不会自动发送。结算时有七篇选读，按本局经历推荐。
+
+网页支持中文和英文，单人游玩。下载 index.html 可以离线打开，文献链接需要联网。刷新网页会重新开局。
 
 ## English
 
-Eight riders, seven surveys, one last bus. East Pier has five riders and West Bay has three. East Pier got every trip last week. Where would you send the bus tonight?
+**Night Shift 05.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
 
-Pick one of seven riders. Complete a two-page survey, make a difficult phone call and read each form as the director. What happened to the eighth rider? When a missing notice turns up, would you give up tonight’s ride for a new vote?
+Choose **EN** at the top. Watch the rainy arrival or skip ahead. Start with a ballot, a pair of delegates or a visit to someone who needs a ride. Fill in a rider’s survey, take a call as the liaison, then read each file as director. Tap the schedule to change the route. Where will you send the only spare copy?
 
-All modes include the opening case. Later rounds bring new letters and evidence. Your promises and the rules you set carry forward.
+From round two, stay on as acting director. Follow up on a letter or open another case. Compare the complaint with the notice, attach the best evidence and decide whether the record supports the claim. Some findings need more evidence. The director, duty team or council may have to answer on the next shift.
 
-Tap a night to change its route. Check the paperwork for errors and deal with surprises on shift. Drag a scene to rotate it. The toolbar holds your notebook, timeline, hints and separate music and effects controls.
+**Short run** takes three rounds. **Long run** takes eight rounds and covers all seven letters. **Endless** lets you finish after any round. Cases recur with changing records and incidents.
 
-After round two, you can skip the feedback form or export your answers as text. Feedback stays in your browser. The ending includes readings connected to your decisions.
+Open the **Guide**, **People** or **Hint** for help. Each receipt shows six scores and three groups. Tap a group to see what changed. The poll counts respondents with enough rides. Overall satisfaction includes all eight riders. Scores are game mechanics. Replaying a branch replaces that round and all later decisions.
 
-Download [index.html](index.html), open it in a browser and choose **EN** in the top right. Choose **Short run** for 3 rounds, **Long run** for 8 or **Endless** to finish after any round. Save your nickname card or replay the opening dispute with the same dice.
-
-## 运行说明 · Technical notes
-
-单文件离线游戏，无需安装或注册。进度只保存在本页，刷新后重开。故事与回访数值均为虚构。
-
-A standalone HTML game with inline CSS, JavaScript, Canvas, SVG and Web Audio. No installation or account required. Progress resets on refresh. Play offline or open the optional external reading links online. The story and rider polls are fictional.
+First-round feedback is optional. You can export it yourself. Nothing is submitted automatically. The ending recommends readings based on your choices. Open index.html for offline play. Refreshing restarts the game.
