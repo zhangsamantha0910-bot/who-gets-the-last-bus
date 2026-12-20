@@ -2,9 +2,13 @@
 
 [直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
 
-**夜班纪事 05**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
+**夜班纪事 06**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
+
+## 走进潮汐镇
+
+从东堤夜校到西湾厂区，18 个 3D 场景会随剧情切换。拖动画面转动视角，点「＋」拉近，点「−」拉远。也可以点一下场景，用方向键转动，按 Home 复位。想看原来的卡通封面，点「看原画」。
 
 ## 今晚你来排车
 
@@ -14,7 +18,7 @@
 - **两边各派一位代表**。西湾派了姚雪。东堤那五个人，想把话交给谁来说？
 - **先问谁最急**。你要去码头等余伯靠岸，还是赶去夜校找容姐？
 
-每晚只跑一边。点班表上的格子换方向。站里只有一张多余的复写纸，记得看看大家填的下车站，再决定把副本送到哪里。
+每晚只跑一边。第一次排车时，可以直接点线路沙盘上方的六块班次牌，也可以点下方的日期格。两处同步更新。站里只有一张多余的复写纸，记得看看大家填的下车站，再决定把副本送到哪里。
 
 从第二轮起，你当代理站长。可以接着查上封信，也可以先办另一件。有人说车站写错了公告，先读材料，找出对应的原件，再判断检举是否属实。有时关键的一页恰好不见了。
 
@@ -32,9 +36,11 @@
 
 ## English
 
-**Night Shift 05.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+**Night Shift 06.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
 
-Choose **EN** at the top. Watch the rainy arrival or skip ahead. Start with a ballot, a pair of delegates or a visit to someone who needs a ride. Fill in a rider’s survey, take a call as the liaison, then read each file as director. Tap the schedule to change the route. Where will you send the only spare copy?
+Choose **EN** at the top. Watch the rainy arrival or skip ahead. Start with a ballot, a pair of delegates or a visit to someone who needs a ride. Fill in a rider’s survey, take a call as the liaison, then read each file as director. When planning the first six nights, tap the cards above the 3D route table or use the grid below. Both views update together. Where will you send the only spare copy?
+
+Explore 18 scenes by dragging the view. Use + and − to zoom. Focus a scene to rotate it with the arrow keys or press Home to reset. Choose **Poster** on the title screen for the original cover art.
 
 From round two, stay on as acting director. Follow up on a letter or open another case. Compare the complaint with the notice, attach the best evidence and decide whether the record supports the claim. Some findings need more evidence. The director, duty team or council may have to answer on the next shift.
 
