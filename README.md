@@ -2,9 +2,15 @@
 
 [直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
 
-**夜班纪事 08**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
+**夜班纪事 09**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
+
+## 在线试玩和反馈
+
+[独立试玩入口](https://last-bus-harbour-qt8v.daintygleam261.chatgpt.site/) 与 GitHub 版接入同一套统计。在线开局时默认使用随机编号估算浏览器数、局数和最近 5 分钟的活跃情况。刷新首页不增加局数。可以在游戏里关闭统计，关闭后仍能正常游玩。换设备、换浏览器、换站点或清空浏览数据都可能被算作新玩家。
+
+首轮结束后，点「匿名提交给作者」才会发送试玩问卷选项、留言、模式、语言和随机局号。请勿填写姓名、联系方式等个人信息。重复提交同一局会更新原回复。也可以仅存本局、导出或跳过。角色扮演问卷和剧情选择不会上传。直接在本地打开 HTML 文件时，不联网统计或收集建议。
 
 ## 先玩一把 · 六晚挑战
 
@@ -46,13 +52,17 @@
 - 每轮回执里，点开东堤、西湾夜班工或船员余伯，就能看见这一组为什么改了评价。回访只统计回信者中坐够了几晚的人。总体满意度还包括没回信的人，按三组人数 5、2、1 加权。分数、权重和检定都是游戏设定。
 - 站长、值班组或议事会按开局签的约定负责。证据和公开程度影响处理决定。需要追加核查时，下一班会收到交接单。
 - 从「分支地图」选一轮重走。确认后会替换那一轮及之后的记录。结局也能保留原来的问卷和骰点，只换重查规则。
-- 第一轮回执会邀请你填试玩建议，可以跳过或导出。反馈只留在当前游戏里，不会自动发送。第一轮起，每张回执里都有「文献地图」。点开看看哪篇研究和这次选择有关。两边都有车时，还可以试着对调两晚，看谁能赶上、谁又会错过。试排不改回执。结局保留全局回顾。
+- 第一轮回执会邀请你填试玩建议，可以跳过或导出。第一轮起，每张回执里都有「文献地图」。点开看看哪篇研究和这次选择有关。两边都有车时，还可以试着对调两晚，看谁能赶上、谁又会错过。试排不改回执。结局保留全局回顾。
 
 网页支持中文和英文，单人游玩。下载 index.html 可以离线打开，文献链接需要联网。刷新网页会重新开局。
 
 ## English
 
-**Night Shift 08.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+[Alternate online version](https://last-bus-harbour-qt8v.daintygleam261.chatgpt.site/). Online play uses a random browser ID to estimate players, runs and activity in the last five minutes. You can switch counting off without affecting play. Using different sites, browsers or devices, or clearing site data, can count as a new player.
+
+After round one, only the explicit submit button shares the playtest answers, comment, mode, language and a random run ID with the creator. Please leave personal information out. Resubmitting a run updates its previous reply. Role-play forms and story choices stay on your device. An HTML file opened directly offline sends nothing.
+
+**Night Shift 09.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
 
 **Jump in · Six nights.** Rain has blurred two of the eight riders’ notes. Pick two routes on the board, then take the call. There’s only one shift swap to go around. Can you cover seven riders on their key nights while giving each side at least two nights? Play at your own pace or try 45 seconds. Tap the countdown to pause. Retry the same puzzle, draw new dates or take a completed draft into a three-round short run. Practice scores stay behind.
 
@@ -72,4 +82,4 @@ Choose who gets a call by swapping a checked name with an unchecked one. A star 
 
 Open the **Guide**, **People** or **Hint** for help. Each receipt shows six scores and three groups. Tap a group to see what changed. The poll counts respondents with enough rides. Overall satisfaction includes all eight riders. Scores are game mechanics. Replaying a branch replaces that round and all later decisions.
 
-First-round feedback is optional. You can export it yourself. Nothing is submitted automatically. Every receipt includes a Reading map with seven sources and a suggestion based on this round. When both routes ran, try swapping two nights to see who makes it home. Your signed timetable stays put. The ending reviews all rounds. Open index.html for offline play. Refreshing restarts the game.
+Every receipt includes a Reading map with seven sources and a suggestion based on this round. When both routes ran, try swapping two nights to see who makes it home. Your signed timetable stays put. The ending reviews all rounds. Open index.html for offline play. Refreshing restarts the game.

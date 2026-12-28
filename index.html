@@ -671,6 +671,21 @@ body:has(#intro4) #stage{width:min(100%,1240px);margin:auto;border-radius:0;back
  #player8 .tune8 span{grid-column:3}
 }
 
+#count9{display:flex;align-items:center;flex-wrap:wrap;gap:3px 10px;color:#405e57;font-size:14px;line-height:1.5;letter-spacing:0}
+.start #count9{margin-top:8px;border-top:1px dashed var(--line);padding-top:7px}
+#count9 button{color:#973c26;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:5px 2px}
+#count9 button:hover{color:var(--ink)}
+#drawer .keep9{margin-top:8px;padding-top:0;border:0;justify-content:flex-start;gap:8px;flex-wrap:wrap}
+#drawer .keep9 .action,#drawer .keep9 .outline{background:none;color:var(--ink);font-size:14px;padding:6px 10px;border:1px solid #91ad9f;text-align:center;width:auto;box-shadow:none}
+#drawer .keep9 .mini{margin-right:auto}
+#drawer .keep9 .outline:hover,#drawer .keep9 .action:hover{background:#e2eadc}
+.sendbox9{margin-top:10px;border-top:1px solid var(--line);padding-top:12px;display:flex;gap:8px 15px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#send9{padding:10px 16px;text-align:center}
+#result9{font-size:14px;color:var(--mut);flex:1;min-width:140px;line-height:1.5}
+#result9[data-state="sent"]{color:#145d48;font-weight:bold}
+#result9[data-state="failed"]{color:#9d331f;font-weight:bold}
+@media(max-width:525px){#send9{width:100%}#drawer .keep9 .action,#drawer .keep9 .outline{padding:5px 8px}#drawer .keep9{gap:5px}}
+
 </style>
 </head>
 <body>
@@ -908,6 +923,132 @@ function status8(){
 })();
 
 
+// One page-level session shared across language switches. Never serialize the game state.
+const quayCount9 = ((endpoint) => {
+ const web = location.protocol === 'https:' || (location.protocol === 'http:' && ['localhost','127.0.0.1','[::1]'].includes(location.hostname));
+ const locale = () => document.documentElement.lang === 'en' ? 'en' : 'zh';
+ const say = (zh,en) => locale()==='en' ? en : zh;
+ const flagKey='lastBus9.statsOff', playerKey='lastBus9.player';
+ const get = key => {try{return localStorage.getItem(key)}catch{return null}};
+ const set = (key,value) => {try{value===null?localStorage.removeItem(key):localStorage.setItem(key,value)}catch{}};
+ const uuid = () => {
+  if(globalThis.crypto?.randomUUID)return crypto.randomUUID();
+  if(!globalThis.crypto?.getRandomValues)return null;
+  const a=crypto.getRandomValues(new Uint8Array(16));a[6]=(a[6]&15)|64;a[8]=(a[8]&63)|128;
+  return Array.from(a,(v,i)=>([4,6,8,10].includes(i)?'-':'')+v.toString(16).padStart(2,'0')).join('')
+ };
+ let enabled=web&&get(flagKey)!=='1',memoryId=null,session=null,timer=null,activity=0;
+ function player(){
+  const saved=get(playerKey);
+  if(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(saved))return saved;
+  memoryId ||= uuid();
+  if(memoryId)set(playerKey,memoryId);
+  return memoryId
+ }
+ async function post(event,run,answers){
+  if(!web||!run?.id||(!answers&&(!enabled||!run.player)))return false;
+  const data={event,run:run.id,player:enabled?run.player:null,mode:run.mode,lang:locale()};
+  if(answers)data.answers=answers;
+  let timeout;
+  try{
+   const controller=new AbortController();
+   timeout=setTimeout(()=>controller.abort(),12000);
+   const res=await fetch(endpoint,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:controller.signal});
+   return res.ok&&(await res.json())?.ok===true
+  }catch{return false}finally{clearTimeout(timeout)}
+ }
+ function stop(){clearInterval(timer);timer=null}
+ function mark(){if(timer!==null&&!document.hidden)activity=Date.now()}
+ for(const name of ['pointerdown','keydown','wheel','touchstart'])document.addEventListener(name,mark,{capture:true,passive:true});
+ function start(mode){
+  stop();
+  session={mode,id:web?uuid():null,player:enabled?player():null,draft:null,sent:null,failed:false,pending:false};
+  if(!enabled||!session.player||!session.id)return;
+  const run=session;
+  void post('start',run);
+  activity=0;
+  timer=setInterval(()=>{
+   if(session!==run||!enabled||document.hidden||!activity||Date.now()-activity>62000)return;
+   activity=0;void post('pulse',run)
+  },60000)
+ }
+ function changePreference(next,save){
+  enabled=web&&next;
+  if(save)set(flagKey,enabled?null:'1');
+  if(!enabled){
+   stop();memoryId=null;if(save)set(playerKey,null);
+   if(session)session.player=null
+  }
+  renderPrivacy()
+ }
+ window.addEventListener('storage',e=>{if(e.key===flagKey)changePreference(e.newValue!=='1',false)});
+ function renderPrivacy(){
+  const box=document.getElementById('count9');
+  if(!box)return;
+  let msg=enabled ?
+    say('用本浏览器的随机编号统计人数、局数和活跃情况，不记录角色选择。','A random browser ID counts players, runs and activity. Your story choices stay here.') :
+    say('统计已关闭。你仍可以主动提交试玩建议。','Counting is off. You can still send feedback.');
+  if(session)msg=enabled?(session.player?say('匿名统计已开启','Anonymous counts on'):say('下局开启统计','Counts start next run')):say('匿名统计已关闭','Anonymous counts off');
+  box.querySelector('span').textContent=msg;
+  box.querySelector('button').textContent=enabled?say('关闭统计','Turn off'):say('开启统计','Turn on')
+ }
+ function screen(page){
+  if(!web)return;
+  if(page===0||page===16)stop();
+  if(page===0)session=null;
+  document.getElementById('count9')?.remove();
+  const host=document.querySelector(page===0?'.start':'footer');
+  if(!host)return;
+  host.insertAdjacentHTML('beforeend','<div id="count9"><span></span><button type="button"></button></div>');
+  host.querySelector('#count9 button').onclick=()=>changePreference(!enabled,true);
+  renderPrivacy()
+ }
+ function hint(){
+  if(!web)return say('回答只留在本局。刷新前可以导出。','Answers stay here. Export them before refreshing.');
+  return say('自愿填写。只有点提交，作者才会收到选项、留言、模式和语言。请别写姓名或联系方式。','Optional. Submit to share your answers, note, mode and language with the creator. Leave out names and contact details.')
+ }
+ function collect(){
+  return web&&session?.id?'<div class="sendbox9"><p id="result9" role="status" aria-live="polite"></p><button type="button" id="send9" class="action"></button></div>':''
+ }
+ function answers(f){
+  return {feel:f.feel??null,improve:f.improve??null,reading:f.reading??null,note:(f.note||'').trim().slice(0,360)}
+ }
+ function refresh(run){
+  const button=document.getElementById('send9');
+  if(!button||!run?.draft||run!==session)return;
+  const a=answers(run.draft),empty=a.feel===null&&a.improve===null&&a.reading===null&&!a.note;
+  const same=JSON.stringify(a)===run.sent;
+  const status=document.getElementById('result9');
+  button.disabled=!!(run.pending||empty||same);
+  button.textContent=run.pending?say('提交中…','Sending…'):same?say('已提交','Sent'):run.failed?say('重新提交','Try again'):run.sent?say('更新建议','Update feedback'):say('匿名提交给作者','Send anonymously');
+  status.dataset.state=run.pending?'busy':run.failed?'failed':same?'sent':'idle';
+  status.textContent=run.pending?say('正在等回执…','Waiting for confirmation…'):run.failed?say('没收到回执。草稿还在，请重试或导出。','No confirmation. Your draft is safe here. Retry or export it.'):same?say('已收到，谢谢！修改后可重新提交。','Received. Thank you! You can edit and resubmit.'):empty?say('选一项或留句话就能提交。','Choose an answer or leave a note.'):run.sent?say('再次提交会替换上次的建议。','Submitting replaces your earlier response.'):say('只想留在本局？点上面的“仅存本局”。','You can also keep this locally.');
+  const local=document.querySelector('#drawer [onclick="keepFeedback()"]');
+  if(local)local.textContent=same?say('返回游戏','Back to game'):say('仅存本局','Keep locally')
+ }
+ function edit(f){
+  if(!session)return;
+  session.draft={...f};session.failed=false;refresh(session)
+ }
+ function mount(f,apply){
+  const run=session,button=document.getElementById('send9');
+  if(!button||!run)return;
+  run.draft={...f};run.apply=apply;
+  button.onclick=async()=>{
+   if(run!==session||button.disabled||run.pending)return;
+   const snapshot={...run.draft},payload=answers(snapshot);
+   run.pending=true;refresh(run);
+   const ok=await post('feedback',run,payload);
+   if(run!==session)return;
+   run.pending=false;run.failed=!ok;
+   if(ok){run.sent=JSON.stringify(payload);if(run.sent===JSON.stringify(answers(run.draft)))run.apply(snapshot)}
+   refresh(run)
+  };
+  refresh(run)
+ }
+ return {start,stop,screen,hint,collect,draft:()=>session?.draft,edit,mount}
+})("https://last-bus-harbour-qt8v.daintygleam261.chatgpt.site/collect");
+
 function initZH(restored){
 'use strict';const EN=false;
 
@@ -1001,7 +1142,7 @@ function render(){
  update();
 }
 function cover(){
-return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">潮汐镇　/　夜班纪事　08</div><h1>谁的末班车</h1><p>八个人，七张问卷，一辆车。<br>多数人有车坐了，谁还能要求重投？</p></div></div><div class="lobby"><div><p>今晚十点半，码头只剩一辆小巴。<br>去东堤，还是去西湾？你写下的每一句话，都会换一个人来读。</p><div class="hint">单人 · 约 8–12 分钟　／　角色扮演 · 两次掷骰 · 多种结局</div></div><button class="action red" onclick="go(1)">翻开值班簿　→</button></div>`
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">潮汐镇　/　夜班纪事　09</div><h1>谁的末班车</h1><p>八个人，七张问卷，一辆车。<br>多数人有车坐了，谁还能要求重投？</p></div></div><div class="lobby"><div><p>今晚十点半，码头只剩一辆小巴。<br>去东堤，还是去西湾？你写下的每一句话，都会换一个人来读。</p><div class="hint">单人 · 约 8–12 分钟　／　角色扮演 · 两次掷骰 · 多种结局</div></div><button class="action red" onclick="go(1)">翻开值班簿　→</button></div>`
 }
 const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
 const target=i=>i===0?8:9;
@@ -1471,6 +1612,7 @@ function goals8(days,wants){
  return {got,e,w,filled:e+w,won:got.length>=7&&e>=2&&w>=2&&e+w===6}
 }
 function rush8(retry=false){
+ quayCount9.start('rush');
  stopClock8();
  const old=page===.75&&s.r8,keep=retry&&old;
  if(!keep){
@@ -1566,6 +1708,7 @@ function drawRush8(focus){
  refresh6()
 }
 function finish8(){
+ quayCount9.stop();
  const q=s.r8;q.call=2;q.ended=true;q.dates=terms7(0).wants;stopClock8();quaySound.sound('stamp');drawRush8();
  $('run8').scrollIntoView({block:'nearest',behavior:'instant'})
 }
@@ -1589,7 +1732,7 @@ function actRush8(k,i,v){
 }
 function takeRush8(){
  const q=s.r8;if(page!==.75||!q?.ended||q.days.some(x=>x===null))return;
- s.exchange8=terms7(0).choices.map(x=>x.id);s.calendar=q.days.slice();s.preflight8=true;delete s.r8;
+ quayCount9.start('short');s.exchange8=terms7(0).choices.map(x=>x.id);s.calendar=q.days.slice();s.preflight8=true;delete s.r8;
  go(matchMedia('(prefers-reduced-motion: reduce)').matches?1:.5)
 }
 Object.assign(window,{rush8,actRush8,takeRush8});
@@ -1941,7 +2084,7 @@ function confirmForm(){
 
 
 
-function begin(n){s={seed7:Math.floor(Math.random()*0x7fffffff)+1,limit:n,history:[],stamps:[],readIndex:0,gate:1,scan:Math.floor(Math.random()*7)};go(matchMedia('(prefers-reduced-motion: reduce)').matches?1:0.5)}
+function begin(n){quayCount9.start(n===3?'short':n===8?'long':'endless');s={seed7:Math.floor(Math.random()*0x7fffffff)+1,limit:n,history:[],stamps:[],readIndex:0,gate:1,scan:Math.floor(Math.random()*7)};go(matchMedia('(prefers-reduced-motion: reduce)').matches?1:0.5)}
 const caller=()=>s.call===0?7:1;
 const privateText=()=>signedNote();
 const reasons=()=>motive();
@@ -2605,19 +2748,20 @@ function feedbackLabels(){
 }
 let feedbackDraft={};
 function feedbackPopup(){
- feedbackDraft={...s.feedback};
+ feedbackDraft={...(quayCount9.draft()||s.feedback)};
  s.askedFeedback=true;
  const f=feedbackDraft;
  const fields=['feel','improve','reading'];
- popup(t('第一轮结束 · 试玩建议','First round · Feedback'),`<p class="hint">${t('回答留在本局，刷新就会清空。可以导出，游戏不会自动发送。','Answers stay here until you refresh. You can export them. The game sends nothing automatically.')}</p>`+
+ popup(t('第一轮结束 · 试玩建议','First round · Feedback'),`<p class="hint">${quayCount9.hint()}</p>`+
  feedbackLabels().map(([q,rows],i)=>`<div class="fbgroup"><b>${q}</b>${i===2?readingPreview7():''}<div>${rows.map((name,v)=>`<button data-feedback="${fields[i]}" data-value="${v}" aria-pressed="${f[fields[i]]===v}" onclick="feedbackPick('${fields[i]}',${v})">${name}</button>`).join('')}</div></div>`).join('')+
  `<label for="fbtext">${t('留一句建议（可空）','One suggestion (optional)')}</label><textarea id="fbtext" maxlength="360" oninput="feedbackWrite(this.value)">${clean(f.note||'')}</textarea>`+
- `<div class="next"><button class="mini" onclick="dismiss()">${t('先不填','Skip')}</button><button class="outline" onclick="exportFeedback()">${t('导出建议','Export')}</button><button class="action" onclick="keepFeedback()">${t('保存到本局','Keep in this game')}</button></div>`);
+ `<div class="next keep9"><button class="mini" onclick="dismiss()">${t('先不填','Skip')}</button><button class="outline" onclick="exportFeedback()">${t('导出建议','Export')}</button><button class="action" onclick="keepFeedback()">${t('仅存本局','Keep locally')}</button></div>`+quayCount9.collect());
+ quayCount9.mount(f,v=>{s.feedback=v;if(page===15)refreshReading7()});
  drawer.scrollTop=0
 }
 function keepFeedback(){s.feedback={...feedbackDraft};drawer.close();if(page===16)render();if(page===15)refreshReading7()}
-function feedbackPick(k,i){feedbackDraft[k]=i;drawer.querySelectorAll('[data-feedback="'+k+'"]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.value===i)))}
-function feedbackWrite(value){feedbackDraft.note=value}
+function feedbackPick(k,i){feedbackDraft[k]=i;quayCount9.edit(feedbackDraft);drawer.querySelectorAll('[data-feedback="'+k+'"]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.value===i)))}
+function feedbackWrite(value){feedbackDraft.note=value;quayCount9.edit(feedbackDraft)}
 function exportFeedback(){
  const f=feedbackDraft,fields=['feel','improve','reading'];
  const lines=feedbackLabels().map(([q,list],i)=>q+'\n'+(list[f[fields[i]]]||'—')).join('\n\n')+'\n\n'+(f.note||'');
@@ -2628,7 +2772,7 @@ function finish3(){
  const a=total();
  const root=document.createElement('template');root.innerHTML=final();
  const body=root.content.querySelector('.page'),scores=body.querySelector('.numbers');
- scores.insertAdjacentHTML('afterend',caseReview4()+readingEnd(a)+`<div class="row">${mini(t('修改或导出试玩建议','Review or export feedback'),'feedbackPopup()')}${mini(t('查看时间线','Timeline'),'historyBook()')}</div>`);
+ scores.insertAdjacentHTML('afterend',caseReview4()+readingEnd(a)+`<div class="row">${mini(t('查看或修改建议','Review feedback'),'feedbackPopup()')}${mini(t('查看时间线','Timeline'),'historyBook()')}</div>`);
  return root.innerHTML
 }
 function roundEnd3(){
@@ -2640,7 +2784,7 @@ function roundEnd3(){
  bundle.insertAdjacentHTML('afterend',caseSlip4(d)+receipt7(d));
  if(s.history.length===1)bundle.insertAdjacentHTML('afterend',reportFault());
  if(d.incident)bundle.insertAdjacentHTML('afterend',entry(T(d.incident.title),T(d.incident.result)));
- if(s.history.length===1)bundle.insertAdjacentHTML('afterend',mini(t('填写或导出试玩建议','Feedback and export'),'feedbackPopup()'));
+ if(s.history.length===1)bundle.insertAdjacentHTML('afterend',mini(t('填写试玩建议','Give feedback'),'feedbackPopup()'));
  if(chat){const first=chat.querySelector('.bubble'),tail=Array.from(chat.querySelectorAll('.bubble')).slice(1);if(first&&tail.length) {for(const item of tail)item.remove();chat.insertAdjacentHTML('beforeend',accord(t('展开其他人的回信','More replies'),tail.map(n=>n.outerHTML).join('')))}}
  return root.innerHTML
 }
@@ -5674,7 +5818,7 @@ function afterRender4(){
  const stageHome=stage.querySelector('.hero');
  if(stageHome){
   stageHome.querySelector('.front p').innerHTML=t('上周，车连着六晚开去了东堤。<br>今晚，西湾有人拿着收件联来了。','Six nights in a row for East Pier.<br>Now West Bay has a receipt.');
-  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　08','TIDEHAVEN  /  NIGHT SHIFT 08');
+  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　09','TIDEHAVEN  /  NIGHT SHIFT 09');
   const hint=stage.querySelector('.start>.hint');
   if(hint)hint.textContent=t('六晚的车，听票数、让两边派人谈，还是先问谁最急？你定好办法，再替一位乘客填表。','Six nights to share. Count votes, let two riders negotiate or ask who needs the bus most. Choose a plan, then fill out one rider’s form.');
   const modes=stage.querySelectorAll('.modes small');
@@ -5762,6 +5906,7 @@ render=function(){
  if(page===15&&s.history.length===1&&s.previous)stage.querySelector('.numbers').insertAdjacentHTML('afterend',comparison());
  nav.insertAdjacentHTML('beforeend',`<button class="mini language" onclick="switchLanguage()">${t('EN','中文')}</button>`);
  if(page===0){nav.firstElementChild.remove();practiceHome8()}
+ quayCount9.screen(page);
  readyPace8();
 };
 if(restored){s=restored.s;page=restored.page}
@@ -5769,7 +5914,7 @@ $('poster').content.querySelector('svg').setAttribute('aria-label',t('月下渡�
 document.documentElement.lang=EN?'en':'zh-CN';
 document.title=t('谁的末班车 · 潮汐镇','Who Gets the Last Bus? · Tidehaven');
 document.querySelector('.logo').innerHTML=`<span class="seal">${t('潮','T')}</span><strong>${t('潮汐镇 · 夜班车','Tidehaven')}</strong>`;
-document.querySelector('footer').innerHTML=`<span>${t('潮汐镇　／　冬季临时班次','Tidehaven · Winter timetable')}</span><span>${t('离线单人游戏　·　刷新将重开','Offline solo play · Refresh to restart')}</span>`;
+document.querySelector('footer').innerHTML=`<span>${t('潮汐镇　／　冬季临时班次','Tidehaven · Winter timetable')}</span><span>${t('单人游戏　·　刷新将重开','Solo play · Refresh to restart')}</span>`;
 window.switchLanguage=()=>{stopClock8();retire6();
  const y=window.scrollY;
  if(drawer.open)drawer.close(); drawer.replaceChildren();
@@ -5874,7 +6019,7 @@ function render(){
  update();
 }
 function cover(){
-return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">TIDEHAVEN  /  NIGHT SHIFT 08</div><h1>Who Gets the Last Bus?</h1><p>Eight riders. Seven surveys. One bus.<br>Who gets to challenge the vote?</p></div></div><div class="lobby"><div><p>It’s 10:30 p.m. One minibus is left at the docks.<br>East Pier or West Bay? Someone else will read every word you write.</p><div class="hint">Solo · Short (3 rounds) · Long (8 rounds) · Endless</div></div><button class="action red" onclick="go(1)">Open the logbook →</button></div>`
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">TIDEHAVEN  /  NIGHT SHIFT 09</div><h1>Who Gets the Last Bus?</h1><p>Eight riders. Seven surveys. One bus.<br>Who gets to challenge the vote?</p></div></div><div class="lobby"><div><p>It’s 10:30 p.m. One minibus is left at the docks.<br>East Pier or West Bay? Someone else will read every word you write.</p><div class="hint">Solo · Short (3 rounds) · Long (8 rounds) · Endless</div></div><button class="action red" onclick="go(1)">Open the logbook →</button></div>`
 }
 const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
 const target=i=>i===0?8:9;
@@ -6344,6 +6489,7 @@ function goals8(days,wants){
  return {got,e,w,filled:e+w,won:got.length>=7&&e>=2&&w>=2&&e+w===6}
 }
 function rush8(retry=false){
+ quayCount9.start('rush');
  stopClock8();
  const old=page===.75&&s.r8,keep=retry&&old;
  if(!keep){
@@ -6439,6 +6585,7 @@ function drawRush8(focus){
  refresh6()
 }
 function finish8(){
+ quayCount9.stop();
  const q=s.r8;q.call=2;q.ended=true;q.dates=terms7(0).wants;stopClock8();quaySound.sound('stamp');drawRush8();
  $('run8').scrollIntoView({block:'nearest',behavior:'instant'})
 }
@@ -6462,7 +6609,7 @@ function actRush8(k,i,v){
 }
 function takeRush8(){
  const q=s.r8;if(page!==.75||!q?.ended||q.days.some(x=>x===null))return;
- s.exchange8=terms7(0).choices.map(x=>x.id);s.calendar=q.days.slice();s.preflight8=true;delete s.r8;
+ quayCount9.start('short');s.exchange8=terms7(0).choices.map(x=>x.id);s.calendar=q.days.slice();s.preflight8=true;delete s.r8;
  go(matchMedia('(prefers-reduced-motion: reduce)').matches?1:.5)
 }
 Object.assign(window,{rush8,actRush8,takeRush8});
@@ -6814,7 +6961,7 @@ function confirmForm(){
 
 
 
-function begin(n){s={seed7:Math.floor(Math.random()*0x7fffffff)+1,limit:n,history:[],stamps:[],readIndex:0,gate:1,scan:Math.floor(Math.random()*7)};go(matchMedia('(prefers-reduced-motion: reduce)').matches?1:0.5)}
+function begin(n){quayCount9.start(n===3?'short':n===8?'long':'endless');s={seed7:Math.floor(Math.random()*0x7fffffff)+1,limit:n,history:[],stamps:[],readIndex:0,gate:1,scan:Math.floor(Math.random()*7)};go(matchMedia('(prefers-reduced-motion: reduce)').matches?1:0.5)}
 const caller=()=>s.call===0?7:1;
 const privateText=()=>signedNote();
 const reasons=()=>motive();
@@ -7478,19 +7625,20 @@ function feedbackLabels(){
 }
 let feedbackDraft={};
 function feedbackPopup(){
- feedbackDraft={...s.feedback};
+ feedbackDraft={...(quayCount9.draft()||s.feedback)};
  s.askedFeedback=true;
  const f=feedbackDraft;
  const fields=['feel','improve','reading'];
- popup(t('第一轮结束 · 试玩建议','First round · Feedback'),`<p class="hint">${t('回答留在本局，刷新就会清空。可以导出，游戏不会自动发送。','Answers stay here until you refresh. You can export them. The game sends nothing automatically.')}</p>`+
+ popup(t('第一轮结束 · 试玩建议','First round · Feedback'),`<p class="hint">${quayCount9.hint()}</p>`+
  feedbackLabels().map(([q,rows],i)=>`<div class="fbgroup"><b>${q}</b>${i===2?readingPreview7():''}<div>${rows.map((name,v)=>`<button data-feedback="${fields[i]}" data-value="${v}" aria-pressed="${f[fields[i]]===v}" onclick="feedbackPick('${fields[i]}',${v})">${name}</button>`).join('')}</div></div>`).join('')+
  `<label for="fbtext">${t('留一句建议（可空）','One suggestion (optional)')}</label><textarea id="fbtext" maxlength="360" oninput="feedbackWrite(this.value)">${clean(f.note||'')}</textarea>`+
- `<div class="next"><button class="mini" onclick="dismiss()">${t('先不填','Skip')}</button><button class="outline" onclick="exportFeedback()">${t('导出建议','Export')}</button><button class="action" onclick="keepFeedback()">${t('保存到本局','Keep in this game')}</button></div>`);
+ `<div class="next keep9"><button class="mini" onclick="dismiss()">${t('先不填','Skip')}</button><button class="outline" onclick="exportFeedback()">${t('导出建议','Export')}</button><button class="action" onclick="keepFeedback()">${t('仅存本局','Keep locally')}</button></div>`+quayCount9.collect());
+ quayCount9.mount(f,v=>{s.feedback=v;if(page===15)refreshReading7()});
  drawer.scrollTop=0
 }
 function keepFeedback(){s.feedback={...feedbackDraft};drawer.close();if(page===16)render();if(page===15)refreshReading7()}
-function feedbackPick(k,i){feedbackDraft[k]=i;drawer.querySelectorAll('[data-feedback="'+k+'"]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.value===i)))}
-function feedbackWrite(value){feedbackDraft.note=value}
+function feedbackPick(k,i){feedbackDraft[k]=i;quayCount9.edit(feedbackDraft);drawer.querySelectorAll('[data-feedback="'+k+'"]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.value===i)))}
+function feedbackWrite(value){feedbackDraft.note=value;quayCount9.edit(feedbackDraft)}
 function exportFeedback(){
  const f=feedbackDraft,fields=['feel','improve','reading'];
  const lines=feedbackLabels().map(([q,list],i)=>q+'\n'+(list[f[fields[i]]]||'—')).join('\n\n')+'\n\n'+(f.note||'');
@@ -7501,7 +7649,7 @@ function finish3(){
  const a=total();
  const root=document.createElement('template');root.innerHTML=final();
  const body=root.content.querySelector('.page'),scores=body.querySelector('.numbers');
- scores.insertAdjacentHTML('afterend',caseReview4()+readingEnd(a)+`<div class="row">${mini(t('修改或导出试玩建议','Review or export feedback'),'feedbackPopup()')}${mini(t('查看时间线','Timeline'),'historyBook()')}</div>`);
+ scores.insertAdjacentHTML('afterend',caseReview4()+readingEnd(a)+`<div class="row">${mini(t('查看或修改建议','Review feedback'),'feedbackPopup()')}${mini(t('查看时间线','Timeline'),'historyBook()')}</div>`);
  return root.innerHTML
 }
 function roundEnd3(){
@@ -7513,7 +7661,7 @@ function roundEnd3(){
  bundle.insertAdjacentHTML('afterend',caseSlip4(d)+receipt7(d));
  if(s.history.length===1)bundle.insertAdjacentHTML('afterend',reportFault());
  if(d.incident)bundle.insertAdjacentHTML('afterend',entry(T(d.incident.title),T(d.incident.result)));
- if(s.history.length===1)bundle.insertAdjacentHTML('afterend',mini(t('填写或导出试玩建议','Feedback and export'),'feedbackPopup()'));
+ if(s.history.length===1)bundle.insertAdjacentHTML('afterend',mini(t('填写试玩建议','Give feedback'),'feedbackPopup()'));
  if(chat){const first=chat.querySelector('.bubble'),tail=Array.from(chat.querySelectorAll('.bubble')).slice(1);if(first&&tail.length) {for(const item of tail)item.remove();chat.insertAdjacentHTML('beforeend',accord(t('展开其他人的回信','More replies'),tail.map(n=>n.outerHTML).join('')))}}
  return root.innerHTML
 }
@@ -10547,7 +10695,7 @@ function afterRender4(){
  const stageHome=stage.querySelector('.hero');
  if(stageHome){
   stageHome.querySelector('.front p').innerHTML=t('上周，车连着六晚开去了东堤。<br>今晚，西湾有人拿着收件联来了。','Six nights in a row for East Pier.<br>Now West Bay has a receipt.');
-  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　08','TIDEHAVEN  /  NIGHT SHIFT 08');
+  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　09','TIDEHAVEN  /  NIGHT SHIFT 09');
   const hint=stage.querySelector('.start>.hint');
   if(hint)hint.textContent=t('六晚的车，听票数、让两边派人谈，还是先问谁最急？你定好办法，再替一位乘客填表。','Six nights to share. Count votes, let two riders negotiate or ask who needs the bus most. Choose a plan, then fill out one rider’s form.');
   const modes=stage.querySelectorAll('.modes small');
@@ -10635,6 +10783,7 @@ render=function(){
  if(page===15&&s.history.length===1&&s.previous)stage.querySelector('.numbers').insertAdjacentHTML('afterend',comparison());
  nav.insertAdjacentHTML('beforeend',`<button class="mini language" onclick="switchLanguage()">${t('EN','中文')}</button>`);
  if(page===0){nav.firstElementChild.remove();practiceHome8()}
+ quayCount9.screen(page);
  readyPace8();
 };
 if(restored){s=restored.s;page=restored.page}
@@ -10642,7 +10791,7 @@ $('poster').content.querySelector('svg').setAttribute('aria-label',t('月下渡�
 document.documentElement.lang=EN?'en':'zh-CN';
 document.title=t('谁的末班车 · 潮汐镇','Who Gets the Last Bus? · Tidehaven');
 document.querySelector('.logo').innerHTML=`<span class="seal">${t('潮','T')}</span><strong>${t('潮汐镇 · 夜班车','Tidehaven')}</strong>`;
-document.querySelector('footer').innerHTML=`<span>${t('潮汐镇　／　冬季临时班次','Tidehaven · Winter timetable')}</span><span>${t('离线单人游戏　·　刷新将重开','Offline solo play · Refresh to restart')}</span>`;
+document.querySelector('footer').innerHTML=`<span>${t('潮汐镇　／　冬季临时班次','Tidehaven · Winter timetable')}</span><span>${t('单人游戏　·　刷新将重开','Solo play · Refresh to restart')}</span>`;
 window.switchLanguage=()=>{stopClock8();retire6();
  const y=window.scrollY;
  if(drawer.open)drawer.close(); drawer.replaceChildren();
