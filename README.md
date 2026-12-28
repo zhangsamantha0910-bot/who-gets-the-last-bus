@@ -2,9 +2,19 @@
 
 [直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
 
-**夜班纪事 07**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
+**夜班纪事 08**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
+
+## 先玩一把 · 六晚挑战
+
+八个人都圈出了最想坐车的那一晚。偏偏两张便签淋湿了。先点两晚的路线，电话响了就接。你手里只有一张换班单，给谁用？
+
+**让至少七人赶上车，东堤和西湾各跑至少两晚。** 默认不限时。想抢时间，点「试试 45 秒挑战」。点倒计时可以暂停。盖章后能再排同一题，换一批日期，或带着排好的班表进入三轮短局。试排只留草稿，不加分。正式班表还得过乘客这一关。
+
+选「完整剧情」可以直接从雨夜片头开始。打开工具栏里的「快读」能少点几次「继续」。想看细节，随时可以展开对话。问卷还是得一张张看，最后一笔也得你来签。
+
+点「声音」可以调音量、固定曲目，或选「跟随剧情」。填表时听《窗口夜话》，排车查案时听《错过十点半》，收工时听《潮水退去》。原主题曲也在。
 
 ## 走进潮汐镇
 
@@ -42,7 +52,13 @@
 
 ## English
 
-**Night Shift 07.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+**Night Shift 08.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+
+**Jump in · Six nights.** Rain has blurred two of the eight riders’ notes. Pick two routes on the board, then take the call. There’s only one shift swap to go around. Can you cover seven riders on their key nights while giving each side at least two nights? Play at your own pace or try 45 seconds. Tap the countdown to pause. Retry the same puzzle, draw new dates or take a completed draft into a three-round short run. Practice scores stay behind.
+
+**Story mode** starts with the rainy night at the pier. Turn on **Quick** to condense conversations and expand them whenever you like. You still review each form and sign off on your decisions.
+
+Open **Sound** for volume, track selection and **Auto**. At the Counter plays during desk work, Past Ten Thirty during dispatch and investigations, and After the Tide at the close of a shift. The original theme is still available.
 
 Choose **EN** at the top. Watch the rainy arrival or skip ahead. Start with a ballot, a pair of delegates or a visit to someone who needs a ride. Fill in a rider’s survey, take a call as the liaison, then read each file as director. Circle one key night on your form. Tap a tile on the 3D board or the calendar to reroute any active night, including after a new vote. One rider per round can trade shifts. Tap the same exchange again to undo it. An exclamation mark flags riders who missed their key night last round. Missing twice in a row weighs on group satisfaction. Where will you send the only spare copy?
 
