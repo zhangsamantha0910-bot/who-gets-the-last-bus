@@ -2,7 +2,7 @@
 
 [直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
 
-**夜班纪事 09**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
+**夜班纪事 10**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
 
@@ -46,6 +46,12 @@
 
 **长局**共 8 轮，可以读完七封信。**无限模式**每轮结束都能收工。案件会循环，手里的材料、突发故障和上轮承诺会变。
 
+## 领一张值班奖状
+
+短局和长局玩完最后一轮，或在无限模式点「结算并领取奖状」，就能看到你的称号。奖状会挑出本局的一件事，告诉你为什么得奖。比如你拿到「换班妙手」，奖状上会写明谁原本赶不上车，后来改到了哪一晚。镇民的绰号和留言另算。
+
+六晚挑战也有奖状。没过关或时间到了，纪念奖状会写清还差在哪儿。想留作纪念，重开或刷新前点「保存奖状 PNG」。奖状只在浏览器里生成，不会发给作者。
+
 ## 回头看看
 
 - 点「流程图」看现在该做什么。「人物簿」有背景和词条，「小灯」会提示下一步。「谁有权改班表？」随时可查居民复核组的权限。
@@ -62,7 +68,7 @@
 
 After round one, only the explicit submit button shares the playtest answers, comment, mode, language and a random run ID with the creator. Please leave personal information out. Resubmitting a run updates its previous reply. Role-play forms and story choices stay on your device. An HTML file opened directly offline sends nothing.
 
-**Night Shift 09.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+**Night Shift 10.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
 
 **Jump in · Six nights.** Rain has blurred two of the eight riders’ notes. Pick two routes on the board, then take the call. There’s only one shift swap to go around. Can you cover seven riders on their key nights while giving each side at least two nights? Play at your own pace or try 45 seconds. Tap the countdown to pause. Retry the same puzzle, draw new dates or take a completed draft into a three-round short run. Practice scores stay behind.
 
@@ -79,6 +85,8 @@ From round two, stay on as acting director. Follow up on a letter or open anothe
 Choose who gets a call by swapping a checked name with an unchecked one. A star marks a promise. Posting a notice costs two call slots and lets all eight riders reply. With calls alone, only the riders you reach can respond.
 
 **Short run** takes three rounds. **Long run** takes eight rounds and covers all seven letters. **Endless** lets you finish after any round. Cases recur with changing records and incidents.
+
+**Your shift award.** Finish a short or long run, or choose **Finish & get award** after any round in Endless. The certificate names a highlight from your run and explains what earned it. The riders still give you their own nickname. Six Nights also gives you a certificate, with a memento and a tip if you miss the target. Select **Save certificate · PNG** before restarting or refreshing. The certificate stays on your device.
 
 Open the **Guide**, **People** or **Hint** for help. Each receipt shows six scores and three groups. Tap a group to see what changed. The poll counts respondents with enough rides. Overall satisfaction includes all eight riders. Scores are game mechanics. Replaying a branch replaces that round and all later decisions.
 

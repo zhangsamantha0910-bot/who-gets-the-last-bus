@@ -686,6 +686,23 @@ body:has(#intro4) #stage{width:min(100%,1240px);margin:auto;border-radius:0;back
 #result9[data-state="failed"]{color:#9d331f;font-weight:bold}
 @media(max-width:525px){#send9{width:100%}#drawer .keep9 .action,#drawer .keep9 .outline{padding:5px 8px}#drawer .keep9{gap:5px}}
 
+.honor10{position:relative;container-type:inline-size;margin:0 auto 15px;max-width:760px;color:var(--ink);break-inside:avoid}
+.honor10 .word10{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%);white-space:nowrap}
+.honor10 .print10{box-shadow:0 3px 7px #4328001a}
+.honor10 .print10>svg{display:block;width:100%;height:auto}
+.honor10 .print10>.narrow10{display:none}
+@container(max-width:565px){.honor10 .print10>.narrow10{display:block}.honor10 .print10>.wide10{display:none}}
+@supports not (container-type:inline-size){@media(max-width:680px){.honor10 .print10>.narrow10{display:block}.honor10 .print10>.wide10{display:none}}}
+.honor10 .saveLine10{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:5px 12px;padding-top:12px}
+.honor10 .saveLine10 .outline{gap:8px;padding:8px 17px;font-size:15px;min-height:42px}
+.saveLine10 span{color:var(--mut);font-size:14px}.saveLine10 span:empty{display:none}
+#run8 .honor10{margin-top:12px}
+#stage .award.note10{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:12px 0;padding:12px 16px}
+.award.note10 .over{font-size:12px;letter-spacing:.04em}.award.note10 b{color:var(--gold)}.award.note10 q{font:16px/1.6 var(--serif);quotes:none}.award.note10 q:before,.award.note10 q:after{content:none}
+@media(prefers-reduced-motion:no-preference){.stamp10{animation:sealDrop10 .45s ease-out both}}
+@keyframes sealDrop10{0%,35%{opacity:0;transform:scale(1.6) rotate(-12deg)}75%{opacity:1;transform:scale(.96)}100%{opacity:.93;transform:scale(1)}}
+@media print{.honor10 .saveLine10{display:none}.honor10 .stamp10{animation:none}.honor10 .print10{box-shadow:none}}
+
 </style>
 </head>
 <body>
@@ -1049,6 +1066,227 @@ const quayCount9 = ((endpoint) => {
  return {start,stop,screen,hint,collect,draft:()=>session?.draft,edit,mount}
 })("https://last-bus-harbour-qt8v.daintygleam261.chatgpt.site/collect");
 
+// A certificate belongs to the completed run, never to a particular render or language.
+const quayHonors10=(()=>{
+ function story(s,a,who,t){
+  const {n,e,w}=a, rows=s.history, later=rows.slice(1);
+  const mode=s.limit===3?t('短局','Short run'):s.limit===8?t('长局','Long run'):t('无限模式','Endless');
+  const tag=mode+'  /  '+t(n+' 轮',n+(n===1?' round':' rounds'));
+  const give=(key,name,reason)=>({key,name,reason,tag,e,w});
+  const hits=rows.map(r=>r.shift7.hits), total=hits.reduce((sum,v)=>sum+v.length,0);
+  const files=later.filter(d=>d.inquiry);
+  const swaps=[];
+  let rescued=0,example=null;
+  rows.forEach(({shift7:x},i)=>{
+   const tr=x.trade;
+   if(tr&&x.days[tr.from]!==Number(tr.id>=5)&&x.hits.includes(tr.id))swaps.push({...tr,round:i+1});
+   if(i)for(const id of hits[i])if(!hits[i-1].includes(id)){rescued++;example={id,round:i+1}}
+  });
+  if(swaps.length>=Math.ceil(n/2)){
+   const {round,id,from,alt}=swaps.at(-1);
+   return give('swap',t('换班妙手','Shift Swap Ace'),t(
+    `换班单一共救了 ${swaps.length} 次场。第 ${round} 轮，${who[id]}第 ${from+1} 晚没车坐，改到第 ${alt+1} 晚就赶上了。`,
+    `Your swaps saved ${swaps.length} key ${swaps.length===1?'ride':'rides'}. In round ${round}, ${who[id]} would have missed night ${from+1} but caught the bus on night ${alt+1}.`))
+  }
+  if(n>1&&example&&later.every(d=>!d.shift7.repeat.length)){
+   const {round,id}=example;
+   return give('second',t('不让人等两回','No One Misses Twice'),t(
+    `${who[id]}第 ${round-1} 轮没赶上最要紧的那晚，第 ${round} 轮坐上了。整局下来，没有人连续两轮落空。`,
+    `${who[id]} missed a key ride in round ${round-1} and caught the next one in round ${round}. Nobody missed two rounds in a row.`))
+  }
+  if(total>=6*n&&rows.every(r=>Math.min(r.e,r.w)>=2)){
+   return give('dispatch',t('排班巧手','Timetable Ace'),t(
+    `每轮你都给两边各留了至少两晚。乘客圈出的 ${8*n} 个乘车日期里，有 ${total} 次正好有车。`,
+    `You kept at least two nights for each route every round. Riders caught ${total} of the ${8*n} trips they marked as essential.`))
+  }
+  if(files.length>=2&&files.every(d=>d.inquiry.sound)){
+   if(files.length>=7)return give('archive',t('金牌调查员','Ace Investigator'),t(
+    `你逐件查了 ${files.length} 封检举信。复核组对过原件，所有结论都有证据撑腰。`,
+    `You investigated ${files.length} reports. The panel checked the records and found evidence for every verdict.`));
+   return give('proof',t('火眼金睛奖','Eagle Eye'),t(
+    `你查了 ${files.length} 件检举，复核组逐件看过。每一件，你都判对了，也挑对了证据。`,
+    `The panel reviewed all ${files.length} reports you handled. Both your findings and the evidence you chose held up in every case.`))
+  }
+  if(later.length>=2&&later.every(d=>d.rxBroken===0)){
+   return give('promise',t('说到做到奖','As Promised'),t(
+    `从第二轮起，你给乘客的 ${2*later.length} 个承诺全兑现了。说好要留的班次、要回的电话，件件都有着落。`,
+    `From round two on, you made ${2*later.length} promises about service and callbacks. The timetable and phone log show you kept every one.`))
+  }
+  if(later.length>=2&&later.every(d=>d.incident&&Number.isInteger(d.incident.answer)&&d.incident.answer===d.incident.good)){
+   return give('repair',t('夜班救火队长','Night Shift Fixer'),t(
+    `从第二轮起，你碰上了 ${later.length} 次突发状况。每次都挑对了处理办法，老白可以放心把对讲机交给你了。`,
+    `All ${later.length} incidents since round two got the right response. Bai can leave the radio in your hands.`))
+  }
+  if(a.opened>=2&&a.opened===a.requests){
+   return give('appeal',t('有诉必应奖','Open Door'),t(
+    `乘客递了 ${a.requests} 次重排申请，你定的规则让每一次都进了复议。能重来一次，已经很难得。`,
+    `Riders asked for a review ${a.requests} times. Under your rules, every request got a hearing.`))
+  }
+  if(a.heard>=5*n){
+   return give('voice',t('夜班接线员','The Night Operator'),t(
+    `${n} 轮里，乘客一共收到 ${a.heard} 次单独回复。全镇只有八个乘客，你倒是忙得像个总机。`,
+    `Riders received ${a.heard} personal replies out of ${8*n} opportunities. You made time for individual answers alongside the public notice.`))
+  }
+  if(Math.abs(e-w)<=1&&e&&w){
+   return give('balance',t('两岸调度员','Both Shores'),t(
+    `东堤 ${e} 晚，西湾 ${w} 晚。两边${e===w?'分到的晚数一样多':'只差一晚'}。要是换成按人数分，这张班表会变吗？`,
+    `East Pier got ${e} nights and West Bay got ${w}. ${e===w?'An even split.':'Just one night apart.'} Would you split them differently by headcount?`))
+  }
+  if(rescued&&example){
+   const {id,round}=example;
+   return give('return',t('回头接人奖','Back for You'),t(
+    `第 ${round-1} 轮，${who[id]}错过了最需要车的那晚。第 ${round} 轮，你的班表让这位老乘客赶上了。`,
+    `${who[id]} missed the most important ride in round ${round-1}. Your round ${round} timetable got that rider home on the night that mattered.`))
+  }
+  const east=e>=w;
+  return give(east?'east':'west',east?t('东堤熟面孔','East Pier Regular'):t('西湾守夜人','West Bay Watch'),t(
+   `一共发了 ${e+w} 趟车，${Math.max(e,w)} 趟开往${east?'东堤':'西湾'}。那边的人都认得车灯了，${east?'西湾':'东堤'}还想再多要一晚。`,
+   `You sent ${Math.max(e,w)} of ${e+w} buses to ${east?'East Pier':'West Bay'}. They know those headlights by heart. The other stop could use another night.`))
+ }
+ function sprint(q,{got,e,w,filled,won},trade,base,who,t){
+  const tag=t('六晚挑战','Six nights')+'  /  '+(q.timed?t('45 秒','45 sec'):t('不限时','Untimed'));
+  const give=(key,name,reason)=>({key,name,reason,tag,e,w,practice:!won});
+  const count=got.length;
+  if(filled<6)return give('clock',t('和时钟赛跑','Against the Clock'),t(
+   `铃响时，你排了 ${filled} 晚，还有 ${6-filled} 晚空着。下次试试先排满六晚，再回头调方向。`,
+   `Time ran out with ${filled} of 6 nights scheduled. Try filling all six first, then adjust the routes after the call.`));
+  if(!won&&Math.min(e,w)<2){
+   const side=e<w?t('东堤','East Pier'):t('西湾','West Bay'),few=Math.min(e,w);
+   return give('detour',t('单线快车手','Route Regular'),t(
+    `${count} 人赶上了最要紧的那晚。${side}${few?'只分到一晚':'一晚也没分到'}。再给这边排 ${2-few} 晚，就够两晚了。`,
+    `${count} of 8 caught their key ride. ${side} got ${few} of the two nights it needs. Try moving a trip there.`))
+  }
+  if(!won)return give('practice',t('夜班见习生','Night Shift Rookie'),t(
+   `两边都分到了至少两晚。${count} 人赶上了自己圈的那晚，再接到 ${7-count} 人就过关了。`,
+   `Both stops got at least two nights. ${count} riders made their key trip. Help ${7-count} more to reach the goal.`));
+  if(!(q.timed&&!q.expired)&&trade&&got.includes(trade.id)&&q.days[base[trade.id]]!==Number(trade.id>=5)){
+   return give('rescue',t('一纸救场奖','One Swap Wonder'),t(
+    `${who[trade.id]}从第 ${base[trade.id]+1} 晚换到第 ${trade.alt+1} 晚，正好赶上车。加上这位乘客，${count} 人坐上了各自最需要的那班车。`,
+    `Moving ${who[trade.id]} from night ${base[trade.id]+1} to night ${trade.alt+1} saved a ride. That brought the total to ${count} of 8.`))
+  }
+  const fast=q.timed&&!q.expired;
+  return give(fast?'speed':'night',fast?t('快手调度员','Quick Dispatcher'):t('六晚排班王','Six-Night Ace'),t(
+   `${fast?'45 秒内，':'六晚排下来，'}${count} 人坐上了自己最需要的那班车。东堤和西湾都分到了至少两晚。`,
+   `${fast?'Inside 45 seconds, you':'You'} covered ${count} of 8 key rides, with at least two nights for each stop.`))
+ }
+ // The same artwork is used on paper, on screen and in the downloaded file.
+ const esc=v=>String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const green='#133d3b',gold='#b47e35',red='#a63a28',ink='#213f3b',paper='#fff5d9';
+ const serif='Georgia,Songti SC,STZhongsong,SimSun,serif',sans='Arial,Microsoft YaHei,PingFang SC,sans-serif';
+ function lettering(d,en,narrow){
+  const w=narrow?344:760,c=w/2,pt=narrow?17:20,lead=narrow?26:31;
+  const area=narrow?286:640;
+  const measure=document.createElement('canvas').getContext('2d');
+  measure.font=pt+'px '+sans;
+  const units=d.reason.match(en?/\S+\s*/g:/(?:第 *)?[0-9]+ *(?:晚|轮|趟|次|个|件|人|封|秒)?[，。、！？；：]?|.[，。、！？；：]?[ ]*/gu);
+  const wrap=width=>{
+   const rows=[];
+   for(const unit of units){
+    const prev=rows.at(-1);
+    if(!prev||measure.measureText((prev+unit).trim()).width>width)rows.push(unit.trimStart());
+    else rows[rows.length-1]+=unit
+   }
+   return rows
+  };
+  let blocks=wrap(area);
+  if(blocks.length>1){
+   // Balance short last lines, preferring clean sentence breaks.
+   const ideal=measure.measureText(d.reason).width/blocks.length;
+   for(let width=ideal;width<area;width+=4){
+    const attempt=wrap(width);
+    if(attempt.length===blocks.length){blocks=attempt;break}
+   }
+   if(!en&&blocks.length===2){
+    const split=d.reason.indexOf('。')+1;
+    const pair=[d.reason.slice(0,split),d.reason.slice(split)];
+    if(pair.every(v=>v&&measure.measureText(v).width<=area&&measure.measureText(v).width>=ideal*.54))blocks=pair
+   }
+  }
+  const bh=narrow?188:207,foot=bh+(blocks.length-1)*lead+(narrow?27:32),h=foot+(narrow?88:91);
+  const x=(z,e)=>en?e:z;
+  const type=(v,pos,y,size,weight=500,color=ink,anchor='middle',family=sans,attrs='')=>`<text x="${pos}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${color}" font-family="${family}" text-anchor="${anchor}" ${attrs}>${esc(v)}</text>`;
+  const points=(a,b)=>Array.from({length:10},(_,i)=>[a+Math.sin(i*Math.PI/5)*(i%2?3.2:7.5),b-Math.cos(i*Math.PI/5)*(i%2?3.2:7.5)].join(',')).join(' ');
+  const flower=(a,b,col)=>`<polygon points="${points(a,b)}" fill="${col}"/>`;
+  const line=(l,r,y,stroke=gold)=>`<path d="M${l} ${y}H${r}" stroke="${stroke}" stroke-width="1.2"/>`;
+  const left=narrow?27:42,offset=narrow?88:133;
+  const titleSize=narrow?(en?28:34):(en?45:49);
+  measure.font='bold '+titleSize+'px '+serif;
+  const titleMax=w-(narrow?64:130);
+  const titlePt=Math.min(titleSize,titleSize*titleMax/(measure.measureText(d.name).width+d.name.length*(en?0:2)));
+  const mode=x('潮汐镇夜班车','TIDEHAVEN');
+  const sealR=narrow?30:39;
+  const sealX=w-(narrow?59:95),sealY=foot+(narrow?35:32);
+  const badge=x(d.practice?'纪 念 奖 状':'值 班 奖 状',d.practice?'MEMENTO':'SHIFT AWARD');
+  const hd=narrow?104:114;
+  const starGap=narrow?75:104;
+  const corners=[0,1,2,3].map(i=>`<g transform="translate(${i%2?w:0} ${i>1?h:0}) scale(${i%2?-1:1} ${i>1?-1:1})"><path d="M10 44V10H44M15 31Q31 31 31 15M17 17L25 17L17 25Z" fill="none" stroke="${gold}" stroke-width="2.3"/></g>`).join('');
+  const wreath=[1,-1].map(k=>`<g transform="scale(${k} 1)" fill="${gold}" stroke="${gold}">
+  <path d="M11 24Q53 25 62 -17" stroke-width="1.7" fill="none"/>
+  ${[[28,22,25],[40,17,10],[51,8,-9],[58,-3,-22],[62,-15,-41]].map(([px,py,r])=>`<g transform="translate(${px} ${py}) rotate(${r})"><path d="M0 0Q-12 -1 -13 -10Q-4 -9 0 0M2 0Q11 0 16 7Q6 8 2 0Z"/></g>`).join('')}</g>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" class="${narrow?'narrow10':'wide10'}" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true">
+   <rect width="${w}" height="${h}" fill="${paper}"/>
+   <rect x="2" y="2" width="${w-4}" height="${h-4}" stroke="${green}" fill="none" stroke-width="4"/>
+   <rect x="10" y="10" width="${w-20}" height="${h-20}" stroke="${gold}" fill="none" stroke-width="1.3"/>
+   <rect x="15" y="15" width="${w-30}" height="${h-30}" stroke="${gold}" fill="none" stroke-width=".65"/>${corners}
+   ${type(mode,left,narrow?52:55,narrow?12:15,700,green,'start')}
+   ${narrow&&en?d.tag.split('  /  ').map((part,i)=>type(part,w-left,46+15*i,12,700,green,'end')).join(''):type(d.tag,w-left,narrow?52:55,narrow?12:15,700,green,'end')}
+   <g transform="translate(${c} ${narrow?52:54}) scale(${narrow?.57:.92})">
+    <circle cy="-5" r="30" fill="#f3c16b"/>
+    ${wreath}
+    <path d="M-32 14V-9Q-32 -16 -25 -16H17Q24 -16 26 -9L30 2L34 5V14Z" fill="${green}"/>
+    <path d="M-27 -11H-16V0H-27ZM-12 -11H-1V0H-12ZM3 -11H12V0H3ZM16 -11H21L25 0H16Z" fill="${paper}"/>
+    <path d="M-29 6H31" stroke="#ef9255" stroke-width="3"/>
+    <g fill="${green}" stroke="${paper}" stroke-width="2"><circle cx="-19" cy="14" r="6"/><circle cx="20" cy="14" r="6"/></g>
+    <path d="M-12 28Q-6 23 0 28T12 28" stroke="${green}" stroke-width="2.5" fill="none"/>
+   </g>
+   ${line(left+7,c-offset,hd-6)}${line(c+offset,w-left-7,hd-6)}
+   ${flower(c-starGap,hd-6,gold)}${flower(c+starGap,hd-6,gold)}
+   ${type(badge,c,hd,narrow?14:18,700,red,'middle',sans,`letter-spacing="${narrow?1:2}"`)}
+   ${type(d.name,c,narrow?151:167,titlePt,700,green,'middle',serif,en?'':'letter-spacing="2"')}
+   ${blocks.map((v,i)=>type(v.trim(),c,bh+i*lead,pt,400)).join('')}
+   ${line(left,sealX-sealR-11,foot)}
+   ${type(x('《谁的末班车》','Who Gets the Last Bus?'),left-(en?0:8),foot+25,narrow?15:17,700,green,'start',serif)}
+   ${type(x(`东堤 ${d.e} 晚　·　西湾 ${d.w} 晚`,`East Pier  ×  ${d.e}     /     West Bay  ×  ${d.w}`),left,foot+49,narrow?13:15,500,green,'start')}
+   <g transform="translate(${sealX} ${sealY}) rotate(-13) scale(${sealR/40})">
+    <g class="stamp10" opacity=".93">
+     <circle r="39" stroke="${red}" stroke-width="3.3" fill="none"/><circle r="33.5" stroke="${red}" stroke-width="1.5" fill="none"/>
+     ${flower(0,-19,red)}${type(x('潮汐镇','PIER'),0,7,en?19:17,800,red,'middle',serif)}
+     <path d="M-19 16q5 -4 10 0t10 0t10 0t10 0M-15 21q4 -3 8 0t8 0t8 0t8 0" stroke="${red}" stroke-width="2.1" fill="none"/>
+    </g>
+   </g>
+  </svg>`
+ }
+ function show(d,en){
+  const label=en?'Save certificate · PNG':'保存奖状 PNG';
+  return `<section class="honor10" data-prize="${d.key}" aria-label="${en?'Certificate':'本局奖状'}"><div class="word10"><h2>${esc(d.name)}</h2><p>${esc(d.reason)}</p></div><div class="print10">${lettering(d,en,false)}${lettering(d,en,true)}</div><div class="saveLine10"><button type="button" class="outline" onclick="saveHonor10()"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 1v10M5 7l4 4 4-4M2 11v5h14v-5"/></svg>${label}</button><span aria-live="polite"></span></div></section>`
+ }
+ function save(){
+  const card=document.querySelector('#stage .honor10');
+  if(!card)return;
+  const svg=card.querySelector('.wide10'),msg=card.querySelector('.saveLine10 span');
+  const en=document.documentElement.lang==='en',img=new Image();
+  const fail=()=>msg.textContent=en?'Could not save. Try a screenshot.':'保存失败，可以截屏留念。';
+  img.onerror=fail;
+  img.onload=()=>{
+   try{
+    const canvas=document.createElement('canvas');canvas.width=img.naturalWidth*3;canvas.height=img.naturalHeight*3;
+    canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
+    canvas.toBlob(blob=>{
+     if(!blob){fail();return}
+     const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+     a.download=(en?'Tidehaven-':'谁的末班车-')+card.querySelector('.word10 h2').textContent+'.png';
+     document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+     msg.textContent=en?'PNG ready':'奖状已生成'
+    },'image/png')
+   }catch{fail()}
+  };
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(svg))
+ }
+ return {story,sprint,show,save}
+})();
+window.saveHonor10=quayHonors10.save;
+
+
 function initZH(restored){
 'use strict';const EN=false;
 
@@ -1142,7 +1380,7 @@ function render(){
  update();
 }
 function cover(){
-return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">潮汐镇　/　夜班纪事　09</div><h1>谁的末班车</h1><p>八个人，七张问卷，一辆车。<br>多数人有车坐了，谁还能要求重投？</p></div></div><div class="lobby"><div><p>今晚十点半，码头只剩一辆小巴。<br>去东堤，还是去西湾？你写下的每一句话，都会换一个人来读。</p><div class="hint">单人 · 约 8–12 分钟　／　角色扮演 · 两次掷骰 · 多种结局</div></div><button class="action red" onclick="go(1)">翻开值班簿　→</button></div>`
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">潮汐镇　/　夜班纪事　10</div><h1>谁的末班车</h1><p>八个人，七张问卷，一辆车。<br>多数人有车坐了，谁还能要求重投？</p></div></div><div class="lobby"><div><p>今晚十点半，码头只剩一辆小巴。<br>去东堤，还是去西湾？你写下的每一句话，都会换一个人来读。</p><div class="hint">单人 · 约 8–12 分钟　／　角色扮演 · 两次掷骰 · 多种结局</div></div><button class="action red" onclick="go(1)">翻开值班簿　→</button></div>`
 }
 const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
 const target=i=>i===0?8:9;
@@ -1679,7 +1917,7 @@ function rushBoard8(){
   const tradeInfo=trade?t(who[trade.id]+'改到了'+dateName7(trade.alt)+'。',who[trade.id]+' moved to '+dateName7(trade.alt)+'. '):'';
   const record=q.best?t('　上次最好 '+q.best+' 人',' · Previous best '+q.best):'';
   const reminder=missed.length?t('没赶上最要紧那晚的有'+missed.join('、')+'。','Missed their key night: '+missed.join(', ')+'.'):'';
-  return badge+`<section class="result8 ${won?'success8':''}"><div><strong>${got.length}<small> / 8</small></strong><span>${t('赶上关键晚','Key rides')}</span></div><div><h2>${verdict}</h2><p>${tradeInfo}${reminder}${record}</p></div></section>`+rushSlots8(q,dates,false)+`<div class="end8"><button class="outline" onclick="rush8(true)">${t('同一班，再试一次','Retry this deal')}</button><button class="outline" onclick="rush8()">${t('换一批日期','New deal')}</button>${next}</div><details class="readSprint8"><summary>${t('文献地图 · 下一轮还会落下同一个人吗？','Reading map · Who misses out next time?')}</summary><p>${t('东堤 '+e+' 晚，西湾 '+w+' 晚。如果下周还照这张表开，两边累计能坐到几次？下面这篇研究讨论了多轮分配里的公平。','East got '+e+' nights and West '+w+'. What if the same schedule repeats? This paper explores fairness over multiple rounds.')}</p><a class="rdSource" href="https://doi.org/10.24963/ijcai.2021/42" target="_blank" rel="noopener noreferrer">Lackner, Maly &amp; Rey · Fairness in Long-Term Participatory Budgeting ↗</a></details><p class="hint">${t('这次只试排。进入剧情后，乘客能修改自己的日期，正式班表还要过表决。','This is a draft. In the story you can change your rider’s date. Your schedule still faces a vote.')}</p>`
+  return badge+quayHonors10.show(quayHonors10.sprint(q,{got,e,w,filled,won},trade,terms7(0).base,who,t),EN)+`<section class="result8 ${won?'success8':''}"><div><strong>${got.length}<small> / 8</small></strong><span>${t('赶上关键晚','Key rides')}</span></div><div><h2>${verdict}</h2><p>${tradeInfo}${reminder}${record}</p></div></section>`+rushSlots8(q,dates,false)+`<div class="end8"><button class="outline" onclick="rush8(true)">${t('同一班，再试一次','Retry this deal')}</button><button class="outline" onclick="rush8()">${t('换一批日期','New deal')}</button>${next}</div><details class="readSprint8"><summary>${t('文献地图 · 下一轮还会落下同一个人吗？','Reading map · Who misses out next time?')}</summary><p>${t('东堤 '+e+' 晚，西湾 '+w+' 晚。如果下周还照这张表开，两边累计能坐到几次？下面这篇研究讨论了多轮分配里的公平。','East got '+e+' nights and West '+w+'. What if the same schedule repeats? This paper explores fairness over multiple rounds.')}</p><a class="rdSource" href="https://doi.org/10.24963/ijcai.2021/42" target="_blank" rel="noopener noreferrer">Lackner, Maly &amp; Rey · Fairness in Long-Term Participatory Budgeting ↗</a></details><p class="hint">${t('这次只试排。进入剧情后，乘客能修改自己的日期，正式班表还要过表决。','This is a draft. In the story you can change your rider’s date. Your schedule still faces a vote.')}</p>`
  }
  const intro=`<div class="ask8"><strong>${t('接到 7 人，两边各跑至少 2 晚','Cover 7 riders. Give each side at least 2 nights.')}</strong><span>${t('每晚点一条线，名字亮起就能接到。','Pick one route per night. Lit names get a ride.')}</span></div>`;
  const phone=`<button type="button" class="line8 ${open?'ring8':''}" onclick="actRush8('phone')" ${open?'':'disabled'}><b>${open?t('☎ 接电话','☎ Answer'):q.call===0?t('☎ 待接通','☎ On hold'):t('✓ 已核实','✓ Confirmed')}</b><span>${open?t(who[q.pair[0]]+'打来了！点这里补齐两个人的日期。',who[q.pair[0]]+' is calling! Get both dates.'):q.call===0?t('两张便签淋湿了，先排两晚，等回电。','Two slips got wet. Assign two nights to get a call.'):q.pair.map(i=>who[i]+' · '+dateName7(dates[i])).join('　')}</span></button>`;
@@ -1710,7 +1948,7 @@ function drawRush8(focus){
 function finish8(){
  quayCount9.stop();
  const q=s.r8;q.call=2;q.ended=true;q.dates=terms7(0).wants;stopClock8();quaySound.sound('stamp');drawRush8();
- $('run8').scrollIntoView({block:'nearest',behavior:'instant'})
+ $('run8').scrollIntoView({block:'start',behavior:'instant'})
 }
 function actRush8(k,i,v){
  const q=s.r8;if(page!==.75||drawer.open||!q||q.ended||busy)return;
@@ -1777,7 +2015,7 @@ function report(){
  scoreRow(d)+box(entry(t('本轮决定','Decision'),T(d.change))+entry(t('单独联系','Reached'),t(`${d.heard} 人收到单独回复，${8-d.responses} 人没参加回访。`,`Personal replies reached ${d.heard}. Missing from the poll: ${8-d.responses}.`)+callReceipt7(d))+entry(t('申诉','Appeal'),status(d)))+
  (a.n===1?firstDetails():'')+
  `${dockChat(d,a)}<h3>${t('从你接班算起','Since your first shift')}</h3>`+slip(t(`东 ${a.e} 晚　西 ${a.w} 晚`,`East ${a.e} · West ${a.w}`),t(`${a.loss} 晚没发车　·　共 ${a.n} 轮`,`Off ${a.loss} nights · ${a.n} rounds`))+tally()+
- `<div class="next">${!s.limit?`<button class="outline" onclick="go(16)">${t('现在结算','Finish now')}</button>`:`<span class="hint">${t(`已完成 ${a.n} / ${s.limit} 轮`,`${a.n} / ${s.limit} rounds`)}</span>`}<button class="action" onclick="go(${cap?16:14})">${cap?t('听听镇民怎么说','Hear from the town'):t('下一轮','Next round')}　→</button></div>`)
+ `<div class="next">${!s.limit?`<button class="outline" onclick="go(16)">${t('结算并领取奖状','Finish & get award')}</button>`:`<span class="hint">${t(`已完成 ${a.n} / ${s.limit} 轮`,`${a.n} / ${s.limit} rounds`)}</span>`}<button class="action" onclick="go(${cap?16:14})">${cap?t('领取奖状，听镇民评语','Get your award & read the verdict'):t('下一轮','Next round')}　→</button></div>`)
 }
 function nickname(a){
  if(a.e-a.w>=a.n*2)return [t('东堤编外亲戚','East Pier’s Cousin'),t('“我们这边天天见你，西湾以为你搬家了。”','“We see you so often the west thinks you moved in.”')];
@@ -1798,7 +2036,7 @@ function learn(a){
 }
 function final(){
  const a=total(),[name,line]=nickname(a);
- return `<section class="page"><div class="award"><div class="over">${t('潮汐镇　／　匿名评语','TIDEHAVEN / A NOTE FROM THE RIDERS')}　·　${a.n} ${t('轮',a.n===1?'round':'rounds')}</div><h2>${name}</h2><div class="story">${line}</div></div>${scoreRow(a)}<div class="row"><button class="outline" onclick="saveCard()">${t('保存评语卡 PNG','Save card · PNG')}</button><button class="mini" onclick="window.print()">${t('打印本页','Print this page')}</button></div>`+
+ return `<section class="page">${quayHonors10.show(quayHonors10.story(s,a,who,t),EN)}<div class="award note10"><span class="over">${t('镇民给你的绰号','From the riders')}</span><b>${name}</b><q>${line}</q></div>${scoreRow(a)}<div class="row"><button class="outline" onclick="saveCard()">${t('保存评语卡 PNG','Save card · PNG')}</button><button class="mini" onclick="window.print()">${t('打印本页','Print this page')}</button></div>`+
  `${endingMirror()}${dockChat(s.history.at(-1),a)}<h3>${t('你的车开走以后','After the bus pulled away')}</h3>`+
  entry(t('回访','Polls'),t(`${pct(a.happy,a.responses)} 的回信说车够坐。没收到的回信有 ${8*a.n-a.responses} 份。`,`Share of replies reporting enough rides: ${pct(a.happy,a.responses)}. Missing replies: ${8*a.n-a.responses}.`))+
  entry(t('谁被听到','Who was heard'),t(`累计 ${a.heard} / ${a.n*8} 人次收到单独回复。`,`Personal replies reached riders ${a.heard} out of ${a.n*8} possible times.`))+
@@ -5818,7 +6056,7 @@ function afterRender4(){
  const stageHome=stage.querySelector('.hero');
  if(stageHome){
   stageHome.querySelector('.front p').innerHTML=t('上周，车连着六晚开去了东堤。<br>今晚，西湾有人拿着收件联来了。','Six nights in a row for East Pier.<br>Now West Bay has a receipt.');
-  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　09','TIDEHAVEN  /  NIGHT SHIFT 09');
+  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　10','TIDEHAVEN  /  NIGHT SHIFT 10');
   const hint=stage.querySelector('.start>.hint');
   if(hint)hint.textContent=t('六晚的车，听票数、让两边派人谈，还是先问谁最急？你定好办法，再替一位乘客填表。','Six nights to share. Count votes, let two riders negotiate or ask who needs the bus most. Choose a plan, then fill out one rider’s form.');
   const modes=stage.querySelectorAll('.modes small');
@@ -6019,7 +6257,7 @@ function render(){
  update();
 }
 function cover(){
-return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">TIDEHAVEN  /  NIGHT SHIFT 09</div><h1>Who Gets the Last Bus?</h1><p>Eight riders. Seven surveys. One bus.<br>Who gets to challenge the vote?</p></div></div><div class="lobby"><div><p>It’s 10:30 p.m. One minibus is left at the docks.<br>East Pier or West Bay? Someone else will read every word you write.</p><div class="hint">Solo · Short (3 rounds) · Long (8 rounds) · Endless</div></div><button class="action red" onclick="go(1)">Open the logbook →</button></div>`
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">TIDEHAVEN  /  NIGHT SHIFT 10</div><h1>Who Gets the Last Bus?</h1><p>Eight riders. Seven surveys. One bus.<br>Who gets to challenge the vote?</p></div></div><div class="lobby"><div><p>It’s 10:30 p.m. One minibus is left at the docks.<br>East Pier or West Bay? Someone else will read every word you write.</p><div class="hint">Solo · Short (3 rounds) · Long (8 rounds) · Endless</div></div><button class="action red" onclick="go(1)">Open the logbook →</button></div>`
 }
 const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
 const target=i=>i===0?8:9;
@@ -6556,7 +6794,7 @@ function rushBoard8(){
   const tradeInfo=trade?t(who[trade.id]+'改到了'+dateName7(trade.alt)+'。',who[trade.id]+' moved to '+dateName7(trade.alt)+'. '):'';
   const record=q.best?t('　上次最好 '+q.best+' 人',' · Previous best '+q.best):'';
   const reminder=missed.length?t('没赶上最要紧那晚的有'+missed.join('、')+'。','Missed their key night: '+missed.join(', ')+'.'):'';
-  return badge+`<section class="result8 ${won?'success8':''}"><div><strong>${got.length}<small> / 8</small></strong><span>${t('赶上关键晚','Key rides')}</span></div><div><h2>${verdict}</h2><p>${tradeInfo}${reminder}${record}</p></div></section>`+rushSlots8(q,dates,false)+`<div class="end8"><button class="outline" onclick="rush8(true)">${t('同一班，再试一次','Retry this deal')}</button><button class="outline" onclick="rush8()">${t('换一批日期','New deal')}</button>${next}</div><details class="readSprint8"><summary>${t('文献地图 · 下一轮还会落下同一个人吗？','Reading map · Who misses out next time?')}</summary><p>${t('东堤 '+e+' 晚，西湾 '+w+' 晚。如果下周还照这张表开，两边累计能坐到几次？下面这篇研究讨论了多轮分配里的公平。','East got '+e+' nights and West '+w+'. What if the same schedule repeats? This paper explores fairness over multiple rounds.')}</p><a class="rdSource" href="https://doi.org/10.24963/ijcai.2021/42" target="_blank" rel="noopener noreferrer">Lackner, Maly &amp; Rey · Fairness in Long-Term Participatory Budgeting ↗</a></details><p class="hint">${t('这次只试排。进入剧情后，乘客能修改自己的日期，正式班表还要过表决。','This is a draft. In the story you can change your rider’s date. Your schedule still faces a vote.')}</p>`
+  return badge+quayHonors10.show(quayHonors10.sprint(q,{got,e,w,filled,won},trade,terms7(0).base,who,t),EN)+`<section class="result8 ${won?'success8':''}"><div><strong>${got.length}<small> / 8</small></strong><span>${t('赶上关键晚','Key rides')}</span></div><div><h2>${verdict}</h2><p>${tradeInfo}${reminder}${record}</p></div></section>`+rushSlots8(q,dates,false)+`<div class="end8"><button class="outline" onclick="rush8(true)">${t('同一班，再试一次','Retry this deal')}</button><button class="outline" onclick="rush8()">${t('换一批日期','New deal')}</button>${next}</div><details class="readSprint8"><summary>${t('文献地图 · 下一轮还会落下同一个人吗？','Reading map · Who misses out next time?')}</summary><p>${t('东堤 '+e+' 晚，西湾 '+w+' 晚。如果下周还照这张表开，两边累计能坐到几次？下面这篇研究讨论了多轮分配里的公平。','East got '+e+' nights and West '+w+'. What if the same schedule repeats? This paper explores fairness over multiple rounds.')}</p><a class="rdSource" href="https://doi.org/10.24963/ijcai.2021/42" target="_blank" rel="noopener noreferrer">Lackner, Maly &amp; Rey · Fairness in Long-Term Participatory Budgeting ↗</a></details><p class="hint">${t('这次只试排。进入剧情后，乘客能修改自己的日期，正式班表还要过表决。','This is a draft. In the story you can change your rider’s date. Your schedule still faces a vote.')}</p>`
  }
  const intro=`<div class="ask8"><strong>${t('接到 7 人，两边各跑至少 2 晚','Cover 7 riders. Give each side at least 2 nights.')}</strong><span>${t('每晚点一条线，名字亮起就能接到。','Pick one route per night. Lit names get a ride.')}</span></div>`;
  const phone=`<button type="button" class="line8 ${open?'ring8':''}" onclick="actRush8('phone')" ${open?'':'disabled'}><b>${open?t('☎ 接电话','☎ Answer'):q.call===0?t('☎ 待接通','☎ On hold'):t('✓ 已核实','✓ Confirmed')}</b><span>${open?t(who[q.pair[0]]+'打来了！点这里补齐两个人的日期。',who[q.pair[0]]+' is calling! Get both dates.'):q.call===0?t('两张便签淋湿了，先排两晚，等回电。','Two slips got wet. Assign two nights to get a call.'):q.pair.map(i=>who[i]+' · '+dateName7(dates[i])).join('　')}</span></button>`;
@@ -6587,7 +6825,7 @@ function drawRush8(focus){
 function finish8(){
  quayCount9.stop();
  const q=s.r8;q.call=2;q.ended=true;q.dates=terms7(0).wants;stopClock8();quaySound.sound('stamp');drawRush8();
- $('run8').scrollIntoView({block:'nearest',behavior:'instant'})
+ $('run8').scrollIntoView({block:'start',behavior:'instant'})
 }
 function actRush8(k,i,v){
  const q=s.r8;if(page!==.75||drawer.open||!q||q.ended||busy)return;
@@ -6654,7 +6892,7 @@ function report(){
  scoreRow(d)+box(entry(t('本轮决定','Decision'),T(d.change))+entry(t('单独联系','Reached'),t(`${d.heard} 人收到单独回复，${8-d.responses} 人没参加回访。`,`Personal replies reached ${d.heard}. Missing from the poll: ${8-d.responses}.`)+callReceipt7(d))+entry(t('申诉','Appeal'),status(d)))+
  (a.n===1?firstDetails():'')+
  `${dockChat(d,a)}<h3>${t('从你接班算起','Since your first shift')}</h3>`+slip(t(`东 ${a.e} 晚　西 ${a.w} 晚`,`East ${a.e} · West ${a.w}`),t(`${a.loss} 晚没发车　·　共 ${a.n} 轮`,`Off ${a.loss} nights · ${a.n} rounds`))+tally()+
- `<div class="next">${!s.limit?`<button class="outline" onclick="go(16)">${t('现在结算','Finish now')}</button>`:`<span class="hint">${t(`已完成 ${a.n} / ${s.limit} 轮`,`${a.n} / ${s.limit} rounds`)}</span>`}<button class="action" onclick="go(${cap?16:14})">${cap?t('听听镇民怎么说','Hear from the town'):t('下一轮','Next round')}　→</button></div>`)
+ `<div class="next">${!s.limit?`<button class="outline" onclick="go(16)">${t('结算并领取奖状','Finish & get award')}</button>`:`<span class="hint">${t(`已完成 ${a.n} / ${s.limit} 轮`,`${a.n} / ${s.limit} rounds`)}</span>`}<button class="action" onclick="go(${cap?16:14})">${cap?t('领取奖状，听镇民评语','Get your award & read the verdict'):t('下一轮','Next round')}　→</button></div>`)
 }
 function nickname(a){
  if(a.e-a.w>=a.n*2)return [t('东堤编外亲戚','East Pier’s Cousin'),t('“我们这边天天见你，西湾以为你搬家了。”','“We see you so often the west thinks you moved in.”')];
@@ -6675,7 +6913,7 @@ function learn(a){
 }
 function final(){
  const a=total(),[name,line]=nickname(a);
- return `<section class="page"><div class="award"><div class="over">${t('潮汐镇　／　匿名评语','TIDEHAVEN / A NOTE FROM THE RIDERS')}　·　${a.n} ${t('轮',a.n===1?'round':'rounds')}</div><h2>${name}</h2><div class="story">${line}</div></div>${scoreRow(a)}<div class="row"><button class="outline" onclick="saveCard()">${t('保存评语卡 PNG','Save card · PNG')}</button><button class="mini" onclick="window.print()">${t('打印本页','Print this page')}</button></div>`+
+ return `<section class="page">${quayHonors10.show(quayHonors10.story(s,a,who,t),EN)}<div class="award note10"><span class="over">${t('镇民给你的绰号','From the riders')}</span><b>${name}</b><q>${line}</q></div>${scoreRow(a)}<div class="row"><button class="outline" onclick="saveCard()">${t('保存评语卡 PNG','Save card · PNG')}</button><button class="mini" onclick="window.print()">${t('打印本页','Print this page')}</button></div>`+
  `${endingMirror()}${dockChat(s.history.at(-1),a)}<h3>${t('你的车开走以后','After the bus pulled away')}</h3>`+
  entry(t('回访','Polls'),t(`${pct(a.happy,a.responses)} 的回信说车够坐。没收到的回信有 ${8*a.n-a.responses} 份。`,`Share of replies reporting enough rides: ${pct(a.happy,a.responses)}. Missing replies: ${8*a.n-a.responses}.`))+
  entry(t('谁被听到','Who was heard'),t(`累计 ${a.heard} / ${a.n*8} 人次收到单独回复。`,`Personal replies reached riders ${a.heard} out of ${a.n*8} possible times.`))+
@@ -10695,7 +10933,7 @@ function afterRender4(){
  const stageHome=stage.querySelector('.hero');
  if(stageHome){
   stageHome.querySelector('.front p').innerHTML=t('上周，车连着六晚开去了东堤。<br>今晚，西湾有人拿着收件联来了。','Six nights in a row for East Pier.<br>Now West Bay has a receipt.');
-  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　09','TIDEHAVEN  /  NIGHT SHIFT 09');
+  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　10','TIDEHAVEN  /  NIGHT SHIFT 10');
   const hint=stage.querySelector('.start>.hint');
   if(hint)hint.textContent=t('六晚的车，听票数、让两边派人谈，还是先问谁最急？你定好办法，再替一位乘客填表。','Six nights to share. Count votes, let two riders negotiate or ask who needs the bus most. Choose a plan, then fill out one rider’s form.');
   const modes=stage.querySelectorAll('.modes small');
