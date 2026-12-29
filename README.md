@@ -2,7 +2,7 @@
 
 [直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
 
-**夜班纪事 11**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
+**夜班纪事 12**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
 
@@ -14,7 +14,9 @@
 
 ## 从唱片封套开始
 
-点 A1「六晚挑战」直接试排。想从头看故事，选 B1 短局、B2 长局或 B3 无限。对话和班表里，橙色代表东堤，蓝色代表西湾。每晚的格子也写着地名。
+点 A1「六晚挑战」直接试排。想从头看故事，选 B1 短局、B2 长局或 B3 无限。每晚的格子都写着地名。
+
+**新旧版内页**　进入游戏后，点顶部的「切到旧版」就能用回墨绿米白界面。点「切到新版」切回蓝晒。切换时不用重新填表或排班，首页一直保留黑胶封套。浏览器允许本地存储时会记住上次选的界面。刷新页面仍会重新开始游戏。
 
 点黑胶打开唱片机。封套下方可以切歌、播放或静音。手动切歌会固定曲目，想让音乐随场景变化，打开「声音」里的「跟随剧情」。设备开启减少动态效果时，唱片保持静止。
 
@@ -74,9 +76,11 @@
 
 After round one, only the explicit submit button shares the playtest answers, comment, mode, language and a random run ID with the creator. Please leave personal information out. Resubmitting a run updates its previous reply. Role-play forms and story choices stay on your device. An HTML file opened directly offline sends nothing.
 
-**Night Shift 11.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+**Night Shift 12.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
 
-**On the sleeve.** A1 opens the six-night puzzle. B1, B2 and B3 start a short, long or endless story. Look for orange for East Pier and blue for West Bay. Each night also names its route.
+**On the sleeve.** A1 opens the six-night puzzle. B1, B2 and B3 start a short, long or endless story. Each night names its route.
+
+**Changing the look.** Select **Use classic** in the top bar to bring back the green and cream design. Select **Use new UI** to return to cyanotype blue. Your answers and schedule stay in place when you switch. The home screen keeps its record sleeve. Your browser remembers the design if local storage is available. Reloading the page still resets the game.
 
 Tap the record to open the jukebox. The controls below the sleeve play, mute or change tracks. Changing tracks pins your selection. Choose **Audio → Auto** to follow the story again. The disc stays still with reduced motion enabled.
 

@@ -703,6 +703,8 @@ body:has(#intro4) #stage{width:min(100%,1240px);margin:auto;border-radius:0;back
 @keyframes sealDrop10{0%,35%{opacity:0;transform:scale(1.6) rotate(-12deg)}75%{opacity:1;transform:scale(.96)}100%{opacity:.93;transform:scale(1)}}
 @media print{.honor10 .saveLine10{display:none}.honor10 .stamp10{animation:none}.honor10 .print10{box-shadow:none}}
 
+</style>
+<style id="design11">
 /* Tidehaven • 11. The jacket uses record stock, the paperwork uses a cyanotype register. */
 :root{--plate:#083e78;--ink:#082b55;--paper:#f3f1de;--wash:#a5d2e1;--veil:#d6e9e8;--spot:#ff5026;--carbon:#161510;--red:#aa3418;--mut:#385572;--gold:#ffda94;--line:#a0b2bc;--sans:Arial,"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;--data:"Courier New",Consolas,monospace;--serif:Georgia,"Songti SC","STZhongsong","SimSun",serif}
 body{background:#e4e9df;color:var(--ink);font-family:var(--sans);min-height:100vh}
@@ -1009,11 +1011,57 @@ header nav .mini{display:inline-flex;align-items:center;justify-content:center;m
 @media(max-width:355px){:lang(en) .lobby11 header .logo span{display:none}.lobby11 footer{font-size:11px}}
 @media(prefers-reduced-motion:no-preference){.lobby11 .jacket11{animation:reveal11 .54s ease-out both}@keyframes reveal11{from{transform:translateY(5px)}to{transform:translateY(0)}}}
 
+</style>
+<style>
+/* Shared toolbar control. The original 10 layout remains the base layer. */
+#theme12[hidden]{display:none}
+#theme12:not([hidden]){
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;
+ flex:none;padding:0 11px;min-height:36px;white-space:nowrap;
+ font-size:13px;font-weight:600;line-height:1.3;
+ color:var(--ink);background:var(--paper);border:1px solid currentColor
+}
+#theme12 svg{width:17px;height:17px;flex:none}
+#theme12:not([hidden]):hover{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+#theme12:focus-visible{outline:3px solid #d75426;outline-offset:3px}
+html[data-theme12=classic] #theme12{border-radius:4px}
+body:not(.lobby11,.cinematic11) header{align-items:center;justify-content:flex-start;column-gap:14px}
+body:not(.lobby11,.cinematic11) header #kit{margin-left:auto}
+body:not(.lobby11,.cinematic11) header .logo{flex:none}
+body:not(.lobby11,.cinematic11) header nav{flex:none}
+@media(min-width:860px){
+ body:not(.lobby11,.cinematic11) header .logo span:not(.seal){display:none}
+ body:not(.lobby11,.cinematic11) header nav{gap:10px}
+}
+@media(min-width:860px) and (max-width:1039px){
+ body:not(.lobby11,.cinematic11) header{column-gap:9px}
+ body:not(.lobby11,.cinematic11) header .logo strong{display:none}
+ body:not(.lobby11,.cinematic11) #kit .belt :is(button,#fastRead8){font-size:13px;padding-inline:6px;gap:4px}
+ body:not(.lobby11,.cinematic11) header nav{gap:7px}
+}
+@media(max-width:859px){
+ body:not(.lobby11,.cinematic11) header{column-gap:10px}
+ body:not(.lobby11,.cinematic11) header nav{margin-left:auto}
+ #theme12:not([hidden]){padding:0 8px;min-height:34px;font-size:13px;gap:5px}
+}
+@media(max-width:515px){
+ body:not(.lobby11,.cinematic11) header{column-gap:8px}
+ body:not(.lobby11,.cinematic11) header .logo strong{display:none}
+}
+@media(max-width:390px){
+ body:not(.lobby11,.cinematic11) header .logo{display:none}
+ body:not(.lobby11,.cinematic11) header nav{gap:8px}
+ #theme12:not([hidden]){padding:0 7px;font-size:12px}
+}
+/* Keep the later-round button fix with either visual design. */
+html[data-theme12=classic] #stage .quick7 button.pick{flex:1 1 118px;min-height:44px;line-height:1.5;padding:7px 6px}
+html[data-theme12=classic] #stage .quick7 button.pick>span{white-space:normal;text-wrap:balance}
+@media print{#theme12:not([hidden]){display:none}}
 
 </style>
 </head>
 <body>
-<header><div class="logo"><span class="seal">潮</span><strong>潮汐镇 · 夜班车</strong></div><aside id="kit"></aside><nav id="nav"></nav></header>
+<header><div class="logo"><span class="seal">潮</span><strong>潮汐镇 · 夜班车</strong></div><button hidden id="theme12" type="button"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6h15l-4-4M18 14H3l4 4"/></svg><span></span></button><aside id="kit"></aside><nav id="nav"></nav></header>
 <main id="stage" class="sheet" aria-live="polite"></main>
 <footer><span>潮汐镇交通处　／　冬季临时班次</span><span>单人文字游戏　·　仅在本页运行</span></footer>
 <dialog id="drawer" aria-labelledby="drawerTitle"></dialog>
@@ -1479,9 +1527,10 @@ const quayHonors10=(()=>{
  }
  // The same artwork is used on paper, on screen and in the downloaded file.
  const esc=v=>String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
- const green='#083e78',gold='#ac7836',red='#b43c22',ink='#082b55',paper='#fcf4dc';
+
  const serif='Georgia,Songti SC,STZhongsong,SimSun,serif',sans='Arial,Microsoft YaHei,PingFang SC,sans-serif';
  function lettering(d,en,narrow){
+  const {green,gold,red,ink,paper}=quayTheme12.palette();
   const w=narrow?344:760,c=w/2,pt=narrow?17:20,lead=narrow?26:31;
   const area=narrow?286:640;
   const measure=document.createElement('canvas').getContext('2d');
@@ -1596,6 +1645,64 @@ window.saveHonor10=quayHonors10.save;
 
 
 // Night Shift 11. The sleeve shares the existing mixer and the live, draggable scene.
+// Both views share the same running scene and inputs. Only the preference is persisted.
+const quayTheme12=(()=>{
+ const root=document.documentElement;
+ const button=document.getElementById('theme12'), atlasStyle=document.getElementById('design11');
+ const key='who-gets-the-last-bus:inner-theme';
+ const colors={
+  atlas:{green:'#083e78',gold:'#ac7836',red:'#b43c22',ink:'#082b55',paper:'#fcf4dc'},
+  classic:{green:'#133d3b',gold:'#b47e35',red:'#a63a28',ink:'#213f3b',paper:'#fff5d9'}
+ };
+ let selected='atlas';
+ try{if(localStorage.getItem(key)==='classic')selected='classic'}catch{}
+ function apply(page){
+  const id=page===0?'atlas':selected;
+  if(root.dataset.theme12===id)return;
+  root.dataset.theme12=id;
+  atlasStyle.media=id==='atlas'?'all':'not all'
+ }
+ function palette(){return colors[root.dataset.theme12]||colors.atlas}
+ function recolor(old){
+  const now=palette();
+  // Keep the already-issued certificate, including its downloadable SVG source, intact.
+  document.querySelectorAll('#stage .print10 svg [fill], #stage .print10 svg [stroke]').forEach(el=>{
+   for(const attr of ['fill','stroke']){
+    const value=el.getAttribute(attr);
+    const entry=Object.keys(old).find(k=>old[k]===value);
+    if(entry)el.setAttribute(attr,now[entry])
+   }
+  })
+ }
+ function mount(page,t,paintHeader){
+  button.hidden=page===0||page===.5;
+  function refresh(){
+   const classic=root.dataset.theme12==='classic';
+   paintHeader(classic);
+   if(button.hidden)return;
+   const label=classic?t('切到新版','Use new UI'):t('切到旧版','Use classic');
+   button.querySelector('span').textContent=label;
+   button.title=classic?t('当前为旧版，切换到新版蓝晒界面','Classic is on. Switch to the new blue design.'):t('当前为新版，切换到旧版墨绿界面','New design is on. Switch to the classic green design.');
+   button.setAttribute('aria-label',label)
+  }
+  refresh();
+  button.onclick=button.hidden?null:()=>{
+   const old=palette();
+   const probe=scrollY>8?document.elementFromPoint(innerWidth/2,innerHeight*.53):null;
+   const anchor=probe?.closest('#stage .page')?probe:null;
+   const before=anchor?.getBoundingClientRect().top;
+   selected=selected==='classic'?'atlas':'classic';
+   apply(page);refresh();recolor(old);
+   try{localStorage.setItem(key,selected)}catch{}
+   if(anchor?.isConnected){
+    const dy=anchor.getBoundingClientRect().top-before;
+    if(Math.abs(dy)>=1)window.scrollBy({top:dy,behavior:'instant'})
+   }
+  }
+ }
+ return {apply,mount,palette}
+})();
+
 const quayPrint11=(()=>{
  const glyphs={
   book:'M12 6Q7 2 2 5v15q5-3 10 0 5-3 10 0V5q-5-3-10 1v14M6 9h2m-2 4h2m8-4h2m-2 4h2',
@@ -1690,14 +1797,21 @@ const quayPrint11=(()=>{
  function render(stage,page,t,en){
   document.body.classList.toggle('lobby11',page===0);
   document.body.classList.toggle('cinematic11',page===.5);
-  const logo=document.querySelector('.logo');
-  logo.innerHTML=bus+'<strong>'+t('潮汐镇','Tidehaven')+'</strong><span>'+t('夜班纪事','Night Shift')+'　11</span>';
-  const controls=document.querySelectorAll('#kit .belt button i');
-  for(const i of controls){
-   const b=i.parentNode,key=b.getAttribute('onclick');
-   if(b.id==='fastRead8')continue;
-   i.innerHTML=icon(key==='book()'?'book':key==='historyBook()'?'clock':'note')
-  }
+  quayTheme12.mount(page,t,classic=>{
+   const logo=document.querySelector('.logo');
+   logo.innerHTML=classic
+    ?'<span class="seal">'+t('潮','T')+'</span><strong>'+t('潮汐镇 · 夜班车','Tidehaven')+'</strong>'
+    :bus+'<strong>'+t('潮汐镇','Tidehaven')+'</strong><span>'+t('夜班纪事','Night Shift')+'　12</span>';
+   for(const i of document.querySelectorAll('#kit .belt button i')){
+    const b=i.parentNode,key=b.getAttribute('onclick');
+    if(b.id==='fastRead8')continue;
+    const kind=key==='book()'?'book':key==='historyBook()'?'clock':'note';
+    const audible=quaySound.effects()||quaySound.music()&&quaySound.status8().volume;
+    i.innerHTML=classic?({book:'▤',clock:'◷',note:audible?'♫':'×'})[kind]:icon(kind);
+    i.style.opacity=kind==='note'&&!audible?'.6':'1'
+   }
+  });
+
   if(page===0)arm(stage,t,en);
  }
  return {render}
@@ -1797,7 +1911,7 @@ function render(){
  update();
 }
 function cover(){
-return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">潮汐镇　/　夜班纪事　11</div><h1>谁的末班车</h1><p>八个人，七张问卷，一辆车。<br>多数人有车坐了，谁还能要求重投？</p></div></div><div class="lobby"><div><p>今晚十点半，码头只剩一辆小巴。<br>去东堤，还是去西湾？你写下的每一句话，都会换一个人来读。</p><div class="hint">单人 · 约 8–12 分钟　／　角色扮演 · 两次掷骰 · 多种结局</div></div><button class="action red" onclick="go(1)">翻开值班簿　→</button></div>`
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">潮汐镇　/　夜班纪事　12</div><h1>谁的末班车</h1><p>八个人，七张问卷，一辆车。<br>多数人有车坐了，谁还能要求重投？</p></div></div><div class="lobby"><div><p>今晚十点半，码头只剩一辆小巴。<br>去东堤，还是去西湾？你写下的每一句话，都会换一个人来读。</p><div class="hint">单人 · 约 8–12 分钟　／　角色扮演 · 两次掷骰 · 多种结局</div></div><button class="action red" onclick="go(1)">翻开值班簿　→</button></div>`
 }
 const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
 const target=i=>i===0?8:9;
@@ -3006,7 +3120,7 @@ function soundTray(){
   });
   panel.querySelector('.guide8').textContent=state.failed?t('这首曲子无法播放，已切回主题曲。','This recording is unavailable. The theme will play instead.'):state.available.length===1?t('点曲名播放主题曲。','Tap the title to play the theme.'):state.auto?t('点曲名可固定播放，打开「跟随剧情」可恢复自动切歌。','Choose a track to keep it playing. Turn Auto on to follow the story.'):t('已固定曲目。打开「跟随剧情」可自动切歌。','Track locked. Turn Auto on to follow the story.');
   const icon=document.querySelector('#kit [onclick="soundTray()"] i');
-  if(icon)icon.style.opacity=q.effects()||q.music()&&state.volume?'1':'.6'
+  if(icon){const audible=q.effects()||q.music()&&state.volume;icon.style.opacity=audible?'1':'.6';if(document.documentElement.dataset.theme12==='classic')icon.textContent=audible?'♫':'×'}
  }
  panel.addEventListener('quaychange',refresh);refresh()
 }
@@ -6473,7 +6587,7 @@ function afterRender4(){
  const stageHome=stage.querySelector('.hero');
  if(stageHome){
   stageHome.querySelector('.front p').innerHTML=t('上周，车连着六晚开去了东堤。<br>今晚，西湾有人拿着收件联来了。','Six nights in a row for East Pier.<br>Now West Bay has a receipt.');
-  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　11','TIDEHAVEN  /  NIGHT SHIFT 11');
+  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　12','TIDEHAVEN  /  NIGHT SHIFT 12');
   const hint=stage.querySelector('.start>.hint');
   if(hint)hint.textContent=t('六晚的车，听票数、让两边派人谈，还是先问谁最急？你定好办法，再替一位乘客填表。','Six nights to share. Count votes, let two riders negotiate or ask who needs the bus most. Choose a plan, then fill out one rider’s form.');
   const modes=stage.querySelectorAll('.modes small');
@@ -6554,7 +6668,7 @@ log=function(){
  popup(t('值班簿','Logbook'),rxRulesRead()+slip(t(`经过 ${s.history.length} 轮`,`${s.history.length} rounds`),t('本局累计','Totals'))+scoreRow(total())+firstDetails()+tally());
 };
 render=function(){
- retire6();oldRender();simplify3();mount6();updateKit();afterRender4();
+ quayTheme12.apply(page);retire6();oldRender();simplify3();mount6();updateKit();afterRender4();
  if(page===15&&s.history.length===1&&!s.askedFeedback)feedbackPopup();
  if($('extra'))$('extra').value=s.add||'';
  if((page===4.5&&s.d0)||(page===9&&s.d1))stage.querySelectorAll('[data-k]').forEach(b=>b.disabled=true);
@@ -6675,7 +6789,7 @@ function render(){
  update();
 }
 function cover(){
-return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">TIDEHAVEN  /  NIGHT SHIFT 11</div><h1>Who Gets the Last Bus?</h1><p>Eight riders. Seven surveys. One bus.<br>Who gets to challenge the vote?</p></div></div><div class="lobby"><div><p>It’s 10:30 p.m. One minibus is left at the docks.<br>East Pier or West Bay? Someone else will read every word you write.</p><div class="hint">Solo · Short (3 rounds) · Long (8 rounds) · Endless</div></div><button class="action red" onclick="go(1)">Open the logbook →</button></div>`
+return `<div class="hero">${$('poster').innerHTML}<div class="front"><div class="over">TIDEHAVEN  /  NIGHT SHIFT 12</div><h1>Who Gets the Last Bus?</h1><p>Eight riders. Seven surveys. One bus.<br>Who gets to challenge the vote?</p></div></div><div class="lobby"><div><p>It’s 10:30 p.m. One minibus is left at the docks.<br>East Pier or West Bay? Someone else will read every word you write.</p><div class="hint">Solo · Short (3 rounds) · Long (8 rounds) · Endless</div></div><button class="action red" onclick="go(1)">Open the logbook →</button></div>`
 }
 const signed=n=>n>0?'+'+n:n===0?'±0':'−'+Math.abs(n);
 const target=i=>i===0?8:9;
@@ -7884,7 +7998,7 @@ function soundTray(){
   });
   panel.querySelector('.guide8').textContent=state.failed?t('这首曲子无法播放，已切回主题曲。','This recording is unavailable. The theme will play instead.'):state.available.length===1?t('点曲名播放主题曲。','Tap the title to play the theme.'):state.auto?t('点曲名可固定播放，打开「跟随剧情」可恢复自动切歌。','Choose a track to keep it playing. Turn Auto on to follow the story.'):t('已固定曲目。打开「跟随剧情」可自动切歌。','Track locked. Turn Auto on to follow the story.');
   const icon=document.querySelector('#kit [onclick="soundTray()"] i');
-  if(icon)icon.style.opacity=q.effects()||q.music()&&state.volume?'1':'.6'
+  if(icon){const audible=q.effects()||q.music()&&state.volume;icon.style.opacity=audible?'1':'.6';if(document.documentElement.dataset.theme12==='classic')icon.textContent=audible?'♫':'×'}
  }
  panel.addEventListener('quaychange',refresh);refresh()
 }
@@ -11351,7 +11465,7 @@ function afterRender4(){
  const stageHome=stage.querySelector('.hero');
  if(stageHome){
   stageHome.querySelector('.front p').innerHTML=t('上周，车连着六晚开去了东堤。<br>今晚，西湾有人拿着收件联来了。','Six nights in a row for East Pier.<br>Now West Bay has a receipt.');
-  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　11','TIDEHAVEN  /  NIGHT SHIFT 11');
+  stageHome.querySelector('.over').textContent=t('潮汐镇　/　夜班纪事　12','TIDEHAVEN  /  NIGHT SHIFT 12');
   const hint=stage.querySelector('.start>.hint');
   if(hint)hint.textContent=t('六晚的车，听票数、让两边派人谈，还是先问谁最急？你定好办法，再替一位乘客填表。','Six nights to share. Count votes, let two riders negotiate or ask who needs the bus most. Choose a plan, then fill out one rider’s form.');
   const modes=stage.querySelectorAll('.modes small');
@@ -11432,7 +11546,7 @@ log=function(){
  popup(t('值班簿','Logbook'),rxRulesRead()+slip(t(`经过 ${s.history.length} 轮`,`${s.history.length} rounds`),t('本局累计','Totals'))+scoreRow(total())+firstDetails()+tally());
 };
 render=function(){
- retire6();oldRender();simplify3();mount6();updateKit();afterRender4();
+ quayTheme12.apply(page);retire6();oldRender();simplify3();mount6();updateKit();afterRender4();
  if(page===15&&s.history.length===1&&!s.askedFeedback)feedbackPopup();
  if($('extra'))$('extra').value=s.add||'';
  if((page===4.5&&s.d0)||(page===9&&s.d1))stage.querySelectorAll('[data-k]').forEach(b=>b.disabled=true);
