@@ -2,7 +2,7 @@
 
 [直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
 
-**夜班纪事 10**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
+**夜班纪事 11**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
 
@@ -11,6 +11,12 @@
 [独立试玩入口](https://last-bus-harbour-qt8v.daintygleam261.chatgpt.site/) 与 GitHub 版接入同一套统计。在线开局时默认使用随机编号估算浏览器数、局数和最近 5 分钟的活跃情况。刷新首页不增加局数。可以在游戏里关闭统计，关闭后仍能正常游玩。换设备、换浏览器、换站点或清空浏览数据都可能被算作新玩家。
 
 首轮结束后，点「匿名提交给作者」才会发送试玩问卷选项、留言、模式、语言和随机局号。请勿填写姓名、联系方式等个人信息。重复提交同一局会更新原回复。也可以仅存本局、导出或跳过。角色扮演问卷和剧情选择不会上传。直接在本地打开 HTML 文件时，不联网统计或收集建议。
+
+## 从唱片封套开始
+
+点 A1「六晚挑战」直接试排。想从头看故事，选 B1 短局、B2 长局或 B3 无限。对话和班表里，橙色代表东堤，蓝色代表西湾。每晚的格子也写着地名。
+
+点黑胶打开唱片机。封套下方可以切歌、播放或静音。手动切歌会固定曲目，想让音乐随场景变化，打开「声音」里的「跟随剧情」。设备开启减少动态效果时，唱片保持静止。
 
 ## 先玩一把 · 六晚挑战
 
@@ -68,9 +74,13 @@
 
 After round one, only the explicit submit button shares the playtest answers, comment, mode, language and a random run ID with the creator. Please leave personal information out. Resubmitting a run updates its previous reply. Role-play forms and story choices stay on your device. An HTML file opened directly offline sends nothing.
 
-**Night Shift 10.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+**Night Shift 11.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
 
-**Jump in · Six nights.** Rain has blurred two of the eight riders’ notes. Pick two routes on the board, then take the call. There’s only one shift swap to go around. Can you cover seven riders on their key nights while giving each side at least two nights? Play at your own pace or try 45 seconds. Tap the countdown to pause. Retry the same puzzle, draw new dates or take a completed draft into a three-round short run. Practice scores stay behind.
+**On the sleeve.** A1 opens the six-night puzzle. B1, B2 and B3 start a short, long or endless story. Look for orange for East Pier and blue for West Bay. Each night also names its route.
+
+Tap the record to open the jukebox. The controls below the sleeve play, mute or change tracks. Changing tracks pins your selection. Choose **Audio → Auto** to follow the story again. The disc stays still with reduced motion enabled.
+
+**Six nights.** Rain has blurred two of the eight riders’ notes. Pick two routes on the board, then take the call. There’s only one shift swap to go around. Can you cover seven riders on their key nights while giving each side at least two nights? Play at your own pace or try 45 seconds. Tap the countdown to pause. Retry the same puzzle, draw new dates or take a completed draft into a three-round short run. Practice scores stay behind.
 
 **Story mode** starts with the rainy night at the pier. Turn on **Quick** to condense conversations and expand them whenever you like. You still review each form and sign off on your decisions.
 
