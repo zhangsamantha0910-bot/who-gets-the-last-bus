@@ -2,9 +2,13 @@
 
 [直接试玩 · Play now](https://zhangsamantha0910-bot.github.io/who-gets-the-last-bus/)
 
-**夜班纪事 12**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
+**夜班纪事 13**　桥封了，今晚十点半只剩一辆五座小巴。东堤有五个人，西湾有三个。上周，车一连六晚都去了东堤。
 
 > “我说的是不用上门，谁说我不用坐车了？”
+
+## 在手机上打开
+
+看见「六晚挑战」就能玩，配乐会在后面陆续载入。如果等了 7 秒还没进入首页，可以点「重新加载」。在微信里仍打不开时，点右上角的「…」，选择在浏览器中打开。
 
 ## 在线试玩和反馈
 
@@ -76,7 +80,9 @@
 
 After round one, only the explicit submit button shares the playtest answers, comment, mode, language and a random run ID with the creator. Please leave personal information out. Resubmitting a run updates its previous reply. Role-play forms and story choices stay on your device. An HTML file opened directly offline sends nothing.
 
-**Night Shift 12.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+**Night Shift 13.** The bridge is closed. Five people live at East Pier and three at West Bay. The only bus seats five. It went east every night last week. Where will you send it tonight?
+
+**Playing on your phone.** Once you see Six Nights, you can start playing while the music loads. If the game still hasn't opened after seven seconds, tap Reload. In WeChat, you can also use the top-right menu to open the link in your browser.
 
 **On the sleeve.** A1 opens the six-night puzzle. B1, B2 and B3 start a short, long or endless story. Each night names its route.
 
